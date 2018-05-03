@@ -28,5 +28,5 @@ Yes, the following way is the best slice clone solution according to what I know
 b = append(a[:0:0], a...)
 ```
 
-This solution guarantees that `b` is nil if `a` is nil and `b` is not nil is `a` is no nil.
+This solution guarantees that `b` is nil if `a` is nil and `b` is not nil if `a` is no nil.
 
