@@ -1,0 +1,1 @@
+[Go 101](https://github.com/go101/go101) is a book focusing on Go syntax/semantics and all kinds of details.
