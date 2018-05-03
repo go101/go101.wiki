@@ -1,0 +1,32 @@
+[Go official wiki](https://github.com/golang/go/wiki/SliceTric) lists two ways to clone/copy a slice:
+```golang
+b = make([]T, len(a))
+copy(b, a)
+```
+and
+```goalng
+b = append([]T(nil), a...)
+```
+
+However, both of the two are not perfect.
+* For the first way, the result slice `b` is not nil even if the source slice `a` is nil.
+* For the second way, the result slice `b` is nil even of the source slice `a` is non-nil blank slice.
+
+The following code will fix the problems of the above two ways.
+```golang
+if a == nil {
+	b = nil
+} else {
+	b = make([]T, len(a))
+	copy(b, a)
+}
+```
+However, the new way is too verbose. Is there an one-line perfect solution?
+Yes, the following way is the best slice clone solution according to what I know.
+
+```golang
+b = append(a[:0:0], a...)
+```
+
+This solution guarantees that `b` is nil if `a` is nil and `b` is not nil is `a` is no nil.
+
