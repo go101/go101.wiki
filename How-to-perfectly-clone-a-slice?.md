@@ -10,7 +10,7 @@ b = append([]T(nil), a...)
 
 However, both of the two are not perfect.
 * For the first way, the result slice `b` is not nil even if the source slice `a` is nil.
-* For the second way, the result slice `b` is nil even of the source slice `a` is non-nil blank slice.
+* For the second way, the result slice `b` is nil even if the source slice `a` is a non-nil blank slice.
 
 The following code will fix the problems of the above two ways.
 ```golang
