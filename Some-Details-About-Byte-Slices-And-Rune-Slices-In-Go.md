@@ -1,6 +1,6 @@
 Official Go documentations mention the terminologies `byte slice` and `rune slice` in many places,
 but never give them clear definitions, which causes some inconsistencies between the standard Go compiler (gc)
-and gccgo. gc even has some inconsistencies with itself.
+and gccgo.
 
 There are two interpretations for `byte slice`:
 1. a `byte slice` is a slice which underlying type is `[]byte`.
