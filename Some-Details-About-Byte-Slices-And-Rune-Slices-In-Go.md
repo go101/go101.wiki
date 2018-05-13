@@ -122,7 +122,7 @@ func main() {
 So I looks both the implementations of gc and gccgo violate the restrictions of Go type system,
 with gccgo violates more than gc.
 Though, personally, I don't think the violations are harmful.
-I hope gc can violate more as gccgo, so that the violations can be viewed as semantics sugars.
+I hope gc can violate more as gccgo, so that the violations can be viewed as unintended semantics sugars.
 
 In fact, the `reflect` package also violates some restrictions of Go type system.
 Go type system forbids us converting a `[]MyByte` value to `[]byte`,
@@ -151,4 +151,4 @@ func main() {
 ```
 
 Again, personally, I think the violation is also not harmful.
-We can view it as a sugar.
+We can view it as an unintended sugar.
