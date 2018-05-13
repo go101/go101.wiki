@@ -8,7 +8,7 @@ There are two interpretations for `byte slice`:
 
 Mostly, the definition inaccuracies don't affect Go programming, but sometimes, they do.
 
-And it looks official Go documentations also call a `byte slice` as a `slice of bytes` and a `rune slice` as a `slice of runes`. Both of the terminologies `byte slice` and `slice of bytes` are in both Go specification and the `builtin` standard package docs. From contextes, it looks these documentations view the two terminologies as the same thing.
+And it looks official Go documentations also call a `byte slice` as a `slice of bytes` and a `rune slice` as a `slice of runes`. Both of the terminologies `byte slice` and `slice of bytes` exist in both Go specification and the `builtin` standard package docs. From contextes, it looks these documentations view the two terminologies as the same thing.
 I think a `slice of bytes` is more prone to be interpreted as a slice with an element type which underlying type is `byte` (the second interpretation mentioned above).
 
 Go specification mentions:
@@ -44,12 +44,14 @@ The `builtin` standard package mentions:
 
 ```
 
-The copy built-in function copies elements from a source slice into a destination slice.
-(As a special case, it also will copy bytes from a string to a slice of bytes.) 
+The copy built-in function copies elements from a source slice
+into a destination slice. (As a special case, it also will copy
+bytes from a string to a slice of bytes.) 
 
 ....
 
-As a special case, it is legal to append a string to a byte slice, like this:
+As a special case, it is legal to append a string to a byte slice,
+like this:
 
     slice = append([]byte("hello "), "world"...)
 ```
@@ -123,7 +125,7 @@ Though, personally, I don't think the violations are harmful.
 I hope gc can violate more as gccgo, so that the violations can be used as official semantic sugars.
 
 In fact, the `reflect` package also violates some restrictions of Go type system.
-For Go type system forbid us converting a `[]MyByte` value to `[]byte`,
+Go type system forbid us converting a `[]MyByte` value to `[]byte`,
 but with the help of the method `Bytes()` of `reflect.Value`,
 such conversions are possible.
 
@@ -148,5 +150,5 @@ func main() {
 }
 ```
 
-Again, personally, I think the violation is not harmful.
+Again, personally, I think the violation is also not harmful.
 We can view it as a sugar.
