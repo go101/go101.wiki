@@ -63,8 +63,8 @@ func main() {
 	fmt.Println(h2)
 }
 ```
-The reason why the two capacities of the two conversions are different is that
-the last `fmt.Println` call makes `h2` escape to heap, whereas `h1` is still
+The reason why the two capacities of the result slices the two conversions are different
+is that the last `fmt.Println` call makes `h2` escape to heap, whereas `h1` is still
 allocated on stack. For gc, the allocation policies are different for heap and stack memory blocks.
 
 The above described facts also apply to `[]rune(aString)` conversions.
