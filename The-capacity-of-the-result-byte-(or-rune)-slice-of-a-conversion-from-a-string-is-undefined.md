@@ -68,3 +68,20 @@ is that the last `fmt.Println` call makes `h2` escape to heap, whereas `h1` is s
 allocated on stack. For gc, the allocation policies are different for heap and stack memory blocks.
 
 The above described facts also apply to `[]rune(aString)` conversions.
+
+[Update]: ([mentioned by badu](https://github.com/go101/go101/issues/37)),
+it looks gc adopts the third policy if the result slice is stored in a package-level variable.
+The print result of the following program is the same as gccgo: `5, 5, Hello C`.
+```golang
+package main
+
+import "fmt"
+
+var h = []byte("Hello")
+
+func main() {
+	hc := append(h, " C"...)
+	_ = append(h, " Go"...)
+	fmt.Printf("%d, %d, %s\n", cap(h), len(h), hc)
+}
+```
