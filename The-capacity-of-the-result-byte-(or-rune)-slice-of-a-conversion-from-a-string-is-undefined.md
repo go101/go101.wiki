@@ -1,4 +1,4 @@
-The capacity of the result slice of `[]byte(aString)` is guaranteed to be not less than `len(aString)`.
+The capacity of the result slice of the conversion `[]byte(aString)` is guaranteed to be not less than `len(aString)`.
 However, how large the capacity is is undefined.
 
 What do you expect the following Go program to print?
