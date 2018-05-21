@@ -144,7 +144,7 @@ func main() {
 	// bs = []byte(mybs) // this line fails to compile
 	
 	v := reflect.ValueOf(mybs)
-	bs = v.Bytes() // okay. Voilating Go type system.
+	bs = v.Bytes() // okay. Violating Go type system.
 	bs[1], bs[2] = 'r', 't'
 	fmt.Printf("%s \n", mybs) // art
 }
