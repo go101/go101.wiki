@@ -22,7 +22,7 @@ import (
 )
 
 const N = 1024 * 1024
-type T int64
+type T = int64
 var xForMakeCopy = make([]T, N)
 var xForAppend = make([]T, N)
 var yForMakeCopy []T
