@@ -54,3 +54,5 @@ Benchmark_Append-4        	    2000	   1054217 ns/op
 ```
 
 Wow! The efficiency difference is so large, which is unexpected.
+
+***(NOTE: the efficiency difference between the two ways may be eliminated by future compiler optimizations.)***
