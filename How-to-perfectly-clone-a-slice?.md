@@ -21,7 +21,7 @@ if a == nil {
 	copy(b, a)
 }
 ```
-However, the new way is quite verbose. Is there an one-line perfect solution?
+The new way is quite verbose. Is there a one-line perfect solution?
 Yes, the following way is the best slice clone solution according to what I know.
 
 ```golang
