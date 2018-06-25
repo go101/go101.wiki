@@ -53,8 +53,8 @@ Go specification defines [the usual order](https://golang.org/ref/spec#Order_of_
 ```
 ...,
 when evaluating the operands of an expression, assignment, or return statement,
-all function calls, method calls, and (channel) communication operations are evaluated
-in lexical left-to-right order. 
+all function calls, method calls, and (channel) communication operations
+are evaluated in lexical left-to-right order. 
 ```
 
 Considering that
