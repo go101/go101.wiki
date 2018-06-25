@@ -2,3 +2,4 @@
 * [How to efficiently clone a slice?](How-to-efficiently-clone-a-slice%3F)
 * [[Some details about byte slices and rune slices in Go]].
 * [[The capacity of the result byte (or rune) slice of a conversion from a string is undefined]].
+* [[Some evaluation orders in multi value assignments are unspecified]].
