@@ -125,6 +125,21 @@ func main() {
 }
 ```
 
+Surely, we can also change the all the right operands (sources) as function calls to avoid ambiguities.
+However, this way is a little more verbose and less efficient.
+Another reason this way is not recommended is that, now gccgo has a bug which doesn't exactly obey
+the evaluation orders described above (see the example in the end for details).
+
+```golang
+func main() {
+	var x int
+	// y, z := x, f(&x)
+	fx := func() int {return x}
+	y, z := fx(), f(&x)
+	fmt.Println(y, z)
+}
+```
+
 BTW, in the end, as an exercise, what result should [the following program](https://github.com/golang/go/issues/24448) print? (Hint: gc does correctly here, but gccgo does it wrongly.)
 
 ```golang
