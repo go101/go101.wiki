@@ -21,7 +21,7 @@ Many gophers may expect it prints `0 123`, which is also the print result of gcc
 However, the standard Go compiler (v1.10.3) prints `123 123` instead.
 
 Which result is correct? In fact, both ones are correct.
-The reason is some evaluation orders in multiple value assignments are unspecified.
+The reason is some evaluation orders in multi-value assignments are unspecified.
 
 Let's view another a bit modified example:
 
@@ -125,8 +125,7 @@ func main() {
 }
 ```
 
-BTW, in the end, as a practice, what result should [the following program](https://github.com/golang/go/issues/24448) print?
-(Hint: gc does correctly here, but gccgo does it wrongly.)
+BTW, in the end, as an exercise, what result should [the following program](https://github.com/golang/go/issues/24448) print? (Hint: gc does correctly here, but gccgo does it wrongly.)
 
 ```golang
 package main
