@@ -125,7 +125,7 @@ func main() {
 }
 ```
 
-Surely, we can also change the all the right operands (sources) as function calls to avoid ambiguities.
+Surely, we can also change the all the right operands (sources) into function calls to avoid ambiguities.
 However, this way is a little more verbose and less efficient.
 Another reason this way is not recommended is that, now gccgo has a bug which doesn't exactly obey
 the evaluation orders described above (see the example in the end for details).
