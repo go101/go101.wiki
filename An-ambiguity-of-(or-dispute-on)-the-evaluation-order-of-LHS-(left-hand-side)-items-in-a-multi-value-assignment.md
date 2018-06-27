@@ -32,7 +32,7 @@ func main() {
 Will the second program panic or not?
 FYI, gc prints `[1]` without panicking, but gccgo panics by thinking "index out of range" happens in `arr[len(arr)-1]`.
 
-There is <a href="https://github.com/golang/go/issues/15620">a similar example</a> as the second one.
+There is <a href="https://github.com/golang/go/issues/15620">a similar example</a> to the second one.
 
 The third example:
 ```golang
