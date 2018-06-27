@@ -51,7 +51,7 @@ Unsurprisingly, gc panics for the third program, and gccgo prints `[9 2 3]` with
 
 Ok, let's talk the main topic. Is the reason of the inconsistencies between gc and gccgo for above programs same as the reason for the inconsistencies for the examples in the article [[some evaluation orders in multi value assignments are unspecified]]?
 
-The answer is partly. Whereas all Go core team members agree that the inconsistencies for the examples in the article [[some evaluation orders in multi value assignments are unspecified]] are caused by some evaluation orders are unspecified, some Go core team members think gccgo does it wrongly for the two examples mentioned above.
+The answer is partly. Whereas all Go core team members agree that the inconsistencies for the examples in the article [[some evaluation orders in multi value assignments are unspecified]] are caused by some evaluation orders are unspecified, some Go core team members think gccgo does it wrongly for the examples mentioned above.
 In other words, they think the rules are well defined here. But gccgo maintainer Ian Lance Taylor doesn't think so.
 
 The core of [the dispute](https://github.com/golang/go/issues/15620) is whether or not the slice index items on the left side of an assignment should be evaluated to the element level or the container level. For example, the dispute is which step flow of the following two should be adopted for the third example.
