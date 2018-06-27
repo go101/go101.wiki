@@ -94,14 +94,14 @@ package main
 import "fmt"
 
 func main() {
-  var m = map[int]int{}
-  var p *int
-  
-  defer func() {
-    fmt.Println(recover())
-    fmt.Println(len(m))
-  }()
-  m[2], *p = 1, 2
+	var m = map[int]int{}
+	var p *int
+
+	defer func() {
+		fmt.Println(recover())
+		fmt.Println(len(m)) // 0
+	}()
+	m[2], *p = 1, 2
 }
 ```
 
