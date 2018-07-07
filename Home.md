@@ -4,3 +4,4 @@
 * [[The capacity of the result byte (or rune) slice of a conversion from a string is undefined]].
 * [[Some evaluation orders in multi value assignments are unspecified]].
 * [[An ambiguity of (or dispute on) the evaluation order of LHS (left hand side) items in a multi value assignment]].
+* [[About memory ordering guarantees made by atomic operations in Go]].
