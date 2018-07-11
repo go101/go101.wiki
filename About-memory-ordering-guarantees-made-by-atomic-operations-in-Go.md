@@ -70,4 +70,4 @@ In other words, for simplicity, unlike C/C++, Go atomic operations are not entan
 Should custom user code depends on the undocumented memory order guarantees made by Go atomic operations?
 Don't do this! Otherwise, the behavior of your code may change when it is compiled by other future possible Go compilers or later versions of gc and gccgo compilers.
 
-BTW, there is [a proposal](https://github.com/golang/go/issues/5045) by Russ Cox to suggest writing down the guarantees in official documentations. But it looks Rob Pike thinks it is unnecessary. I guess Rob Pike worries about introducing memory ordering guarantees to atomic operations will complicate the atomic operation usages much.
+BTW, there is [a proposal](https://github.com/golang/go/issues/5045) by Russ Cox to suggest writing down the guarantees in official documentations. But it looks Rob Pike thinks it is unnecessary. I guess Rob Pike worries about introducing memory ordering guarantees to atomic operations will complicate the atomic operation usages much, whereas Go is a language for ease of using.
