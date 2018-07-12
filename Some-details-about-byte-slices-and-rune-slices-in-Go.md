@@ -120,7 +120,7 @@ func main() {
 ```
 
 So I looks both the implementations of gc and gccgo violate the restrictions of Go type system,
-with gccgo violates more than gc.
+with gccgo violates more than gc (with the assumption that the reflection results are correct).
 Though, personally, I don't think the violations are harmful.
 I hope gc can violate more as gccgo, so that the violations can be viewed as unintended semantics sugars.
 
