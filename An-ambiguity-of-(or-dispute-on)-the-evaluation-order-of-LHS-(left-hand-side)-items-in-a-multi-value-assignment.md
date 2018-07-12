@@ -16,7 +16,7 @@ func main() {
 What do you expect the above program will print? `[5 6]` or `[3 6]`?
 FYI, gc (the standard Go compiler) prints `[5 6]`, however gccgo prints `[3 6]`.
 
-The second <a href="https://github.com/golang/go/issues/23188">example</a>:
+The second [example](https://github.com/golang/go/issues/23188):
 ```golang
 package main
  
@@ -32,7 +32,7 @@ func main() {
 Will the second program panic or not?
 FYI, gc prints `[1]` without panicking, but gccgo panics by thinking "index out of range" happens in `arr[len(arr)-1]`.
 
-There is <a href="https://github.com/golang/go/issues/15620">a similar example</a> to the second one.
+There is [a similar example](https://github.com/golang/go/issues/15620) to the second one.
 
 The third example:
 ```golang
@@ -53,8 +53,9 @@ Ok, let's talk the main topic. Is the reason of the inconsistencies between gc a
 
 The answer is partly yes. Whereas all Go core team members agree that the inconsistencies for the examples in the article [[some evaluation orders in multi value assignments are unspecified]] are caused by some evaluation orders are unspecified, some Go core team members think gccgo does it wrongly for the examples mentioned above.
 In other words, they think the rules are well defined here. But gccgo maintainer Ian Lance Taylor doesn't think so.
+*(update: Ian [accepted the opinion of the other](https://github.com/golang/go/issues/23188#issuecomment-403951267) in the end.)*
 
-The core of [the dispute](https://github.com/golang/go/issues/15620) is whether or not the slice index items on the left side of an assignment should be evaluated to the element level or the container level. For example, the dispute is which step flow of the following two should be adopted for the third example.
+The core of [the dispute](https://github.com/golang/go/issues/15620) is whether or not the slice index items on the left side of an assignment should be evaluated to the element level or the container level. For example, the dispute is which one of the following two step flows should be adopted for the third example.
 
 Step flow one (adopted by gc):
 ```golang
@@ -105,3 +106,4 @@ func main() {
 }
 ```
 
+***[Update]: Ian [accepted the opinion of the other](https://github.com/golang/go/issues/23188#issuecomment-403951267) in the end. So this dispute should be cleared since about gccgo 9.***
