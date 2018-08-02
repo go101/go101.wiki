@@ -55,4 +55,6 @@ Benchmark_Append-4        	    2000	   1054217 ns/op
 
 Wow! The efficiency difference is so large, which is unexpected.
 
-***(NOTE: the efficiency difference between the two ways may be eliminated by future compiler optimizations.)***
+***(NOTE 1: the conclusion in this article is only valid for the cases that slice element types don't contain pointer fields. If the slice element type is another slice type, then the append way is slower. If the slice element type is string or other non-basic types, then the efficiency differences between the two ways are small.)***
+
+***(NOTE 2: the efficiency difference between the two ways may be eliminated by future compiler optimizations.)***
