@@ -1,0 +1,84 @@
+Although the terminology _**reference type**_ [has been removed from Go specification since Apr 3rd, 2013](https://github.com/golang/go/commit/b34f0551387fcf043d65cd7d96a0214956578f94) (with the commit message: `spec: Go has no 'reference types'`), the terminology is still popularly used in Go community. One reason is many people think this terminology is necessary, for it will make many explanations easy and simple. However, I never saw an accurate definition for the terminology _**reference type**_ in any official documents and unofficial Go articles. And in fact, the confusions brought by this terminology are more than the explanation conveniences it brings. The following of this article will list all kinds of reference type definitions and point out the inaccuracies in them.
+
+(Before make following content, I would present one of my personal opinion: I very dislike to view  _**reference type**_ and  _**value type**_ as two opposite concepts. The terminology  _**value**_ means an instance of a type. In my opinion, any type is a value type. So, in the following content, I will use the  _**non-reference type**_ to represent the  _**value type**_ concepts in many other article on Internet.)
+
+At present (Aug 26th, 2018), the only official Go document which uses the _**reference type**_ terminology in a clear manner is this blog article: [Go maps in action](https://blog.golang.org/go-maps-in-action). In this article, it says
+
+```
+Map types are reference types, like pointers or slices, 
+and so the value of m above is nil; ...
+```
+
+This article clearly states that map, pointer and slice types are reference types. And it seems also hints that any type whose zero value is <code>nil<code> is also a reference type. So this blog article makes two possible reference type definitions:
+1. map, pointer and slice types are reference types in Go.
+1. map, pointer, slice, channel, function and interface types are reference types.
+
+There are two defects for the first definition. The first defect is there are no reasons why map types are viewed as reference types, but channel types aren't. The second defect is that slice types also present some non-reference type behaviors. For example:
+
+```golang
+package main
+
+import (
+	"fmt"
+	"reflect"
+)
+
+func modifySlice(s []int) {
+	reflect.ValueOf(&s).Elem().SetLen(4)
+	reflect.ValueOf(&s).Elem().SetCap(4)
+	fmt.Println("b>", len(s), cap(s)) // b> 4 4
+}
+
+func main() {
+	s := make([]int, 3, 5)
+	fmt.Println("a>", len(s), cap(s)) // a> 3 5
+	modifySlice(s)
+	fmt.Println("c>", len(s), cap(s)) // c> 3 5
+}
+```
+
+The above example shows that, at least for some specified cases, slice types will present some non-reference type behaviors.
+
+There are three defects in the above possible second definition:
+1. the first defect is one is the same as the second defect described above for the first possible definition.
+1. the second defect is that there are no ways to verify function types are reference types or not, without using the unsafe mechanism, for function values are immutable internally. So it is okay to view function types as both reference types and non-reference types. 
+1. the third defect is that viewing interface types are reference types is totally wrong. The official Go FAQ [states it clearly](https://golang.org/doc/faq#pass_by_value)
+
+```
+... Copying an interface value makes a copy of 
+the thing stored in the interface value.
+If the interface value holds a struct, 
+copying the interface value makes a copy of the struct. ...
+```
+
+So interface types are non-reference types, at least in theory, though the standard Go compiler (gc) and gccgo both implement interface types with a reference type manner. On the other hand, same as function types, the interface value of any interface value is immutable, so there are no ways to verify function types are non-reference types or reference types, without using the unsafe mechanism. In fact, if interface types should be viewed as reference types, then string type should also be.
+
+Another place seeming to use the _**reference type**_ terminology in [this FAQ item](https://golang.org/doc/faq#references) in the official Go FAQ:
+
+```
+Why are maps, slices, and channels references while arrays are values?
+
+There's a lot of history on that topic. 
+Early on, maps and channels were syntactically pointers and 
+it was impossible to declare or use a non-pointer instance. 
+Also, we struggled with how arrays should work. 
+Eventually we decided that the strict separation of pointers 
+and values made the language harder to use. 
+Changing these types to act as references to the associated, 
+shared data structures resolved these issues. 
+This change added some regrettable complexity to the language 
+but had a large effect on usability: Go became a more 
+productive, comfortable language when it was introduced. 
+```
+
+IMHO, this FAQ item is very misleading, in several ways.
+* First, it uses terminology _**reference**_ as an opposite of _**value**_, which is not good. (OK, this is my personal opinion.)
+* Second, what are exactly the terminology _**reference**_ used here? Reference types? Reference values? Or others? Here, we will think it as _**reference type**_.
+
+When the terminology _**reference** in the above FAQ item is viewed as _**reference type**_, we can think the FAQ item defines map, slice and channel types are reference types. In fact, this definition is comparative good definition among all definitions. It just has one inaccuracy, which has been mentioned above, slice types also present some non-reference type behaviors sometimes.
+
+(Note, the definitions from the two different official Go articles mentioned above are different.)
+
+Another popular definition of _**reference type** is reference types are the types whose values may reference other values. By this definition, an array type with a pointer element type and a struct type with pointer fields, along with map/slice/channel/pointer types, are verifiable reference types. This definition is not bad if it mentions slice and reference array/struct types also present some non-reference type behaviors sometimes. However, this definition has not the advantage of explanation convenience.
+
+As it is so hard to make a both accurate and useful definition for _**reference type**, to void the confusions it brings, I recommend not to use this terminology in any Go documents and articles. In fact, I think this terminology is not very necessary. By knowing [some possible internal structures of all kinds of built-in kinds of types](https://go101.org/article/value-part.html), there would be less confusions in using Go. 
