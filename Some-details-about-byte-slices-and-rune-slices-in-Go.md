@@ -150,5 +150,5 @@ func main() {
 }
 ```
 
-Again, personally, I think the violation is also not harmful.
+Again, personally, I think [the violation](https://github.com/golang/go/issues/24746) is also not harmful.
 We can view it as an unintended sugar.
