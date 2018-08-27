@@ -39,11 +39,11 @@ The above example shows that, at least for some specified circumstances, slice t
 There are three defects in the above possible second definition:
 1. the first defect is one is the same as the second defect described above for the first possible definition.
 1. the second defect is that there are no ways to verify function types are reference types or not, without using the unsafe mechanism, for function values are immutable internally. So it is okay to view function types as both reference types and non-reference types. 
-1. the third defect is that viewing interface types are reference types is totally wrong. The official Go FAQ [states it clearly](https://golang.org/doc/faq#pass_by_value)
+1. the third defect is that viewing interface types as reference types is totally wrong. The official Go FAQ [states it clearly](https://golang.org/doc/faq#pass_by_value)
 
 > ... Copying an interface value makes a copy of the thing stored in the interface value. If the interface value holds a struct, copying the interface value makes a copy of the struct. ...
 
-So interface types are non-reference types, at least in theory, though the standard Go compiler (gc) and gccgo both implement interface types with a reference type manner. On the other hand, same as function types, the interface value of any interface value is immutable, so there are no ways to verify interface types are non-reference types or reference types, without using the unsafe mechanism. In fact, if interface types should be viewed as reference types, then string type should also be.
+So interface types are non-reference types, at least in theory, though the standard Go compiler (gc) and gccgo both implement interface types with a reference type manner. On the other hand, same as function types, the interface value of any interface value is immutable internally, so without using the unsafe mechanism, there are no ways to verify whether interface types are non-reference types or reference types. In fact, if interface types are viewed as reference types, then string type should also be.
 
 Another place seeming to use the _**reference type**_ terminology is [this FAQ item](https://golang.org/doc/faq#references) in the official Go FAQ:
 
