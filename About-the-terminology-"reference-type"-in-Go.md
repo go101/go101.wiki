@@ -45,7 +45,7 @@ There are three defects in the above possible second definition:
 
 So interface types are non-reference types, at least in theory, though the standard Go compiler (gc) and gccgo both implement interface types with a reference type manner. On the other hand, same as function types, the interface value of any interface value is immutable internally, so without using the unsafe mechanism, there are no ways to verify whether interface types are non-reference types or reference types. In fact, if interface types are viewed as reference types, then string type should also be.
 
-Another place seeming to use the _**reference type**_ terminology is [this FAQ item](https://golang.org/doc/faq#references) in the official Go FAQ:
+Another place seeming to use the _**reference type**_ terminology in official documents is [this FAQ item](https://golang.org/doc/faq#references) in the official Go FAQ:
 
 > Why are maps, slices, and channels references while arrays are values?
 > 
@@ -55,10 +55,10 @@ IMHO, this FAQ item is very misleading, in several ways.
 - First, it uses terminology _**reference**_ as an opposite of _**value**_, which is not good. (OK, this is my personal opinion.)
 - Second, what are exactly the terminology _**reference**_ used here? Reference types? Reference values? Or others? Here, we will think it as _**reference type**_.
 
-When the terminology _**reference**_ in the above FAQ item is viewed as _**reference type**_, we can think the FAQ item defines _**map, slice and channel types are reference types**_. In fact, this definition is a comparative good one among all definitions. It just has one inaccuracy, which has been mentioned above, slice types may present some non-reference type behaviors sometimes.
+When the terminology _**reference**_ in the above FAQ item is interpreted as _**reference type**_, we can think the FAQ item defines _**map, slice and channel types are reference types**_. In fact, this definition is a comparative good one among all definitions. It just has one inaccuracy, which has been mentioned above, slice types may present some non-reference type behaviors sometimes.
 
 (Note, the definitions from the two different official Go articles mentioned above are different.)
 
-Another popular definition of _**reference type**_ is reference types are the types whose values may reference other values. By this definition, an array type with a pointer element type and a struct type with pointer fields, along with map/slice/channel/pointer types, are verifiable reference types. This definition is not bad if it mentions slice and reference array/struct types may present some non-reference type behaviors sometimes. However, this definition has not the advantage of explanation convenience.
+Another popular definition of _**reference type**_ is _**reference types are the types whose values may reference other values**_. By this definition, an array type with a pointer element type and a struct type with pointer fields, along with map/slice/channel/pointer types, are verifiable reference types. This definition is not bad if it mentions slice and reference array/struct types may present some non-reference type behaviors sometimes. However, this definition has not the advantage of explanation convenience.
 
 As it is so hard to make a both accurate and useful definition for _**reference type**_, to void the confusions it brings, I recommend not to use this terminology in any Go documents and articles at all. In fact, I think this terminology is not very necessary. By knowing [some possible internal structures of all kinds of built-in kinds of types](https://go101.org/article/value-part.html), there would be less confusions in using Go without using the _**reference type**_ terminology. 
