@@ -50,12 +50,11 @@ It looks gccgo is a little inconsistent with itself (but without violating the s
 Then what evaluation order rules in multi-value assignments are specified in Go specification?
 Go specification defines [the usual order](https://golang.org/ref/spec#Order_of_evaluation).
 
-```
-...,
+> ,
 when evaluating the operands of an expression, assignment, or return statement,
 all function calls, method calls, and (channel) communication operations
 are evaluated in lexical left-to-right order. 
-```
+
 
 Considering that
 1. a return statement can be viewed as an assignment statement plus a bare `return`, and
@@ -63,11 +62,9 @@ Considering that
 
 we can simplify the above description in Go specification as
 
-```
-..., when evaluating the operands of an expression or an assignment statement,
+> ..., when evaluating the operands of an expression or an assignment statement,
 all function calls (including method calls, and channel communication operations)
 are evaluated in lexical left-to-right order. 
-```
 
 No other evaluation orders are specified in Go specification.
 This is why we say both of the print results of gc and gccgo for the first example above are correct.
