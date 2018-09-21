@@ -72,14 +72,13 @@ Step flow two (adopted by gccgo):
 	s[0] = 9
 ```
 
-Personally, I prefer the gc interpretation. However, maybe Go specification is really a little ambiguous here:
-```
-...
+Personally, I prefer the `gc` interpretation. However, maybe Go specification is really a little ambiguous here:
+
+> ...
 First, the operands of index expressions and pointer indirections
 (including implicit pointer indirections in selectors) on the left
 and the expressions on the right are all evaluated in the usual order.
 Second, the assignments are carried out in left-to-right order. 
-```
 
 Nothing more to say. Just an advice for Go programming in practice,
 don't use multi-value assignments like the ones in this article.
