@@ -82,7 +82,7 @@ Second, the assignments are carried out in left-to-right order.
 
 Nothing more to say. Just an advice for Go programming in practice,
 don't use multi-value assignments like the ones in this article.
-Split each of such multi-value assignments into multiple single-value assignment instead.
+Split each of such multi-value assignments into multiple single-value assignments instead.
 
 Finally, another reason we should try not to use multi-value assignments in Go.
 The following program should print `1` for `len(m)`, but the current gc (v1.10.3) prints it as `0` instead
