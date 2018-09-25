@@ -43,7 +43,7 @@ There are three defects in the above possible second definition:
 
 > ... Copying an interface value makes a copy of the thing stored in the interface value. If the interface value holds a struct, copying the interface value makes a copy of the struct. ...
 
-So interface types are non-reference types, at least in theory, though the standard Go compiler (gc) and gccgo both implement interface types with a reference type manner, for code execution optimization reason. On the other hand, same as function types, the interface value of any interface value is immutable internally, so without using the unsafe mechanism, there are no ways to verify whether interface types are non-reference types or reference types. In fact, if interface types are viewed as reference types, then string types should be too.
+So interface types are non-reference types, at least in theory, though the standard Go compiler (gc) and gccgo both implement interface types with a reference type manner, for code execution optimization reason. On the other hand, same as function types, the dynamic value of any interface value is immutable internally, so without using the unsafe mechanism, there are no ways to verify whether interface types are non-reference types or reference types. In fact, if interface types are viewed as reference types, then string types should be too.
 
 Another place seeming to use the _**reference type**_ terminology in official documents is [this FAQ item](https://golang.org/doc/faq#references) in the official Go FAQ:
 
