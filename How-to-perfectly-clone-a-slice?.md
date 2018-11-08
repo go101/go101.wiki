@@ -1,4 +1,4 @@
-[Go official wiki](https://github.com/golang/go/wiki/SliceTric) lists two ways to clone/copy a slice:
+[Go official wiki](https://github.com/golang/go/wiki/SliceTricks) lists two ways to clone/copy a slice:
 ```golang
 b = make([]T, len(a))
 copy(b, a)
