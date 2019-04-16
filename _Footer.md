@@ -1,5 +1,7 @@
 [Go 101](https://github.com/go101/go101) is a book focusing on Go syntax/semantics and all kinds of details.
 
+**This book is avaliable on [Kindle store](https://www.amazon.com/dp/B07Q3HWZ98) now.**
+
 Go 101 is written by [@TapirLiu](https://twitter.com/TapirLiu).
 Support this book by [playing Tapir's games](https://www.tapirgames.com):
 * [Color Infection](https://www.tapirgames.com/App/Color-Infection) - a physics based casual puzzle original game.
