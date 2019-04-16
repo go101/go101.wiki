@@ -13,7 +13,9 @@ I think a `slice of bytes` is more prone to be interpreted as a slice with an el
 
 Go specification mentions:
 ```
-As a special case, append also accepts a first argument assignable to type []byte with a second argument of string type followed by .... This form appends the bytes of the string. 
+As a special case, append also accepts a first argument assignable to
+type []byte with a second argument of string type followed by .... 
+This form appends the bytes of the string. 
 
 ...
 
