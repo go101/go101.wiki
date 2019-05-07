@@ -1,9 +1,13 @@
-[Go 101](https://github.com/go101/go101) is a book focusing on Go syntax/semantics and all kinds of details.
+[Go 101](https://github.com/go101/go101) is a book focusing on Go syntax/semantics and all kinds of details. Go 101 is written by [@TapirLiu](https://twitter.com/TapirLiu).
 
-**This book is avaliable in [Apple Books store](https://itunes.apple.com/us/book/id1459984231) and [Kindle store](https://www.amazon.com/dp/B07Q3HWZ98) now.**
+This digital versions of this book is avaliable in the following places:
+* [Apple Books store](https://itunes.apple.com/us/book/id1459984231), _$19.99_, Apple gets 30%, Tapir gets 70%.
+* [Amazon Kindle store](https://www.amazon.com/dp/B07Q3HWZ98), _$39.99_, Amazon gets 65%, Tapir gets 35%.
+* [Free ebooks](https://github.com/go101/go101/releases), including pdf, epub and azw3 formats.
 
-Go 101 is written by [@TapirLiu](https://twitter.com/TapirLiu).
-Support this book by [playing Tapir's games](https://www.tapirgames.com):
+Tapir has spent 2.5+ years on writing the Go 101 book and maintaining the [go101.org](https://go101.org) website. If you would like to support this book and this website, you can support Tapir by [making a donation (through Paypal)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=YPZGKP9TYJFFL&source=url) or [buying him a coffee](https://www.buymeacoffee.com/go101). Thank you very much!
+
+You can also support this book by [playing Tapir's games](https://www.tapirgames.com):
 * [Color Infection](https://www.tapirgames.com/App/Color-Infection) - a physics based casual puzzle original game.
 * [Rectangle Pushers](https://www.tapirgames.com/App/Rectangle-Pushers) - a casual puzzle original game.
 * [Let's Play With Particles](https://www.tapirgames.com/App/Let-Us-Play-With-Particles) - a casual action original game.
