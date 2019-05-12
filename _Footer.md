@@ -1,6 +1,7 @@
 [Go 101](https://github.com/go101/go101) is a book focusing on Go syntax/semantics and all kinds of details. Go 101 is written by [@TapirLiu](https://twitter.com/TapirLiu).
 
 The digital versions of this book are available in the following places:
+* [Leanpub store](https://leanpub.com/go101), $19.99+, Leanpub gets 20%, Tapir gets 80%.
 * [Apple Books store](https://itunes.apple.com/us/book/id1459984231), _$19.99_, Apple gets 30%, Tapir gets 70%.
 * [Amazon Kindle store](https://www.amazon.com/dp/B07Q3HWZ98), _$39.99_, Amazon gets 65%, Tapir gets 35%.
 * [Free ebooks](https://github.com/go101/go101/releases), including pdf, epub and azw3 formats.
