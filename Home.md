@@ -6,3 +6,4 @@
 * [[An ambiguity of (or dispute on) the evaluation order of LHS (left hand side) items in a multi value assignment]].
 * [[About memory ordering guarantees made by atomic operations in Go]].
 * [[About the terminology "reference type" in Go]].
+* [[The perceivable optimizations made by the standard Go compiler (gc)]].
