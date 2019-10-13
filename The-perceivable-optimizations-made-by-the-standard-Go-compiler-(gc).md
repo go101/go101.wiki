@@ -8,5 +8,6 @@ The list might be incomplete.
 1. [All sorts of](https://go101.org/article/bounds-check-elimination.html) bounds check elimination [optimizations](https://go101.org/article/tips.html#make-use-of-bce).
 1. Copying small-sized values are [specially optimized](https://go-review.googlesource.com/c/go/+/100718).
 1. Boxing pointer values into interfaces and asserting interfaces with pointer dynamic values are faster than boxing non-pointer values into interfaces and asserting interfaces with non-pointer dynamic values.
+1. One-case-plus-default-branches `select` blocks are specially optimized so their executions are as fast as a mutex lock.
 
 
