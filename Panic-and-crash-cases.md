@@ -6,7 +6,7 @@ For the standard Go compiler, the following cases will cause recoverable panics 
     * [calling a promoted value-receiver methods corresponding to a nil embedded pointer field on an interface value](https://github.com/golang/go/issues/32035).
   * Nil slice indexing.
   * Add entries to nil maps.
-  * Calling nil function values
+  * Calling nil function values.
   * Access methods of nil interface values.
 * Index out of range.
   * Index out of range when indexing array/slice elements.
