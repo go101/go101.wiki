@@ -1,10 +1,10 @@
 For the standard Go compiler, the following cases will cause panics (some of them might be compiler dependent):
 * An interger value is divided by zero.
 * Nil dereference:
-  * Nil pointer dereference, including [evaluating promoted value-receiver methods on nil embedded pointer fields](https://github.com/golang/go/issues/32021)(this behavior might be changed later, or not).
+  * Nil pointer dereference.
   * Nil slice indexing.
   * Add entries to nil maps.
-  * Evaluate nil function to call it.
+  * Calling nil function values, including [evaluating promoted value-receiver methods on nil embedded pointer fields](https://github.com/golang/go/issues/32021)(this behavior might be changed later, or not) and [calling a promoted value-receiver methods corresponding to a nil embedded pointer field on an interface value](https://github.com/golang/go/issues/32035).
   * Access methods of nil interface values.
 * Index out of range.
   * Index out of range when indexing array/slice elements.
