@@ -8,3 +8,4 @@
 * [[About the terminology "reference type" in Go]].
 * [[The perceivable optimizations made by the standard Go compiler (gc)]].
 * A summary of [[panic and crash cases]].
+* [[Unspecified behaviors in Go]].
