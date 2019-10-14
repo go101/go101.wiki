@@ -1,4 +1,4 @@
-For the standard Go compiler, the following cases will cause recoverable panics (some of them might be compiler dependent):
+For the standard Go compiler, the following cases will cause run-time recoverable panics (some of them might be compiler dependent):
 * An interger value is divided by zero.
 * Nil dereference:
   * Nil pointer dereference, including 
