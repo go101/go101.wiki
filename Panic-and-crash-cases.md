@@ -18,7 +18,7 @@ For the standard Go compiler, the following cases will cause panics (some of the
 * On 32-bit OS, applying 64 bit atomic operations on non-8-bytes aligned words.
 * ... (more? Welcome everybody to improve this list.)
 
-Crash cases (fatal unrecoverable errors):
+Crash cases, or fatal unrecoverable errors (some of them might be compiler dependent):
 * Using nil function values as goroutine start functions.
 * Stack overflow (dead loop, etc).
 * Out of memory when allocating memory.
