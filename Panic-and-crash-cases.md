@@ -1,4 +1,4 @@
-For the standard Go compiler, the following cases will cause panics:
+For the standard Go compiler, the following cases will cause panics (some of them might be compiler dependent):
 * An interger value is divided by zero.
 * Nil dereference:
   * Nil pointer dereference, including [evaluating promoted value-receiver methods on nil embedded pointer fields](https://github.com/golang/go/issues/32021)(this behavior might be changed later, or not).
