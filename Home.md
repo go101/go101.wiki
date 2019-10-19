@@ -9,3 +9,4 @@
 * [[The perceivable optimizations made by the standard Go compiler (gc)]].
 * A summary of [[panic and crash cases]].
 * [[Unspecified behaviors in Go]].
+* [[Why can't Go be as fast as C?]]
