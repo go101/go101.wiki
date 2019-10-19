@@ -4,3 +4,5 @@ The reasons why a Go program will be always slower than a well-written correspon
 3. To avoid unspecified behaviors, Go runtime needs initializing some just allocated memory, whereas sometimes [the initialization is unnecessary](https://github.com/golang/go/issues/31592).
 4. Go runtime needs running the garbage collector from time to time.
 5. ... (more? Welcome to improve this list.)
+
+But, Go programs are fast enough for most use cases. And, the safety and convenience benefits provided by Go are big advantages over C.
