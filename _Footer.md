@@ -1,4 +1,4 @@
-[Go 101](https://github.com/go101/go101) is a book focusing on Go syntax/semantics and all kinds of details. Go 101 is written by [@TapirLiu](https://twitter.com/TapirLiu).
+[Go 101](https://github.com/go101/go101) is a book focusing on Go syntax/semantics and all kinds of details. You can follow [@go100and1](https://twitter.com/go100and1) to learn some Go details, facts, tips, etc, and read some Go articles.
 
 The digital versions of this book are available in the following places:
 * [Leanpub store](https://leanpub.com/go101), $19.99+, Leanpub gets 20%, Tapir gets 80%.
