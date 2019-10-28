@@ -23,3 +23,6 @@ Crash cases, or fatal unrecoverable errors (some of them might be compiler depen
 * Stack overflow (dead loop, etc).
 * Out of memory when allocating memory.
 * Concurrent map read and map write detected.
+* All goroutines are asleep - deadlock!
+* No goroutines (main called runtime.Goexit) - deadlock!
+
