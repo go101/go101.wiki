@@ -26,3 +26,20 @@ Crash cases, or fatal unrecoverable errors (some of them might be compiler depen
 * All goroutines are asleep - deadlock!
 * No goroutines (main called runtime.Goexit) - deadlock!
 
+An example for the last crash case:
+```golang
+package main
+
+import (
+	"runtime"
+	"time"
+)
+
+func main() {
+	go func() {
+		time.Sleep(time.Second)
+	}()
+	
+	runtime.Goexit()
+}
+```
