@@ -14,3 +14,4 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
 * [[Why can't Go programs be as fast as C programs?]]
 * [[The support of builtin slice manipulations in Go is incomplete]].
 * [[The Go standard packages are not totally standard]].
+* [[Go syntax change history]].
