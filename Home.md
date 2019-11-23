@@ -1,3 +1,5 @@
+The contents of these wiki articles are not suitable to be put in the [Go 101](https://go101.org) book, so I put them here.
+
 * [How to perfectly clone a slice?](How-to-perfectly-clone-a-slice%3F)
 * [How to efficiently clone a slice?](How-to-efficiently-clone-a-slice%3F)
 * [[Some details about byte slices and rune slices in Go]].
