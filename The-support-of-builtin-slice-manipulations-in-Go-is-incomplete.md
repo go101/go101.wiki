@@ -1,0 +1,39 @@
+Go provides three built-in functions to manipulate slices:
+1. `make` is used to create a slice with specified length and capacity. All the elements are set to their zero values.
+1. `copy` is used to copy some elements from one slice to another if the two slices have identical element types.1. 
+1. `append` is used to append some elements to a base slice and result a new slice. The new slice might share elements with the base slices or not, depending on the capacity of the base slice is large enough to hold the appended elements.
+
+In fact, the `copy` function is not much essential, for it can be implemented by using `append`:
+```golang
+// Assume element type is T.
+func copy(dest, src []T) int {
+	if len(dest) < len(src) {
+		_ = append(dest[:0], src[:len(dest)]...)
+		return len(dest)
+	} else {
+		_ = append(dest[:0], src...)
+		return len(src)
+	}
+}
+```
+
+Meanwhile, the three functions can't handle all situations in the most efficient way. For example, the situation when we want to merge N slices as one new slice. Assume N is 3, the code is like:
+```golang
+func merge(x, y, z []T) []T {
+	r := make([]T, 0, len(x) + len(y) + len(z))
+	r = append(r, x...)
+	r = append(r, y...)
+	r = append(r, z...)
+	return r
+}
+```
+
+There are two problems of the above `merge` implementation:
+1. the `make` call sets all elements as zero values, which is totally unnecessary for this specified situation.
+1. the code is verbose.
+
+It looks it is easy for compilers to make an optimization to avoid the first problem.
+
+To avoid the second problem, a `merge` function call can be rewritten as one line `append(x[:len(x):len(x)], append(y[:len(y):len(y)], z...)...)`, though the one line is still not very clean, and the one line implementation needs two allocations.
+
+Does Go needs a builtin `merge` function?
