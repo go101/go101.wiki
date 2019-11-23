@@ -155,3 +155,22 @@ func main() {
 	fmt.Println(x, z)
 }
 ```
+
+**Update: the title of this wiki page is not accurate. The unspecified behavior is [not multi-value assignments specified](https://github.com/golang/go/issues/27821#issuecomment-542872680)**, For example, it is ok for the following program to print either `1 9` or `9 2`, depending on the `i` on the left is evaluated before `f()` or not.
+
+```golang
+package main
+
+var x = []int{1, 2}
+var i = 0
+
+func f() int {
+	i = 1
+	return 9
+}
+
+func main() {
+	x[i] = f()
+	println(x[0], x[1])
+}
+```
