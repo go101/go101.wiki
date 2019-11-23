@@ -10,3 +10,4 @@
 * A summary of [[panic and crash cases]].
 * [[Unspecified behaviors in Go]].
 * [[Why can't Go programs be as fast as C programs?]]
+* [[The support of builtin slice manipulations in Go is incomplete]].
