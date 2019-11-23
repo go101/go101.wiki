@@ -1,1 +1,1 @@
-[Wiki Home](./)
+[All wiki articles](./)
