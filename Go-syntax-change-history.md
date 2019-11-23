@@ -1,4 +1,4 @@
-* Go 1.2: started to support three-index slice syntax
+* Go 1.2: started to support three-index (sub-)slice syntax
 * Go 1.9: started to support type aliases
 * Go 1.13:
     1. started to support `0b` and `0B` prefixed binary integer literals
