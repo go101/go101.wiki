@@ -29,5 +29,5 @@ b = append(a[:0:0], a...)
 ```
 
 This solution guarantees that `b` is nil if `a` is nil and `b` is not nil if `a` is no nil.
-It makes using of the fact that [a slice derived from a nil slice is still a nil slice](https://go101.org/article/container.html#subslice). And the three-index subslice form ensures that the result slice will not share any elements with the source slice.
+It makes use of the fact that [a slice derived from a nil slice is still a nil slice](https://go101.org/article/container.html#subslice). And the three-index subslice form ensures that the result slice will not share any elements with the source slice.
 
