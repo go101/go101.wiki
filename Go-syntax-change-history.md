@@ -1,3 +1,5 @@
+_(The title is not precise. In fact, semantic changes are also included in the list.)_
+
 * Go 1.2: started to support three-index (sub-)slice syntax
 * Go 1.4: started to support no-iteration-variable `for-range` loop: `for range aContainer`
 * Go 1.8: ignore field tags, values of two struct types with the same underlying type can be converted to each other's type
