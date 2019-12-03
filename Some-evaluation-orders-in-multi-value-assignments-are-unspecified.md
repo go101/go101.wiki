@@ -40,12 +40,11 @@ func g(x int) (a, b int) {
 }
 
 func main() {
-	fmt.Println(g(123))
+	fmt.Println(g(0))
+	// gc prints 123 123
+	// gccgo prints 0 123
 }
 ```
-
-This time, both gccgo and gc (the standard Go compiler) print `123 123`.
-It looks gccgo is a little inconsistent with itself (but without violating the specified evaluation order rules in multi-value assignments).
 
 Then what evaluation order rules in multi-value assignments are specified in Go specification?
 Go specification defines [the usual order](https://golang.org/ref/spec#Order_of_evaluation).
