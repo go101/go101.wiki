@@ -16,3 +16,4 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
 * [[The Go standard packages are not totally standard]].
 * [[Go syntax change history]].
 * [[Go specification makes very few address alignment guarantees]].
+* [[Lacking support for immutable values is a potential security threat for Go programs]].
