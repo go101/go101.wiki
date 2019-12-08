@@ -82,7 +82,7 @@ var r = new C("bar");
 r.M();
 r.M = r.M.bind(r); // If this line is missing, 
                    // the next line will run error,
-                   // for this.name is undefined.
+                   // for this is undefined.
 g(r.M);
 ```
 
