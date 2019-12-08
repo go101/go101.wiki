@@ -43,7 +43,8 @@ func main() {
 
 For the same reason, the following program might also panic in running.
 The reason is the addresses of the `i` field of `v.y` and the `f` field of `v.z`
-might not be 8-byte aligned on 32-bit OSes.
+might not be 8-byte aligned on 32-bit OSes, but [their `Add` method apply
+64-bit atomic functions on the two fields](https://golang.org/src/expvar/expvar.go?s=1439:1469#L50).
 ```golang
 package main
 
