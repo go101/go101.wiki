@@ -81,8 +81,8 @@ function g(f) {
 var r = new C("bar");
 r.M();
 r.M = r.M.bind(r); // If this line is missing, 
-                   // the next line will run error,
-                   // for this is undefined.
+                   // the next line will run error:
+                   // TypeError: Cannot read property 'name' of undefined
 g(r.M);
 ```
 
