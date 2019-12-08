@@ -1,7 +1,9 @@
-Many articles think, and some surveys suggests, simplicity is the main reason why many people like Go.
+Many articles think, and some surveys suggest, simplicity is the main reason why Go becomes popular.
 I have different opinions.
 
-Go is not the simplest language among popular ones, nether from syntax view nor concept set view.
+Go is not the simplest language among popular ones, neither from syntax view nor concept set view.
+It is really less verbose than Java, but from the aspect of how easy to learn a language, they are on a par with each other, so simplicity is the main reason why many programmers are moving from Java to Go.
+
 In my opinion, the reason why it becomes popular depends on many factors:
 1. Go be supported by Google and embraced by the industry.
 1. Go programs have not an obvious weak point, though they are also not the strongest (comparing to other languages) in each of these points, which includes
@@ -13,17 +15,19 @@ In my opinion, the reason why it becomes popular depends on many factors:
     * good code readability
     * good cross-platform support
     * great guarantee for keeping compatibility
-1. Go supports a unique and interesting (and flexible) built-in concurrency programming model.
 1. Go filled the blank of lacking of a static language which is still much flexible in the world.
 
-Personally, I think the last factor is the main sell point of Go.
-Specifically, Go's flexibility is mainly reflect in the fact that Go supports function values perfectly.
-(Yes, there are some other designs also contribute the flexibility of Go, such as great type deduction and the channel mechanism.)
+Honestly, the second factor is the most important to Go's success.
+However, personally, I think the last factor is the main sell point of Go.
 
-For an example, 
+Specifically, Go's flexibility is mainly reflect in the following aspects:
+* great type deduction support in Go.
+* Go supports a unique and interesting (and flexible) built-in concurrency programming model.
+* Go supports function values perfectly.
 
-Of all the static languages I have used, I feel they are all too rigid, in an unexpected way.
+Let's view some examples of the last aspect.
 
+Of all the other static languages I have used, I feel they are all too rigid, in an unexpected way.
 For example, C++ doesn't support methods (member functions) as function values.
 ```
 class C {        // The class
@@ -49,7 +53,7 @@ int main() {
 
 Java even doesn't support function values.
 
-Many languages introduce lambda expressions to remove the limit to add some flexibility.
+Many languages introduce lambda expressions to add some flexibility.
 But this doesn't solve the rigid problem, member functions still can't be used as function values.
 (Supporting lambda expressions is a compensation, not a solution, to become flexible.)
 
