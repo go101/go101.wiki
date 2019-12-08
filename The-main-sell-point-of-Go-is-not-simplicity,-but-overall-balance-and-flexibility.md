@@ -3,8 +3,8 @@ I have different opinions.
 
 Go is not the simplest language among popular ones, neither from syntax view nor concept set view.
 
-In my opinion, the reason why it becomes popular depends on many factors:
-1. Go be supported by Google and embraced by the industry.
+In my opinion, the reason why Go becomes popular depends on many factors:
+1. Go is supported by Google and embraced by the industry.
 1. Go programs have not an obvious weak point, though they are also not the strongest (comparing to other languages) in each of these points, which includes
     * memory saving
     * fast warming-up
@@ -16,21 +16,21 @@ In my opinion, the reason why it becomes popular depends on many factors:
     * great guarantee for keeping compatibility
 1. Go filled the blank of lacking of a static language which is still much flexible in the world.
 
-Honestly, the second factor is the most important to Go's success.
+Honestly, the second factor is the most important one to Go's success.
 However, personally, I think the last factor is the main sell point of Go.
 
 Specifically, Go's flexibility is mainly reflect in the following aspects:
 * great type deduction support in Go.
-* Go supports a unique and interesting (and flexible) built-in concurrency programming model.
-* Go supports function values perfectly.
+* supporting a unique and interesting (and flexible) built-in concurrency programming model.
+* supporting function values perfectly.
 
 Let's view some examples of the last aspect.
 
 Of all the other static languages I have used, I feel they are all too rigid, in an unexpected way.
-For example, C++ doesn't support methods (member functions) as function values.
+For example, C++ doesn't support using methods (member functions) as function values.
 ```
-class C {        // The class
-  public:              // Access specifier
+class C {
+  public:
     void M() {}
 };
 
@@ -86,5 +86,5 @@ r.M = r.M.bind(r); // If this line is missing,
 g(r.M);
 ```
 
-Although JavaScript support function values well (despite the just mentioned drawback), now it also supports lambda expressions, which is not a necessary feature for JavaScript. I often have a feeling that JavaScript is becoming another C++ by supporting many new features in recent years in a surprising pace.
+Although JavaScript support function values well (despite the just mentioned drawback), now it also supports lambda expressions, which in fact is not a necessary feature for JavaScript. I often have a feeling that JavaScript is becoming another C++ by supporting many new features in recent years in a surprising pace.
 
