@@ -20,6 +20,8 @@ Personally, I think the last factor is the main sell point of Go.
 Specifically, Go's flexibility is mainly reflect in the fact that Go supports function values perfectly.
 (Yes, there are some other designs also contribute the flexibility of Go, such as great type deduction and the channel mechanism.)
 
+For an example, 
+
 Of all the static languages I have used, I feel they are all too rigid, in an unexpected way.
 
 For example, C++ doesn't support methods (member functions) as function values.
@@ -56,9 +58,30 @@ It really supports using member functions as function values,
 but the receiver context (or `this` in JavaScript) is lost in the process.
 Programmers must bind a member function and an object together explicitly.
 This is some weird and counter-intuitive.
+(In fact, this is not the only place exposes the weirdness of `this` context in JavaScript.)
 
+```
+class C {
+  constructor(name) {
+    this.name = name;
+  }
+  
+  M() {
+    console.log(this.name);
+  }
+}
 
+function g(f) {
+  f();
+}
 
+var r = new C("bar");
+r.M();
+r.M = r.M.bind(r); // If this line is missing, 
+                   // the next line will run error,
+                   // for this.name is undefined.
+g(r.M);
+```
 
-Surprisingly, although JavaScript support function values well (despite the just mentioned drawback), now it also supports lambda expressions, which is not a necessary feature for JavaScript. I often have a feeling that JavaScript is becoming another C++ by supporting many new features in recent years.
+Although JavaScript support function values well (despite the just mentioned drawback), now it also supports lambda expressions, which is not a necessary feature for JavaScript. I often have a feeling that JavaScript is becoming another C++ by supporting many new features in recent years in a surprising pace.
 
