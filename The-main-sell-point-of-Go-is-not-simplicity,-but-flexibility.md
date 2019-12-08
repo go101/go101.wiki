@@ -4,16 +4,61 @@ I have different opinions.
 Go is not the simplest language among popular ones, nether from syntax view nor concept set view.
 In my opinion, the reason why it becomes popular depends on many factors:
 1. Go be supported by Google and embraced by the industry.
-1. Go programs have not an obvious weak point, though they are also not the strongest in each of these points, which includes
-  * memory saving
-  * fast warming-up
-  * fast execution speed
-  * good reflection support
-  * good static analysis support (tools)
-  * good code readability
-  * good cross-platform support
-  * great guarantee for keeping compatibility
-1. Go supports a unique and interesting built-in concurrency programming model.
+1. Go programs have not an obvious weak point, though they are also not the strongest (comparing to other languages) in each of these points, which includes
+    * memory saving
+    * fast warming-up
+    * fast execution speed
+    * good reflection support
+    * good static analysis support (tools)
+    * good code readability
+    * good cross-platform support
+    * great guarantee for keeping compatibility
+1. Go supports a unique and interesting (and flexible) built-in concurrency programming model.
 1. Go filled the blank of lacking of a static language which is still much flexible in the world.
 
 Personally, I think the last factor is the main sell point of Go.
+Specifically, Go's flexibility is mainly reflect in the fact that Go supports function values perfectly.
+(Yes, there are some other designs also contribute the flexibility of Go, such as great type deduction and the channel mechanism.)
+
+Of all the static languages I have used, I feel they are all too rigid, in an unexpected way.
+
+For example, C++ doesn't support methods (member functions) as function values.
+```
+class C {        // The class
+  public:              // Access specifier
+    void M() {}
+};
+
+void f() {}
+
+void g(void (*fptr)()) {
+    fptr();
+}
+
+int main() {
+  C c;
+  
+  g(f);     // ok
+  //g(c.M); // not ok
+  
+  return 0;
+}
+```
+
+Java even doesn't support function values.
+
+Many languages introduce lambda expressions to remove the limit to add some flexibility.
+But this doesn't solve the rigid problem, member functions still can't be used as function values.
+(Supporting lambda expressions is a compensation, not a solution, to become flexible.)
+
+JavaScript is a dynamic language which supports function values.
+It really supports using member functions as function values,
+but the receiver context (or `this` in JavaScript) is lost in the process.
+Programmers must bind a member function and an object together explicitly.
+This is some weird and counter-intuitive.
+
+
+
+
+Surprisingly, although JavaScript support function values well (despite the just mentioned drawback), now it also supports lambda expressions, which is not a necessary feature for JavaScript. I often have a feeling that JavaScript is becoming another C++ by supporting many new features in recent years.
+
