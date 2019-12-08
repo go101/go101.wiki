@@ -13,7 +13,7 @@ type T = map[int]int
 
 The new specification (for Go 1.9 and later) says `we may declared methods for a defined type declared in the current package`. Because `T` is not a defined types, so we couldn't declare methods for it.
 
-The change also causes [embarrassing situation](https://github.com/golang/example/tree/master/gotypes#named-types).
+The change also causes [an embarrassing situation](https://github.com/golang/example/tree/master/gotypes#named-types).
 
 In consideration of the above problems, I suggest that [it might be a good idea to revert the `defined type` definition to `named type`, and not call type alias as types, but just say "a type alias represents a type"](https://github.com/golang/go/issues/35091), to keep the explanations in old tutorial/articles still valid and avoid the just mentioned embarrassing situation.
 
