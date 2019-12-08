@@ -2,7 +2,6 @@ Many articles think, and some surveys suggest, simplicity is the main reason why
 I have different opinions.
 
 Go is not the simplest language among popular ones, neither from syntax view nor concept set view.
-It is really less verbose than Java, but from the aspect of how easy to learn a language, they are on a par with each other, so simplicity is the main reason why many programmers are moving from Java to Go.
 
 In my opinion, the reason why it becomes popular depends on many factors:
 1. Go be supported by Google and embraced by the industry.
