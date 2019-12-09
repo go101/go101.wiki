@@ -51,6 +51,8 @@ int main() {
 }
 ```
 
+(Yes, we can use the following shown JavaScript way with the help of `std::bind` and `std::function` to use member functions as callbacks, but this is so weird and unnatural.)
+
 Java even doesn't support function values. A single-method interface is needed to simulate function callbacks.
 
 Many languages introduce lambda expressions to add some flexibility.
@@ -87,5 +89,5 @@ r.M = r.M.bind(r); // If this line is missing,
 g(r.M);
 ```
 
-Although JavaScript support function values well (despite the just mentioned drawback), now it also supports lambda expressions, which in fact is not a necessary feature for JavaScript. I often have a feeling that JavaScript is becoming another C++ by supporting many new features (with duplicated functionalities) in recent years in a surprising pace, which results that there are many ways to do the same thing in modern JavaScript.
+Although JavaScript support function values well (despite the just mentioned drawback), now it also supports arrow functions (kind of lambda expressions), which in fact is not a necessary feature for JavaScript. I often have a feeling that JavaScript is becoming another C++ by supporting many new features (with duplicated functionalities) in recent years in a surprising pace, which results that there are many ways to do the same thing in modern JavaScript.
 
