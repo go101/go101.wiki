@@ -51,7 +51,7 @@ int main() {
 }
 ```
 
-Java even doesn't support function values.
+Java even doesn't support function values. A single-method interface is needed to simulate function callbacks.
 
 Many languages introduce lambda expressions to add some flexibility.
 But this doesn't solve the rigid problem, member functions still can't be used as function values.
