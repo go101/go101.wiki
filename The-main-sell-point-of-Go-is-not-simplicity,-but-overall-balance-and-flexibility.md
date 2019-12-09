@@ -73,7 +73,7 @@ int main() {
 }
 ```
 
-(Yes, we can use the following shown JavaScript way with the help of `std::bind` and `std::function` to use member functions as callbacks, but this is so weird and unnatural.)
+(Yes, we can use the following shown JavaScript way with [the help of `std::bind` and `std::function`](https://gist.github.com/go101/28ecd6ad2425898f2cbf68b7302bd95f) to use member functions as callbacks, but this is so weird, verbose, and unnatural.)
 
 Java even doesn't support function values. A single-method interface is needed to simulate function callbacks.
 
