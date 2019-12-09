@@ -27,6 +27,28 @@ Specifically, Go's flexibility is mainly reflect in the following aspects:
 
 Let's view some examples of the last aspect.
 
+In Go, we can use methods as general function values:
+```golang
+package main
+
+type C struct {
+	Name string
+}
+
+func (c *C) M() {
+	println(c.Name)
+}
+
+func g(f func()) {
+	f()
+}
+
+func main() {
+    var c = C{"foo"}
+    g(c.M) // foo
+}
+```
+
 Of all the other static languages I have used, I feel they are all too rigid, in an unexpected way.
 For example, C++ doesn't support using methods (member functions) as function values.
 ```
