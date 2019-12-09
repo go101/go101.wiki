@@ -51,7 +51,7 @@ func main() {
 
 Of all the other static languages I have used, I feel they are all too rigid, in an unexpected way.
 For example, C++ doesn't support using methods (member functions) as function values.
-```
+```C++
 class C {
   public:
     void M() {}
@@ -88,7 +88,7 @@ Programmers must bind a member function and an object together explicitly.
 This is some weird and counter-intuitive.
 (In fact, this is not the only place exposes the weirdness of `this` context in JavaScript.)
 
-```
+```JavaScript
 class C {
   constructor(name) {
     this.name = name;
