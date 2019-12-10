@@ -5,7 +5,7 @@ Go is not the simplest language among popular ones, it is neither from syntax vi
 
 In my opinion, the reason why Go becomes popular depends on many factors:
 1. Go is supported by Google and embraced by the industry.
-1. Go programs have not an obvious weak point, though they are also not the strongest (comparing to other languages) in each of these points, which includes
+1. Go programs have not an obvious weak point, though they are also not the strongest (comparing to other languages), in each of these points, which includes
     * memory saving
     * fast warming-up
     * fast execution speed
@@ -14,7 +14,7 @@ In my opinion, the reason why Go becomes popular depends on many factors:
     * good code readability
     * good cross-platform support
     * great guarantee for keeping compatibility
-    * not complex
+    * low complexity
 1. Go filled the blank of lacking of a static language which is still much flexible in the world.
 
 Honestly, the second factor is the most important one to Go's success.
