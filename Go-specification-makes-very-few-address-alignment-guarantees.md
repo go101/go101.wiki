@@ -24,7 +24,7 @@ other types               size of a native word (4 for 32-bit arch, 8 for 64-bit
 
 Some standard packages comply with the guarantees made by `gc` and `gccgo` instead of Go specification. For example,  [the implementation of `sync.WaitGroup`](https://github.com/golang/go/blob/master/src/sync/waitgroup.go#L23) assume the address alignment guarantee of `uint32` values is `4`.
 
-At least up to Go 1.13, the 64-bit atomic functions provided in the `sync/atomic` standard package require [the operated arguments must be 8-byte aligned](https://golang.org/pkg/sync/atomic/#pkg-note-BUG), so the following program might panic on 32-bit OSes, because the address of `v.y` is not 8-bytes aligned, which is possible.
+At least up to Go 1.13, the 64-bit atomic functions provided in the `sync/atomic` standard package require [the operated arguments must be 8-byte aligned](https://golang.org/pkg/sync/atomic/#pkg-note-BUG), so the following program might panic on 32-bit OSes, because the address of `v.y` is not guaranteed to be 8-bytes aligned, which is possible.
 ```golang
 package main
 
