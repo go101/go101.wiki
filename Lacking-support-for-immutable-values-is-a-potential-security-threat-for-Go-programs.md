@@ -6,3 +6,4 @@ Now, many package-level exported variables in standard packages are just variabl
 The variables can be modify by any third-party packages.
 This might be exploited by some elaborately designed malicious packages.
 Some malicious code is easy to be detected, bu such ones are hard to.
+Might vet or linters be helpful here to detect such threats?
