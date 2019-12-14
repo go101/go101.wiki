@@ -6,7 +6,7 @@ At least, there are several other popular language which are also easy to learn 
 
 In my opinion, the reason why Go becomes popular depends on many factors:
 1. Go is supported by Google and embraced by the industry.
-1. Go programs have not an obvious weak point, though they are also not the strongest (comparing to other languages), in each of these points, which includes
+1. Go programs have not an obvious weak point (except lack of generics and immutable value support), though they are also not the strongest (comparing to other languages), in each of these points, which includes
     * memory saving
     * fast warming-up
     * fast execution speed
