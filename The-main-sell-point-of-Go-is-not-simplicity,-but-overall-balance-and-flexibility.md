@@ -2,7 +2,7 @@ Many articles think, and some surveys suggest, simplicity is the main reason why
 I have different opinions.
 
 Go is not the simplest language among popular ones, it is neither from syntax view nor concept set view.
-At least, there are several other popular languages are also simple and easy to learn as Go.
+At least, there are several other popular language which are also easy to learn as Go and on a par with Go from the simplicity view.
 
 In my opinion, the reason why Go becomes popular depends on many factors:
 1. Go is supported by Google and embraced by the industry.
