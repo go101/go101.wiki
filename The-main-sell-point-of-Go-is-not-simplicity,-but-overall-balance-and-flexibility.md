@@ -16,7 +16,7 @@ In my opinion, the reason why Go becomes popular depends on many factors:
     * good cross-platform support
     * great guarantee for keeping compatibility
     * low complexity
-1. Go filled the blank of lacking of a static language which is still much flexible in the world.
+1. Go filled the blank of lack of a static language which is still much flexible in the world.
 
 Honestly, the second factor is the most important one to Go's success.
 However, personally, I think the last factor is the main sell point of Go.
