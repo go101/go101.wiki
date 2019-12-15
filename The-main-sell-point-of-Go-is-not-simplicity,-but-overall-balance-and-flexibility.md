@@ -87,7 +87,7 @@ It really supports using member functions as function values,
 but the receiver context (or `this` in JavaScript) is lost in the process.
 Programmers must bind a member function and an object together explicitly.
 This is some weird and counter-intuitive.
-(In fact, this is not the only place exposes the weirdness of `this` context in JavaScript.)
+(In fact, this is not the only place which exposes the weirdness of `this` context in JavaScript.)
 
 ```JavaScript
 class C {
