@@ -22,6 +22,7 @@ Crash cases, or fatal unrecoverable errors (some of them might be compiler depen
 * Using nil function values as goroutine start functions.
 * Stack overflow (dead loop, etc).
 * Out of memory when allocating memory.
+* Segmentation violation (generally by using `unsafe.Pointer` wrongly).
 * Concurrent map read and map write detected.
 * All goroutines are asleep - deadlock!
 * No goroutines (main called runtime.Goexit) - deadlock!
