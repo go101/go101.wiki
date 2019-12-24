@@ -19,7 +19,7 @@ func main() {
 }
 ```
 
-What will the example program print? Please think for a moment. The answer is provide below.
+What will the example program print? Please think for a moment. The answer is provided below.
 You can also copy and paste the code then run it for the answer. But **_please note that, don't paste the code in an IDE which will do automatically go-formatting. It is best to paste the code in a notepad alike program_**.
 
 ↓
