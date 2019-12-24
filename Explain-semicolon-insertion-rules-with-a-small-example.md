@@ -20,7 +20,7 @@ func main() {
 ```
 
 What will the example program print? Please think for a moment. The answer is provide below.
-You can also copy and paste the code then run it for the answer. But **please note that, don't paste the code in an IDE which will do automatically go-formatting. It is best to paste code in a notepad alike program**.
+You can also copy and paste the code then run it for the answer. But **please note that, don't paste the code in an IDE which will do automatically go-formatting. It is best to paste the code in a notepad alike program**.
 
 ↓
 
@@ -132,3 +132,4 @@ func main() {
 
 This is why the example program will print `XXXXXXXXXX` instead of `XOXOXOXOXO`.
 
+The article [line breaks rules in Go](https://go101.org/article/line-break-rules.html) mentions semicolon insertion related details.
