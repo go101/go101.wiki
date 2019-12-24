@@ -19,3 +19,4 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
 * [[Lacking support for immutable values is a potential security threat for Go programs]].
 * [[The main sell point of Go is not simplicity, but overall balance and flexibility]].
 * [[What are named types?]]
+* [[Explain semicolon insertion rules with a small example]].
