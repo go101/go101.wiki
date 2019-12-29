@@ -22,3 +22,4 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
 * [[Explain semicolon insertion rules with a small example]].
 * [[Small design details I like in Go]].
 * [[A small detail about using value methods as function values]].
+* [[Why Go supports multi value assignments and the influences of this decision]].
