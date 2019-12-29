@@ -53,7 +53,7 @@ v1, err := g()
 </tr>
 </table>
 
-Surely, another reason of why to support short variable declarations is to use short variable declarations as simple statements to appear at some portions of all kinds of control flow code blocks. For aesthetic reasons, standard variable declarations are not suitable to be used as simple statements. For example, the following code is some ugly:
+Surely, another reason of why to support short variable declarations is to use short variable declarations as simple statements at some portions of all kinds of control flow code blocks. For aesthetic reasons, standard variable declarations are not suitable to be used as simple statements. For example, the following code is some ugly:
 ```golang
 for var v, err = f(); err != nil {
     ...
