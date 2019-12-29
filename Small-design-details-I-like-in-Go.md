@@ -9,4 +9,4 @@
 1. Go supports declaring types in function bodies.
 1. [The type deduction rule for the left untyped operand of a bit-shift operation depends on whether or not the right operand is a constant](https://go101.org/article/details.html#type-deduction-in-bit-shift).
 1. [In some scenarios, it is ok to use array pointers as arrays](https://go101.org/article/details.html#use-pointer-as-array).
-
+1. Go disallows cyclic imports.
