@@ -1,0 +1,86 @@
+Why does Go supports multi-value assignments?
+I believe that the main reason is Go prefers explicit error results and at the same time tries to avoid declaring many small structs with an `error` field.
+
+The design decision is generally good, but there are some unexpected influences.
+
+One consequence is the design decision brings [some complexities in assignment implementations](https://go101.org/article/evaluation-orders.html), which is [prone to](https://github.com/golang/go/issues/24448) causing [some bugs](https://github.com/golang/go/issues/23017) and [some](https://github.com/golang/go/issues/15620) [disputes](https://github.com/golang/go/issues/23188#issuecomment-403951267).
+
+Multi-value assignments need multi-value expressions.
+Unlike lua language, Go doesn't allow mixing a multi-value expression with other expressions to appear in the same containing multi-value expression. For example, the following uses of the `f()` calls are illegal:
+```golang
+func f() (int, int) {
+    return 1, 2
+}
+
+var a, b, c = 0, f()
+var x = make([]int, f())
+var _, _ = fmt.Println(f(), f())
+```
+
+Another influence is the born of short variable declarations.
+To make the following code at left more compact and cleaner,
+
+<table>
+<tr>
+<th>
+using standard variable declarations
+</th>
+<th>
+using short variable declarations
+</th>
+</tr>
+<tr>
+<td>
+
+```golang
+var v0, err = f()
+...
+var v1 T1
+v1, err = g()
+```
+
+</td>
+<td>
+
+```golang
+v0, err := f()
+...
+v1, err := g()
+...
+```
+
+</td>
+</tr>
+</table>
+
+Surely, another reason of why to support short variable declarations is to use short variable declarations as simple statements to appear at some portions of all kinds of control flow code blocks. For aesthetic reasons, standard variable declarations are not suitable to be used as simple statements. For example, the following code is some ugly:
+```golang
+for var v, err = f(); err != nil {
+    ...
+}
+```
+
+There is a famous trap almost every new gophers ever dropped in it.
+```golang
+func f() err {
+    v1 , err := f()
+    if err ! = nil {
+        // Many new gophers would think the below err
+        // is just a re-declaration of the outer one.
+        // In fact, it is a totally new-declared one.
+        v2, err := g()
+        if err != nil {
+            return err
+        }
+        v1 = v2
+    }
+
+    // use v1 ...
+
+    return err
+}
+```
+
+
+
+
