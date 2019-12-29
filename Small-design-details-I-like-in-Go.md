@@ -1,5 +1,5 @@
 
-1. Go supports using `aValue.Method` as a function value without losing the `aValue` context. This is a so natural feature but I find that [no other popular languages support it (or support it well)](The-main-sell-point-of-Go-is-not-simplicity%2C-but-overall-balance-and-flexibility).
+1. Go supports using `aValue.Method` as a function value without losing the `aValue` context. This is a so natural feature but I find that [no other popular languages I have ever learned support it (or support it well)](The-main-sell-point-of-Go-is-not-simplicity%2C-but-overall-balance-and-flexibility).
 1. Go supports declaring methods for any kinds of types
 1. Go supports using different import names to distinguish same-name imported packages.
 1. Except rare dot import style uses, Go forces using `pkg.` prefix to reference resources from imported packages (though personally, I think `pkg::` would be a little more readable).
