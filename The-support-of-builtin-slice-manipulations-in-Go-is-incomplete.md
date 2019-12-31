@@ -38,4 +38,4 @@ To avoid the second problem, a `merge` function call can be rewritten as one lin
 
 Does Go needs a builtin `func merge(...[]T) []T` function?
 
-Another missed functionality is deriving an array from a slice without duplicating the underlying elements.
+Another missed functionality is deriving an array from a slice safely without duplicating the underlying elements.
