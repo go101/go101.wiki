@@ -23,5 +23,3 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
 * [[Small design details I like in Go]].
 * [[A small detail about using value methods as function values]].
 * [[Why Go supports multi value assignments and the influences of this decision]].
-* [[The tradoffs made in Go design]].
-* [[Go criticisms]].
