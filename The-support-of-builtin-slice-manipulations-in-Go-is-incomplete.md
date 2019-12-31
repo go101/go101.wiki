@@ -46,9 +46,12 @@ type S struct {
 }
 
 func f(v []int)
-    var a = [5]int(v) // no new element space will be allocated for a, it will share the element space with v.
+    // No new element space will be allocated for a.
+    // It will share the element space with v.
+    var a = [5]int(v)
     ... // use a
     var s = S {
+        // s.Foo will share the element space with v and a.
         Foo: [6]int(v),
     }
     ...
