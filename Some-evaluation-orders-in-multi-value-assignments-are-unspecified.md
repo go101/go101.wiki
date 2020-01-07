@@ -18,10 +18,13 @@ func main() {
 ```
 
 Many gophers may expect it prints `0 123`, which is also the print result of gccgo (v8.1.0).
-However, the standard Go compiler (v1.10.3) prints `123 123` instead.
+However, the standard Go compiler (v1.10.3, gc) prints `123 123` instead.
 
 Which result is correct? In fact, both ones are correct.
 The reason is some evaluation orders in multi-value assignments are unspecified.
+
+It is interesting that if the line `y, z := x, f(&x)` is changed to `var y, z = x, f(&x)`,
+then both gc and gccgo prints `0 123`. (The inconsistency of gc doesn't means there is a bug in gc.)
 
 Let's view another a bit modified example:
 
