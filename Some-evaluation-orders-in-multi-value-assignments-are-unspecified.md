@@ -155,7 +155,7 @@ func main() {
 }
 ```
 
-**Update: the title of this wiki page is not accurate. The unspecified behavior is [not multi-value assignments specified](https://github.com/golang/go/issues/27821#issuecomment-542872680)**, For example, it is ok for the following program to print either `1 9` or `9 2`, depending on the `i` on the left is evaluated before `f()` or not.
+**Update: the title of this wiki page is not accurate. The unspecified behavior is [not multi-value assignments specific](https://github.com/golang/go/issues/27821#issuecomment-542872680)**, For example, it is ok for the following program to print either `1 9` or `9 2`, depending on the `i` on the left is evaluated before `f()` or not.
 
 ```golang
 package main
