@@ -24,7 +24,7 @@ Which result is correct? In fact, both ones are correct.
 The reason is some evaluation orders in multi-value assignments are unspecified.
 
 It is interesting that if the line `y, z := x, f(&x)` is changed to `var y, z = x, f(&x)`,
-then both gc and gccgo prints `0 123`. (The inconsistency of gc doesn't means there is a bug in gc.)
+then both gc and gccgo print `0 123`. (The inconsistency of gc doesn't means there is a bug in gc.)
 
 Let's view another a bit modified example:
 
