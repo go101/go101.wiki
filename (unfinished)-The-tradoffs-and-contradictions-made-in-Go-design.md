@@ -12,7 +12,7 @@ Though this is not bad as it looks.
 
 ### Programming with Go channels are flexible and enjoyable, but it is so enjoyable that some Go programmers would still like using channels to implement something even if channel is not the best solution for the job.
 
-And many new gophers often overestimate their understanding of Go channels so that some buggy code will be written when using channels.
+And many new gophers often overestimate their understanding of Go channels so that some racing code will be written when using channels.
 
 ### For consistency, Go uses `nil` as the zero values of many kinds of types, interfaces and non-interfaces. However the result of comparing nil interface and nil non-interface confuses many new gophers.
 
