@@ -15,3 +15,6 @@
 * https://github.com/go101/immutable-value-proposal: A proposal to support read-only and immutable values in Go
 * https://docs.google.com/document/d/1-NzIYu0qnnsshMBpMPmuO21qd8unlimHgKjRD9qwp2A/edit: Evaluation of read-only slices
   * and https://docs.google.com/document/d/1UKu_do3FRvfeN5Bb1RxLohV-zBOJWTzX0E8ZU1bkqX0/edit#heading=h.2wzvdd6vdi83: Read-only slice proposal
+
+
+(welcome everyone improve this list)
