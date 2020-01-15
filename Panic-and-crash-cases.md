@@ -83,7 +83,7 @@ var Golang = "Golang"                                   // causes panicking
 
 func main() {
 	var goland = String2ByteSlice(Golang)
-	goland[5] = 'd' // 
+	goland[5] = 'd' // fatal error: unexpected fault address
 	fmt.Printf("%s\n", goland)
 }
 ```
