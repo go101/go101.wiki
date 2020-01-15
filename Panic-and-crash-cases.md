@@ -25,6 +25,7 @@ Crash cases, or fatal unrecoverable errors (some of them might be compiler depen
 * Segmentation violation (generally by using `unsafe.Pointer` wrongly).
 * Concurrent map read and map write detected.
 * All goroutines are asleep - deadlock!
+* Modify immutable memory zone (mainly through unsafe ways. See the last example below.).
 * No goroutines (main called runtime.Goexit) - deadlock!
 
 An example for the last crash case:
@@ -42,5 +43,47 @@ func main() {
 	}()
 	
 	runtime.Goexit()
+}
+```
+
+An example of modifying immutable memory zone:
+```golang
+package main
+
+import (
+	"fmt"
+	"strings"
+	"unsafe"
+)
+var _ = strings.Join
+
+type SliceHeader struct {
+	Data unsafe.Pointer
+	Len  int
+	Cap  int
+}
+
+type StringHeader struct {
+	Data unsafe.Pointer
+	Len  int
+}
+
+func String2ByteSlice(str string) (bs []byte) {
+	strHdr := (*StringHeader)(unsafe.Pointer(&str))
+	sliceHdr := (*SliceHeader)(unsafe.Pointer(&bs))
+	sliceHdr.Data = strHdr.Data
+	sliceHdr.Len = strHdr.Len
+	sliceHdr.Cap = strHdr.Len
+
+	return
+}
+
+//var Golang = strings.Join([]string{"Go", "lang"}, "") // not cause panicking
+var Golang = "Golang"                                   // causes panicking
+
+func main() {
+	var goland = String2ByteSlice(Golang)
+	goland[5] = 'd' // 
+	fmt.Printf("%s\n", goland)
 }
 ```
