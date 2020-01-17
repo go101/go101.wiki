@@ -13,6 +13,12 @@ the underlying bytes need to be duplicated. However, in practice, most implement
 do obey our expectation: they don't modify the byte elements of the passed arguments.
 So in practice, it is unnecessary to duplicate the underlying bytes when strings are passed as arguments.
 
+Please read the related issues for more information:
+* https://github.com/golang/go/issues/18822: optimize Write([]byte(stringVal)) to not copy the string
+* https://github.com/golang/go/issues/2205: read-only escape analysis and avoiding string <-> []byte copies
+* https://github.com/golang/go/issues/13848: optimize WriteTo to use an intermediate buffer for large strings
+* https://github.com/golang/go/issues/26210: os.File.WriteString() makes a copy of the string
+
 It is quite hard for compilers and runtime to detect whether or not some `Write` alike functions will modify
 the byte elements of their `[]byte` parameters. So here I made a proposal by introducing a new builtin type
 `bytesview` to provide more information for compilers.
@@ -20,7 +26,8 @@ the byte elements of their `[]byte` parameters. So here I made a proposal by int
 The proposal:
 
 > `[]byte` values can be converted to `bytesview` type, implicitly.
-> When a []byte value is converted to `bytesview` value, no duplication for byte elements is needed.
+> When a `[]byte` value `x` is converted to `bytesview` value `y`, no duplication for byte elements is needed.
+> This results `y.cap == x.len`.
 >
 > `string` values can be concerted to `bytesview` type, implicitly.
 > When a `string` value `x` is converted to `bytesview` value `y`, no duplication for byte elements is needed.
@@ -33,6 +40,9 @@ The proposal:
 > When a `bytesview` value `x` is converted to `[]byte`, a duplication for byte elements is always needed.
 >
 > Elements of `bytesview` values can't be modified, and can't be taken addresses.
+> Deriving from `bytesview` values results `bytesview` values.
+> `bytesview` values may not be used as the first arguments of `append` and `copy` calls.
+> The second parameters of the builtin function `append` and `copy` are viewed as `bytesview` values.
 
 Under this proposal, the `io.Writer` interface can be defined as
 ```golang
@@ -42,3 +52,4 @@ type Writer interface {
 ```
 
 Then, either `[]byte` or `string` values can be passed to the `Write` methods, and no duplication for byte elements is needed when `string` values are passed.
+
