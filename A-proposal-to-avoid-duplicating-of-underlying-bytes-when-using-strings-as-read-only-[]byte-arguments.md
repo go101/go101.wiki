@@ -8,7 +8,7 @@ type Writer interface {
 Implementations of the `Write` method are expected not to modify the elements of the passed arguments.
 But currently Go doesn't support declaring read-only parameters, so in theory there is no way to prevent
 an implementation from violating the expectation. For this reason, if we want to pass a string as
-argument to the `Write` method, the string must be converted to `[]byte` type. In the conversion,
+argument to the `Write` method, the string must be converted to `[]byte` type firstly. In the conversion,
 the underlying bytes need to be duplicated. However, in practice, most implementations of the `Write` method
 do obey our expectation: they don't modify the byte elements of the passed arguments.
 So in practice, it is unnecessary to duplicate the underlying bytes when strings are passed as arguments.
