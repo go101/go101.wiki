@@ -6,9 +6,35 @@ One one hand, implicit implementation increases the flexibility and convenience 
 
 And short variable declarations in nested scopes will cause some confusions for new gophers.
 
-### Go promotes simplicity, but `if err != nil {...}` leads to much verbosity.
+### Go promotes simplicity, but verbosity exists in several places.
 
-Though this is not bad as it looks.
+1. The `if err != nil {...}` boilerplate.
+
+2. To make a local function call itself, its type literal must present twice.
+
+```golang
+func _() {
+    var f func(int) string
+    f = func(n int) string {
+        ...
+        return f(n - 1)
+    }
+}
+```
+
+3. The latter two indexes in the three-index re-slice forms must both present.
+
+```golang
+type Config struct {
+    Field []string
+}
+
+func _(c Config) {
+    ...
+    v := append(c.Field[:len(c.Field):len(c.Field)], "abc", "def")
+    ...
+}
+```
 
 ### Programming with Go channels are flexible and enjoyable, but it is so enjoyable that some Go programmers would still like using channels to implement something even if channel is not the best solution for the job.
 
