@@ -11,7 +11,7 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
 * [[The perceivable optimizations made by the standard Go compiler (gc)]].
 * A summary of [[panic and crash cases]].
 * [[Unspecified behaviors in Go]].
-* [[Why can't Go programs be as fast as C programs?]]
+* [[Why can't Go programs run as fast as C programs?]]
 * [[The support of builtin slice manipulations in Go is incomplete]].
 * [[The Go standard packages are not totally standard]].
 * [[Go syntax change history]].
