@@ -53,3 +53,4 @@ type Writer interface {
 
 Then, either `[]byte` or `string` values can be passed to the `Write` methods, and no duplication for byte elements is needed when `string` values are passed.
 
+In fact, some (but not all) common functions between the standard `strings` and `bytes` packages can be put in a `bytesview` package to avoid duplicated code.
