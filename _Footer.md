@@ -9,4 +9,4 @@ The digital versions of this book are available in the following places:
 Tapir has spent 3+ years on writing the Go 101 book and maintaining the [go101.org](https://go101.org) website. New contents will continue being added to the book and the website from time to time. If you would like to, you can also support this book by [playing Tapir's games](https://www.tapirgames.com) (for both Android and iPhone/iPad):
 * [Color Infection](https://www.tapirgames.com/App/Color-Infection) (★★★★★) - a physics based casual puzzle original game.
 * [Rectangle Pushers](https://www.tapirgames.com/App/Rectangle-Pushers) (★★★★★) - a casual puzzle original game.
-* [Let's Play With Particles](https://www.tapirgames.com/App/Let-Us-Play-With-Particles) (★★★★★) - a casual action original game.
+* [Let's Play With Particles](https://www.tapirgames.com/App/Let-Us-Play-With-Particles) - a casual action original game.
