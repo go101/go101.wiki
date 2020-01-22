@@ -25,3 +25,4 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
 * [[Why Go supports multi value assignments and the influences of this decision]].
 * [[Go immutable value proposal list]].
 * [[A proposal to avoid duplicating underlying bytes when using strings as read only []byte arguments]].
+* [[An immutable value proposal to let Go support final exported values]].
