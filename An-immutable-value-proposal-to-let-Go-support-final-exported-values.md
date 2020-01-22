@@ -1,6 +1,3 @@
-(This post is moved here per @ianlancetaylor's suggestion.)
-
-I like this proposal and I made a proposal which specifies more detailed rules for all kinds of operations and provides a possible implementation.
 
 The following proposal should keep compatibility if it re-uses the `const` keyword instead of using a new keyword `final`.
 
