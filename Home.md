@@ -9,7 +9,7 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
 * Assignments related:
    * [[Some evaluation orders in multi value assignments are unspecified]].
    * [[An ambiguity of (or dispute on) the evaluation order of LHS (left hand side) items in a multi value assignment]].
-   * [[Why Go supports multi value assignments and the influences of this decision]].assignment]].
+   * [[Why Go supports multi value assignments and the influences of this decision]].
 * [[About memory ordering guarantees made by atomic operations in Go]].
 * [[About the terminology "reference type" in Go]].
 * [[Why can't Go programs run as fast as C programs?]]
