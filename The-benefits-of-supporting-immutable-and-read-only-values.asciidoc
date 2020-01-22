@@ -39,7 +39,7 @@ func Index(s, sep []byte:readonly) int
 ### Immutable and read-only values provide compiler/runtime more optimization chances
 
 * no needs to duplicate the underlying bytes in some conversions between strings and byte slices.
-* more BCE (bound check eliminate) chances. 
+* more BCE (bound check eliminate) optimization chances. 
 
 ### References:
 * https://docs.google.com/document/d/1-NzIYu0qnnsshMBpMPmuO21qd8unlimHgKjRD9qwp2A
