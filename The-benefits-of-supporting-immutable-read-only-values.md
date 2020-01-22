@@ -16,7 +16,7 @@ Now, many functions in the `strings` and `bytes` standard package have similar f
 * no needs to duplicate the underlying bytes in some conversions between strings and byte slices.
 * more BCE (bound check eliminate) chances. 
 
-References:
+### References:
 * https://docs.google.com/document/d/1-NzIYu0qnnsshMBpMPmuO21qd8unlimHgKjRD9qwp2A
 * https://github.com/romshark/Go-1-2-Proposal---Immutability#12-benefits
 * https://github.com/golang/go/issues/22876
