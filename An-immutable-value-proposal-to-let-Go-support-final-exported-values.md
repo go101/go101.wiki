@@ -1,7 +1,7 @@
 
 The following proposal should keep compatibility if it re-uses the `const` keyword instead of using a new keyword `final`.
 
-_(The following is moved from https://github.com/golang/go/issues/36528)_
+_(The following is moved to https://github.com/golang/go/issues/6386#issuecomment-574434386 from https://github.com/golang/go/issues/36528)_
 
 =====================
 
