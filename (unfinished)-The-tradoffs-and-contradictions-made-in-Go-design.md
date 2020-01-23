@@ -63,7 +63,7 @@ This also causes many small inconsistencies in Go (though Go is quite consistent
 
 ### To ease code parser implementation, cyclic dependencies are disallowed, which makes standard packages too discrete so that even a simple Go program will import many standard packages.
 
-On the other hand, this makes many custom packages huge to avoid cyclic dependencies when the huge package is split into many easy-managed small packages.
+On the other hand, this makes many custom packages huge. (Cyclic dependencies happen easily when the huge package is split into many easy-managed small packages.)
 
 
 ----
