@@ -57,6 +57,8 @@ And the inconvenient way can't still solve all the problems.
 
 Generic. Code generation is so ugly, k8s code base is typical negative example.
 
+This also causes many small inconsistencies in Go (though Go is quite consistent in big view).
+
 ### Disallow cyclic dependencies, which makes standard packages too discrete so that even a simple Go program will import many standard packages.
 
 On the other hand, this makes many custom packages huge to avoid cyclic dependencies when the huge package is split into many easy-managed small packages.
