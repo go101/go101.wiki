@@ -48,5 +48,12 @@ Some related proposals. (ToDo)
 
 ### The semicolon insertion rule ease the code parser implementation and unify code styles of different Go programmers, but many Go programmers think these rules limit their freedom.
 
+### Discard some features to ease Go programming but sometimes cause many inconveniences for lack of these features.
 
+Immutable export package-level variables, so we must write a function to return the immutable values.
+And the inconvenient way can't still solve all the problems.
+
+Generic. Code generation is so ugly, k8s code base is typical negative example.
+
+----
 * ... (unfinished)
