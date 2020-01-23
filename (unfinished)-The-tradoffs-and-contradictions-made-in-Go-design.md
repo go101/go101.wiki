@@ -46,8 +46,6 @@ Some related proposals. (ToDo)
 
 ### Multi-value expressions and assignments make Go code less verbose, but also lead to [the complexity in expression evaluation order and the famous short variable declaration trap](Why Go supports multi value assignments and the influences of this decision).
 
-### The semicolon insertion rule ease the code parser implementation and unify code styles of different Go programmers, but many Go programmers think these rules limit their freedom.
-
 And some core team members refuse to add some new features for the features need some adjustments on the parser code.
 
 ### Discard some features to ease Go programming but sometimes cause many inconveniences for lack of these features.
@@ -59,7 +57,11 @@ Generic. Code generation is so ugly, k8s code base is typical negative example.
 
 This also causes many small inconsistencies in Go (though Go is quite consistent in big view).
 
-### Disallow cyclic dependencies, which makes standard packages too discrete so that even a simple Go program will import many standard packages.
+### The semicolon insertion rule ease the code parser implementation and unify code styles of different Go programmers, but many Go programmers think these rules limit their freedom.
+
+
+
+### To ease code parser implementation, cyclic dependencies are disallowed, which makes standard packages too discrete so that even a simple Go program will import many standard packages.
 
 On the other hand, this makes many custom packages huge to avoid cyclic dependencies when the huge package is split into many easy-managed small packages.
 
