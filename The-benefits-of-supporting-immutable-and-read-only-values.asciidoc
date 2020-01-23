@@ -45,6 +45,7 @@ func Index(s, sep []byte:readonly) int
 many optimizations through static analyzing will become possible
 * no needs to duplicate the underlying bytes in some conversions between strings and byte slices.
 * more BCE (bound check eliminate) optimization opportunities. 
+* ...
 
 ### References:
 
