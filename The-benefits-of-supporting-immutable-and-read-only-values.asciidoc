@@ -36,10 +36,10 @@ For example, the following function accepts both string and byte slice arguments
 func Index(s, sep []byte:readonly) int
 ```
 
-### Immutable and read-only values provide compiler/runtime more optimization chances
+### Immutable and read-only values provide compiler/runtime more optimization opportunities
 
 * no needs to duplicate the underlying bytes in some conversions between strings and byte slices.
-* more BCE (bound check eliminate) optimization chances. 
+* more BCE (bound check eliminate) optimization opportunities. 
 
 ### References:
 
