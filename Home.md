@@ -10,11 +10,6 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
    * [[Some evaluation orders in multi value assignments are unspecified]].
    * [[An ambiguity of (or dispute on) the evaluation order of LHS (left hand side) items in a multi value assignment]].
    * [[Why Go supports multi value assignments and the influences of this decision]].
-* [[About memory ordering guarantees made by atomic operations in Go]].
-* [[The Go standard packages are not totally standard]].
-* [[Go specification makes very few address alignment guarantees]].
-* [[Explain semicolon insertion rules with a small example]].
-* [[A small detail about using value methods as function values]].
 * Personal opinions:
    * [[About the terminology "reference type" in Go]].
    * [[The main sell point of Go is not simplicity, but overall balance and flexibility]].
@@ -32,3 +27,9 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
    * [[Go immutable value proposal list]].
    * [[A proposal to avoid duplicating underlying bytes when using strings as read only []byte arguments]].
    * [[An immutable value proposal to let Go support final exported values]].
+* More facts and details:
+   * [[About memory ordering guarantees made by atomic operations in Go]].
+   * [[The Go standard packages are not totally standard]].
+   * [[Go specification makes very few address alignment guarantees]].
+   * [[Explain semicolon insertion rules with a small example]].
+   * [[A small detail about using value methods as function values]].
