@@ -11,16 +11,17 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
    * [[An ambiguity of (or dispute on) the evaluation order of LHS (left hand side) items in a multi value assignment]].
    * [[Why Go supports multi value assignments and the influences of this decision]].
 * [[About memory ordering guarantees made by atomic operations in Go]].
-* [[About the terminology "reference type" in Go]].
-* [[Why can't Go programs run as fast as C programs?]]
 * [[The Go standard packages are not totally standard]].
 * [[Go specification makes very few address alignment guarantees]].
-* [[The main sell point of Go is not simplicity, but overall balance and flexibility]].
-* [[What are named types?]]
 * [[Explain semicolon insertion rules with a small example]].
-* [[Small design details I like in Go]].
 * [[A small detail about using value methods as function values]].
+* Personal opinions:
+   * [[About the terminology "reference type" in Go]].
+   * [[The main sell point of Go is not simplicity, but overall balance and flexibility]].
+   * [[Small design details I like in Go]].
+   * [[What are named types?]]
 * Some summaries:
+   * [[Why can't Go programs run as fast as C programs?]]
    * [[Go syntax change history]].
    * [[The perceivable optimizations made by the standard Go compiler (gc)]].
    * A summary of [[panic and crash cases]].
