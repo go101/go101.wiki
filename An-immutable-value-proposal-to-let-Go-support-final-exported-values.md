@@ -1,15 +1,13 @@
 
 The following proposal should keep compatibility if it re-uses the `const` keyword instead of using a new keyword `final`.
 
-_(The following is a copy of https://github.com/golang/go/issues/6386#issuecomment-574434386, which is moved from  https://github.com/golang/go/issues/36528)_
+_(The following is basically a copy of https://github.com/golang/go/issues/6386#issuecomment-574434386, which is moved from https://github.com/golang/go/issues/36528. The copy differs the original comment by re-using the `const` keyword to declare final values.)_
 
 =====================
 
 The main intention of this proposal is to let Go support package-level immutable values of any composite types, though local immutable values are also supported.
 
-A new keyword `final` is introduced to declare final values. (Maybe we can re-use the `const` keyword. Both choices have their respective benefits and drawbacks.)
-
-Basic values can't be declared as final values (they can be declared as constants already), though basic values might be presented as immutable elements of some composite values. (So maybe it is not bad to re-use the `const` keyword to declare final composite values.)
+Final values are declared with the `const` keyword.
 
 Final values can't be modified and should not be taken addresses. Taking addresses of final values doesn't compile or panics at run time.
 
@@ -37,7 +35,7 @@ var s = []int{1, 2, 3}
 
 func _() {
 	//===== slice
-	final x = [][]int{
+	const x = [][]int{
 		s, 
 		[]int{7, 8, 9},
 	}
@@ -60,7 +58,7 @@ func _() {
 	
 	//===== map
 	type T struct{n int}
-	final y = map[T][]int{
+	const y = map[T][]int{
 		T{1}: s,
 		T{5}: x[1],
 		T{3}: []int{7, 8, 9},
@@ -87,7 +85,7 @@ func _() {
 	delete(y, T{9})   // panic
 	
 	//===== function
-	final f = func() {
+	const f = func() {
 		// f can call itself if it is a final (might be not a good idea).
 	}
 	f = nil  // not compile
@@ -95,7 +93,7 @@ func _() {
 	f2 = nil // ok
 	
 	//===== channel
-	final c = make(chan int, 10)
+	const c = make(chan int, 10)
 	c = nil // not compile
 	
 	// Sends to and receives from final channels are ok.
@@ -103,8 +101,8 @@ func _() {
 	<-c    // ok
 	
 	//===== interface
-	final ia interface{} = s
-	final ib interface{} = []int{7, 8, 9}
+	const ia interface{} = s
+	const ib interface{} = []int{7, 8, 9}
 	
 	ia = nil // not compile
 	ib = nil // not compile
@@ -112,8 +110,8 @@ func _() {
 	ib.([]int)[1] = 5 // panic
 	
 	//===== pointer
-	final p1 = new(int)
-	final p2 = &struct{}
+	const p1 = new(int)
+	const p2 = &struct{}
 	
 	p1 == nil // not compile
 	p2 == nil // not compile
@@ -130,7 +128,7 @@ func _ () {
 		x int
 	}
 	
-	final ts = []*T {
+	const ts = []*T {
 		{1}, // <=> &T{1}
 		{2}, // <=> &T{2}
 	}
@@ -151,7 +149,7 @@ func _ () {
 
 ```golang
 func _ () {
-	final ss = []*[]int {
+	const ss = []*[]int {
 		&[]int{1, 2, 3},
 		{7, 8, 9}, // <=> &[]int{7, 8, 9}
 	}
