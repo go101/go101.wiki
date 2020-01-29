@@ -1,3 +1,22 @@
 It looks annotation is the best to do improve Go without breaking compatibility.
 
 * https://github.com/golang/go/issues/24956
+
+```golang
+
+@final
+var ErrNotFound = errors.New(...)
+
+type Writer interface {
+    @final d
+    Write(d []byte) (int, error)
+}
+
+func f() {
+    @priority
+    select {
+    case <-closed
+    case queue <- data:
+    }
+}
+```
