@@ -7,6 +7,7 @@
 1. [Many variations of `for` loops](https://go101.org/article/control-flows.html#for).
 1. [The position of the `default` branch in a `switch` or `select` code block can be arbitrary](https://go101.org/article/details.html#default-branch-position).
 1. Go supports declaring types in function bodies.
+1. Go supports nesting function bodies in function bodies.
 1. [The type deduction rule for the left untyped operand of a bit-shift operation depends on whether or not the right operand is a constant](https://go101.org/article/details.html#type-deduction-in-bit-shift).
 1. [In some scenarios, it is ok to use array pointers as arrays](https://go101.org/article/details.html#use-pointer-as-array).
 1. Go disallows cyclic imports.
