@@ -1,5 +1,7 @@
 It looks annotation is the best way to improve Go without breaking compatibility.
 
+At least it is a good way to experiment ideas/features.
+
 * https://github.com/golang/go/issues/24956
 
 ```golang
