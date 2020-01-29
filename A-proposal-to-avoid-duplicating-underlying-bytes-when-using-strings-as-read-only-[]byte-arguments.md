@@ -35,6 +35,7 @@ The proposal:
 > 
 > `bytesview` values can be converted to string type, explicitly.
 > When a `bytesview` value `x` is converted to `string` and `x.cap > 0`, a duplication for byte elements is needed.
+> Otherwise, no duplication is needed.
 >
 > `bytesview` values can be converted to `[]byte` type, explicitly.
 > When a `bytesview` value `x` is converted to `[]byte`, a duplication for byte elements is always needed.
