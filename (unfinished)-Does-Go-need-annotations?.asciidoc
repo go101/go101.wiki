@@ -1,0 +1,3 @@
+It looks annotation is the best to do improve Go without breaking compatibility.
+
+* https://github.com/golang/go/issues/24956
