@@ -17,7 +17,7 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
    * [[What are named types?]]
 * Some summaries:
    * [[Why can't Go programs run as fast as C programs?]]
-   * [[Go syntax change history]].
+   * [[Go syntax and semantic change history]].
    * [[The perceivable optimizations made by the standard Go compiler (gc)]].
    * A summary of [[panic and crash cases]].
    * [[Unspecified behaviors in Go]].
