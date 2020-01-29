@@ -1,4 +1,4 @@
-It looks annotation is the best to do improve Go without breaking compatibility.
+It looks annotation is the best way to improve Go without breaking compatibility.
 
 * https://github.com/golang/go/issues/24956
 
