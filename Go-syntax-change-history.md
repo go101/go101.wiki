@@ -1,1 +1,1 @@
-Retitled to [Go syntax and semantic change history].
+Retitled to [[Go syntax and semantic change history]].
