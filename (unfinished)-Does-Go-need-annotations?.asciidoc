@@ -8,7 +8,7 @@ It looks annotation is the best to do improve Go without breaking compatibility.
 var ErrNotFound = errors.New(...)
 
 type Writer interface {
-    @final d
+    @readonly d
     Write(d []byte) (int, error)
 }
 
@@ -18,5 +18,12 @@ func f() {
     case <-closed
     case queue <- data:
     }
+}
+
+func g() {
+    @stacksize 200
+    go func() {
+        ...
+    }()
 }
 ```
