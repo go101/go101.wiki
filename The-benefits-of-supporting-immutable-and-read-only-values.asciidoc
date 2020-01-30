@@ -11,6 +11,10 @@ is better than
 var ErrNotFound = errors.New("not found")
 ```
 
+### Less bugs and easy to detect bugs
+
+Compilers will reject modifying immutable values, or such modifications are easy to be detected at run time. 
+
 ### Better self-explained code and improve API quality
 
 For example, implementations of the `io.Writer.Write(d []byte) error` methods should not modify the underlying bytes the inputted arguments. But now no rules in Go can prevent this from happening. Read-only parameters is a rescue.
