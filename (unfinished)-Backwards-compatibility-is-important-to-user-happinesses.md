@@ -1,5 +1,5 @@
 php, old apps not run. Find old runtime is hard.
 
-Same for Java. OpenJDK8 is removed from Debian 10.
+Same for Java. OpenJDK8 is removed from Debian 10. OpenJDK 11 removed some libraries which are needed by some ....
 
 ...
