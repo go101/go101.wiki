@@ -6,4 +6,5 @@
 * inconsistent design details.
 * some weirdness. Type switch, type assertion.
 * reject ideas just for some complexities are added to code parser.
+* use variables as finals
 * ...
