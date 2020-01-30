@@ -7,3 +7,8 @@
 * some weirdness. Type switch, type assertion.
 * reject ideas just for some complexities are added to code parser.
 * ...
+
+it looks Go core team is only willing to make some small changes to Go to get some big features.
+Maybe it is inevitable that Go 2 needs a big change.
+However, big change doesn't mean Go will become complicated.
+On the contrary, small adjustments for big features mihgt hurt the simplicity and readibility, and more importantly user experience, of Go.
