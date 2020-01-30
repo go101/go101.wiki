@@ -6,6 +6,8 @@
 * inconsistent design details.
 * some weirdness. Type switch, type assertion.
 * reject ideas just for some complexities are added to code parser.
+* sometimes, no ways to get the most efficient way to do something
+* mot much control for runtime parameters, GOGC, stack size, ...
 * ...
 
 it looks Go core team is only willing to make some small changes to Go to get some big features.
