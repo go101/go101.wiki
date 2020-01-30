@@ -22,6 +22,8 @@ Need a super type concept. Types are values.
 * to make type assertion and type switch less weird.
 * to make `make` and `new` function not special.
 
+maybe, the macro concept is needed, to delay evaluate some expressions.
+
 ### Generic type denotions
 
 `map[K]V`, `chan V`, `slice[]V`, `array[N]V`: all are `kind[type2]type1` forms.
