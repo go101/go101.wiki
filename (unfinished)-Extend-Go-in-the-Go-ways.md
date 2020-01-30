@@ -24,6 +24,9 @@ Need a super type concept. Types are values.
 
 maybe, the macro concept is needed, to delay evaluate some expressions.
 
-### Generic type denotions
+### Generic type denotations
+
+
+Are built-in generic types design arbitrary?
 
 `map[K]V`, `chan V`, `slice[]V`, `array[N]V`: all are `kind[type2]type1` forms.
