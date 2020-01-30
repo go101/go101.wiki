@@ -65,6 +65,9 @@ This also causes many small inconsistencies in Go (though Go is quite consistent
 
 On the other hand, this makes many custom packages huge. (Cyclic dependencies happen easily when the huge package is split into many easy-managed small packages.)
 
+### Not support final exported values and provides a reason: final values are non-sense, no ones should change them.
+
+But support directional channels. The inconsistency: sometimes using rules to avoid something happening, sometimes hoping programmers on their own initiative to avoid something happening.
 
 ----
 * ... (unfinished)
