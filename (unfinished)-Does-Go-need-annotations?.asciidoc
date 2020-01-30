@@ -28,4 +28,9 @@ func g() {
         ...
     }()
 }
+
+func make(T Type, sizes ...int) T {
+	@assert T.kind & (Slice | Map | Channel)
+	...
+}
 ```
