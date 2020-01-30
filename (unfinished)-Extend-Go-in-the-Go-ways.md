@@ -1,3 +1,5 @@
+### Directives
+
 Now, `go` and `defer` are the only two directives, more are ok.
 
 So,
@@ -10,6 +12,16 @@ is better than
 check(f())
 ```
 
+More directives:
+* `assert`
+* ...
+
+### Super types
+
 Need a super type concept. Types are values.
 * to make type assertion and type switch less weird.
 * to make `make` and `new` function not special.
+
+### Generic type denotions
+
+`map[K]V`, `chan V`, `slice[]V`, `array[N]V`: all are `kind[type2]type1` forms.
