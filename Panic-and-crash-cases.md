@@ -16,7 +16,7 @@ For the standard Go compiler, the following cases will cause run-time recoverabl
 * Using interface value with incomparable dynamic types as map keys.
 * Sending values to or closing closed channels.
 * On 32-bit OS, applying 64 bit atomic operations on non-8-bytes aligned words.
-* (Since Go SDK 1.14,) [when `-gcflags=all=-d=checkptr` compiler option is used,
+* (Since Go SDK 1.14,) [when `-gcflags=all=-d=checkptr` compiler dynamic analysis option is used,
   many incorrect unsafe pointer uses will be detected at run time](https://github.com/golang/go/issues/22218).
   Such incorrect uses causes panics.
 * ... (more? Welcome everybody to improve this list.)
@@ -30,6 +30,9 @@ Crash cases, or fatal unrecoverable errors (some of them might be compiler depen
 * All goroutines are asleep - deadlock!
 * Modify immutable memory zone (mainly through unsafe ways. See the last example below.).
 * No goroutines (main called runtime.Goexit) - deadlock!
+* When [data race detector](https://golang.org/doc/articles/race_detector.html)
+  compiler dynamic analysis option is used, many data race cases will be detected at run time.
+  Once a data race is detected, program crashes.
 
 An example for the last crash case:
 ```golang
