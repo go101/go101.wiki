@@ -8,6 +8,7 @@
 * reject ideas just for some complexities are added to code parser instead of from the view of user experience. 
    * in the try/check proposal
    * in the contract proposal
+  And it looks Go author tries to avoid add more keywords.
 * sometimes, no ways to get the most efficient way to do something
 * mot much control for runtime parameters, GOGC, stack size, ...
 * ...
