@@ -69,5 +69,9 @@ On the other hand, this makes many custom packages huge. (Cyclic dependencies ha
 
 But support directional channels. The inconsistency: sometimes using rules to avoid something happening, sometimes hoping programmers on their own initiative to avoid something happening.
 
+### GC is a tradeoff.
+
+convenient vs performance loss spike. 
+
 ----
 * ... (unfinished)
