@@ -12,6 +12,7 @@
   And it looks Go author tries to avoid add more keywords.
 * sometimes, no ways to get the most efficient way to do something
 * mot much control for runtime parameters, GOGC, stack size, ...
+* make system hang or almost not interactive when consumed memory reaches the limit
 * ...
 
 it looks Go core team is only willing to make some small changes to Go to get some big features.
