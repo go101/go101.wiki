@@ -32,4 +32,5 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
    * [[The Go standard packages are not totally standard]].
    * [[Go specification makes very few address alignment guarantees]].
    * [[Explain semicolon insertion rules with a small example]].
-   * [[A small detail about using value methods as function values]].
+   * [[A small detail about using value methods as function values]]. 
+   * [A proposal to support read-only and practical immutable values in Go](https://github.com/go101/immutable-value-proposal/blob/master/README-v9.a.md).
