@@ -27,10 +27,10 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
    * [[Go immutable value proposal list]].
    * [[A proposal to avoid duplicating underlying bytes when using strings as read only []byte arguments]].
    * [[An immutable value proposal to let Go support final exported values]].
+   * [A proposal to support read-only and practical immutable values in Go](https://github.com/go101/immutable-value-proposal/blob/master/README-v9.a.md).
 * More facts and details:
    * [[About memory ordering guarantees made by atomic operations in Go]].
    * [[The Go standard packages are not totally standard]].
    * [[Go specification makes very few address alignment guarantees]].
    * [[Explain semicolon insertion rules with a small example]].
    * [[A small detail about using value methods as function values]]. 
-   * [A proposal to support read-only and practical immutable values in Go](https://github.com/go101/immutable-value-proposal/blob/master/README-v9.a.md).
