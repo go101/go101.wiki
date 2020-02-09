@@ -83,7 +83,7 @@ func f() err {
 
 There is also [a famous quirk/limit](https://github.com/golang/go/issues/30318) relating to short variable declarations.
 The items appearing in the left of a short declaration must be all identifiers. This causes many inconveniences.
-```
+```golang
 func foo(a [5]int) {
     var t struct { i int }
     var p = new(int)
@@ -93,6 +93,36 @@ func foo(a [5]int) {
     ...
 }
 ```
+
+[An interesting fact](https://github.com/golang/go/issues/36449) is, the standard Go compiler treat normal variable declarations and short variable declarations differently (not a bug):
+```golang
+package main
+
+import "fmt"
+
+func f(p *int) int {
+	*p = 123
+	return *p
+}
+
+func bar() {
+	var x int
+	y, z := x, f(&x)
+	fmt.Println(y, z) // 123 123
+}
+
+func baz() {
+	var x int
+	var y, z = x, f(&x)
+	fmt.Println(y, z) // 0 123
+}
+
+func main() {
+	bar()
+	baz()
+}
+```
+
 
 
 
