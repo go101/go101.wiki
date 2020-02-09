@@ -60,7 +60,7 @@ for var v, err = f(); err != nil {
 }
 ```
 
-But there is a famous trap when using short variable declarations almost every new gophers ever dropped in it.
+But there is [a famous trap](https://github.com/golang/go/issues/377) when using short variable declarations, almost every new gophers ever dropped in it.
 ```golang
 func f() err {
     v1 , err := f()
@@ -81,6 +81,18 @@ func f() err {
 }
 ```
 
+There is also [a famous quirk](https://github.com/golang/go/issues/30318) relating to short variable declarations.
+The items appearing in the left of a short declaration must be all identifiers. This causes many inconveniences.
+```
+func foo(a [5]int) {
+    var t struct { i int }
+    var p = new(int)
+    t.i, x := 1, 2
+    a[1], x := 1, 2
+    x, *p = 1, 2
+    ...
+}
+```
 
 
 
