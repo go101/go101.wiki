@@ -14,7 +14,7 @@ func f() (int, int) {
 
 var a, b, c = 0, f()
 var x = make([]int, f())
-var _, _ = fmt.Println(f(), f())
+fmt.Println(f(), f())
 ```
 
 Another influence is the born of short variable declarations.
