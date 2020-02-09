@@ -81,7 +81,7 @@ func f() err {
 }
 ```
 
-There is also [a famous quirk](https://github.com/golang/go/issues/30318) relating to short variable declarations.
+There is also [a famous quirk/limit](https://github.com/golang/go/issues/30318) relating to short variable declarations.
 The items appearing in the left of a short declaration must be all identifiers. This causes many inconveniences.
 ```
 func foo(a [5]int) {
