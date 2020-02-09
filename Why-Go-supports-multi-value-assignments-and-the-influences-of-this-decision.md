@@ -87,9 +87,9 @@ The items appearing in the left of a short declaration must be all identifiers. 
 func foo(a [5]int) {
     var t struct { i int }
     var p = new(int)
-    t.i, x := 1, 2
-    a[1], x := 1, 2
-    x, *p = 1, 2
+    t.i, x := 1, 2  // error: t.i is not an identifier
+    a[1], x := 1, 2 // error: t.i is not an identifier
+    x, *p = 1, 2    //  error: t.i is not an identifier
     ...
 }
 ```
