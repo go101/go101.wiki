@@ -10,7 +10,7 @@ Final values can't be modified and should not be taken addresses. Taking address
 
 The value referenced by a pointer, whether the pointer is final or not, is always modifiable.
 
-If a final value is bound with a literal in its declaration, all the values presenting as sub-literals (or final identifers) in the bound literal are also final values, **except the composite literals being taken addresses, either explicitly or implicitly.** (See below for examples.)
+If a final value is bound with a literal in its declaration, all the values presenting as sub-literals (or final identifiers) in the bound literal are also final values, **except the composite literals being taken addresses, either explicitly or implicitly.** (See below for examples.)
 
 For convenience, final values can be assigned to variables, so that final values can be passed as function arguments.
 
