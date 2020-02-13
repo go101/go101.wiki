@@ -46,11 +46,13 @@ type S struct {
 }
 
 func f(v []int)
+    var p = (*[2]byte)(v) // might panic at runtime (or result a nil), if v's capacity < 2
+    ... // use p
     var a = [5]int(v) // might panic at runtime, if v's capacity < 5
     ... // use a
     var s = S {
         Foo: [6]int(v), // might panic at runtime, if v's capacity < 6
     }
-    ...
+    ... // use s
 }
 ```
