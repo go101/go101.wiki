@@ -38,7 +38,7 @@ To avoid the second problem, a `merge` function call can be rewritten as one lin
 
 Does Go needs a builtin `func merge(...[]T) []T` function?
 
-Another missed functionality is [deriving an array pointer from a slice](https://github.com/golang/go/issues/395) safely without duplicating the underlying elements. Or, it would be cooler if it is possible to [initialize an array from a slice](https://github.com/golang/go/issues/36890):
+Another missed functionality is [deriving an array pointer from a slice](https://github.com/golang/go/issues/395) safely without duplicating the underlying elements. Or, it would be great if it is possible to [initialize an array from a slice](https://github.com/golang/go/issues/36890):
 ```golang
 // S values can be used as map keys
 type S struct {
