@@ -46,12 +46,9 @@ type S struct {
 }
 
 func f(v []int)
-    // No new element space will be allocated for a.
-    // It will share the element space with v.
     var a = [5]int(v) // might panic at runtime, if v's capacity < 5
     ... // use a
     var s = S {
-        // s.Foo will share the element space with v and a.
         Foo: [6]int(v), // might panic at runtime, if v's capacity < 6
     }
     ...
