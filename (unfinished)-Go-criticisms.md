@@ -4,7 +4,8 @@
 * not support immutable exported values, use variables as finals, and don't think it is a problem.
 * some rules are too complicated to be explained clearly. Embedding rules. Selector rules.
 * inconsistent design details.
-* some weirdness. Type switch, type assertion.
+* some weirdness. Type switch, type assertion. make and new.
+* Goexit is generall function, but it behaves as builtin one.
 * reject ideas just for some complexities are added to code parser instead of from the view of user experience. 
    * in the try/check proposal
    * in the contract proposal
