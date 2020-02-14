@@ -34,7 +34,7 @@ There are two problems of the above `merge` implementation:
 
 It looks it is easy for compilers to make an optimization to avoid the first problem for simple cases.
 
-To avoid the second problem, a `merge` function call can be rewritten as one line `append(x[:len(x):len(x)], append(y[:len(y):len(y)], z...)...)`, though the one line is still not very clean, and the one line implementation needs two allocations.
+To avoid the second problem, a `merge` function call can be rewritten as one line `append(x[:len(x):len(x)], append(y[:len(y):len(y)], z...)...)`, though the one line is still not very clean, and [the one line implementation needs two allocations](https://github.com/golang/go/issues/31592).
 
 Does Go needs a builtin `func merge(...[]T) []T` function?
 
