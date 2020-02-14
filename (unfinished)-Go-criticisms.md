@@ -14,6 +14,7 @@
 * mot much control for runtime parameters, GOGC, stack size, ...
 * runtime is ok for 99% programs, but not for some cases. 2-minute force gc. Unified max and initial stack sizes.
 * make system hang or almost not interactive when consumed memory reaches the limit
+* depending on compiler optimizations to fix some inefficiency caused by weak syntax. (string, []byte, ...)
 * ...
 
 it looks Go core team is only willing to make some small changes to Go to get some big features.
