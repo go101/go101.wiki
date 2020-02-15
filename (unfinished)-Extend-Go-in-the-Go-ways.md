@@ -14,6 +14,7 @@ check(f())
 
 More directives:
 * `assert`
+* `goexit`
 * ...
 
 ### Super types
