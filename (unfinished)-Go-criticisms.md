@@ -9,6 +9,7 @@
 * reject ideas just for some complexities are added to code parser instead of from the view of user experience. 
    * in the try/check proposal
    * in the contract proposal
+   * https://changelog.com/gotime/98 `using angle brackets, but we couldn’t figure out how to make that work in Go… Because Go has the ability that you can parse the syntax without knowing the types of the names ...` 
 
   And it looks Go author tries to avoid add more keywords.
 * sometimes, no ways to get the most efficient way to do something
