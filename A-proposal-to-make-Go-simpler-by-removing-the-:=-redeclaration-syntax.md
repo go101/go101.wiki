@@ -37,6 +37,7 @@ func foo() {
    }
 } 
 ```
+(**_edit: the `::id` syntax is not essential in this idea._**)
 
 Selectors, dereferences, element indexing, and the above mentioned `:id`/`::id` forms are allowed to show up in a variable declaration as long as there is at least one new declared identifier in the declaration:
 ```golang
