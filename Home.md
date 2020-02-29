@@ -10,7 +10,7 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
    * [[Some evaluation orders in multi value assignments are unspecified]].
    * [[An ambiguity of (or dispute on) the evaluation order of LHS (left hand side) items in a multi value assignment]].
    * [[Why Go supports multi value assignments and the influences of this decision]].
-   * [[A propsoal to make Go simpler by removing the := redeclaration syntax]].
+   * [[A proposal to make Go simpler by removing the := redeclaration syntax]].
 * Personal opinions:
    * [[About the terminology "reference type" in Go]].
    * [[The main sell point of Go is not simplicity, but overall balance and flexibility]].
