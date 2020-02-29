@@ -35,12 +35,10 @@ func foo() {
    	var m, n, err = k()
    	...
    }
-}
+} 
 ```
 
-Selectors, dereferences, and element indexing are allowed to
-show up in a variable declaration as long as there is a new
-declared identifier in the declaration:
+Selectors, dereferences, element indexing, and the above mentioned `:id`/`::id` forms are allowed to show up in a variable declaration as long as there is at least one new declared identifier in the declaration:
 ```golang
 func bar() {
    var *p, t.i, t.s[1], err = 1, p, 2, ::err
