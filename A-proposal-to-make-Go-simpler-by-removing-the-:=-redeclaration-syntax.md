@@ -1,3 +1,5 @@
+_(This is a repost of [this comment](https://github.com/golang/go/issues/377#issuecomment-592849138))_
+
 I just got an idea which acts like an inverse of [@niemeyer's idea](https://github.com/golang/go/issues/377#issuecomment-66049402). (**_edit: It is more like [@nsf's idea](https://github.com/golang/go/issues/377#issuecomment-66049410)_**)
 
 The idea removes redeclaration `:=` syntax (which is the different point to the ideas from @niemeyer and @nsf) and tries to solve both the problems mentioned in the current proposal and [this one](https://github.com/golang/go/issues/30318).
