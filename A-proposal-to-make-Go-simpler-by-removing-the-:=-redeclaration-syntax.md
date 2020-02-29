@@ -42,6 +42,7 @@ Selectors, dereferences, element indexing, and the above mentioned `:id`/`::id` 
 ```golang
 func bar() {
    var *p, t.i, t.s[1], err = 1, p, 2, ::err
+   // Yes, ":id" and "::id" can be also used as sources.
    ...
 }
 ```
