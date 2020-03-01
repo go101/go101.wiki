@@ -2,7 +2,7 @@ _(This is a repost of [this comment](https://github.com/golang/go/issues/377#iss
 
 I just got an idea which acts like an inverse of [@niemeyer's idea](https://github.com/golang/go/issues/377#issuecomment-66049402). (**_edit: It is more like [@nsf's idea](https://github.com/golang/go/issues/377#issuecomment-66049410)_**)
 
-The idea removes redeclaration `:=` syntax (which is the different point to the ideas from @niemeyer and @nsf) and tries to solve both the problems mentioned in the current proposal and [this one](https://github.com/golang/go/issues/30318).
+The idea removes redeclaration `:=` syntax in standalone variable declarations (which is the different point to the ideas from @niemeyer and @nsf) and tries to solve both the problems mentioned in the current proposal and [this one](https://github.com/golang/go/issues/30318).
 
 The following code shows the logic of the idea:
 ```golang
@@ -48,8 +48,7 @@ func bar() {
 }
 ```
 
-The `var` keyword can be omitted in the short statements in all kinds of control flows.
-For example,
+The `:=` redeclaration syntax should be kept, but ONLY in the short statements in control flows, just for aesthetics reason. In other words,
 ```golang
 if a, b = c, d; a {
 }
@@ -57,6 +56,5 @@ if a, b = c, d; a {
 if var a, b = c, d; a {
 }
 ```
-(**_edit: Or maybe it is not a bad idea to keep the short declarations ONLY in the short statements in all kinds of control flows._**)
 
 The idea should be Go 1 compatible.
