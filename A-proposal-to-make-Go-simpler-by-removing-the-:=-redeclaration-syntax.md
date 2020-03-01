@@ -62,4 +62,4 @@ The idea should be Go 1 compatible.
 The benefits of this proposal idea:
 * every pure identifier in variable declarations are new declared, which avoid many confusions.
 * more convenient.
-* more stick to the "one solution to something" principle in Go.
+* more stick to the "one solution to do something" principle in Go.
