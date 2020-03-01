@@ -4,6 +4,8 @@ One one hand, implicit implementation increases the flexibility and convenience 
 
 ### Go promotes "one manner to do something", but there are two variable declaration manners.
 
+Too many overlapping.
+
 And short variable declarations in nested scopes will cause some confusions for new gophers.
 
 ### Go promotes simplicity, but verbosity exists in several places.
