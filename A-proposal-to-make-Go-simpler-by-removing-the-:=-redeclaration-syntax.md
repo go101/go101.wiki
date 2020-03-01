@@ -48,13 +48,17 @@ func bar() {
 }
 ```
 
-The `:=` redeclaration syntax should be kept, but ONLY in the short statements in control flows, just for aesthetics reason. In other words,
+The `:=` redeclaration syntax should be kept, but ONLY in the first short statements in control flows, just for aesthetics reason. In other words `var ... = ...` is totally a shorthand of `... := ...` in the first short statements in control flows.
 ```golang
-if a, b = c, d; a {
+if a, b := c, d; a {
 }
 //<=>
-if var a, b = c, d; a {
+if var a, b = c, d; a { // some ugly
 }
 ```
 
 The idea should be Go 1 compatible.
+
+The benefits of this proposal idea:
+* every pure identifier in variable declarations are new declared, so less confusion.
+* more stick to the "one solution to something" principle in Go.
