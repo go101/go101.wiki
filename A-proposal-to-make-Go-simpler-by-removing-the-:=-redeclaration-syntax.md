@@ -35,9 +35,7 @@ var t T
 var p = new(int)
 
 func bar() {
-   var *p, t.i, t.s[1], err = 1, p, 2, ::err
-   // Yes, the "::id" can be used as sources.
-   // ":id" can also but it is a non-sense.
+   var *p, t.i, t.s[1], err = 1, p, 2, errors.New("bar")
    ...
 }
 ```
