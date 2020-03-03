@@ -61,7 +61,7 @@ for var v, err = f(); err != nil {
 }
 ```
 
-There is [a famous trap](https://github.com/golang/go/issues/377) when using short variable declarations, almost every new gophers ever dropped in it. (A real-world example: [1](https://github.com/Azure/go-ntlmssp/pull/24))
+There is [a famous trap](https://github.com/golang/go/issues/377) when using short variable declarations, almost every new gophers ever dropped in it. ([A real-world example](https://github.com/Azure/go-ntlmssp/pull/24).)
 ```golang
 func f() err {
     v1 , err := f()
