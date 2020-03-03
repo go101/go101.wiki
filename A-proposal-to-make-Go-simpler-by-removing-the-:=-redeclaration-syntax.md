@@ -56,6 +56,7 @@ if a, b := c, d; a {
 if var a, b = c, d; a { // some ugly
 }
 ```
+On the other hand, personally, I think the ugly version is acceptable.
 
 The idea should be Go 1 compatible.
 
