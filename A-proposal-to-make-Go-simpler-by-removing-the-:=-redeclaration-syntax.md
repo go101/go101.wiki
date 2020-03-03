@@ -50,7 +50,7 @@ if var a, b = c, d; a { // some ugly
 // However, personally, I also think the ugly version is acceptable.
 ```
 
-The idea should be Go 1 compatible.
+The idea should be Go 1 compatible. (What I mean here is the above proposed new syntax may coexist with the current standard and short variable declarations. And it is easy to let `go fix` translate short variable declarations into the above proposed new syntax.)
 
 The benefits of this proposal idea:
 * every pure identifier in variable declarations are new declared, which avoid many confusions.
