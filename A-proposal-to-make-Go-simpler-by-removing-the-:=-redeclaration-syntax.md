@@ -56,3 +56,5 @@ The benefits of this proposal idea:
 * every pure identifier in variable declarations are new declared, which avoid many confusions.
 * more convenient.
 * more stick to the "one solution to do something" principle in Go.
+
+[Any opinions and criticisms are welcome](https://groups.google.com/forum/#!topic/golang-nuts/rwxS0syJiZ0).
