@@ -30,6 +30,8 @@ func main() {
 }
 ```
 
+Note, the behaviors of this program might change later (or not).
+
 Refs:
 * https://github.com/golang/go/issues/32035
 * https://github.com/golang/go/issues/32021
