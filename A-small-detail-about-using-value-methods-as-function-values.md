@@ -1,54 +1,26 @@
 ```golang
 package main
 
-import (
-	"fmt"
-	"reflect"
+import r "reflect"
+
+type (
+  I interface{M() int}
+  S struct {x int}
+  V struct {*S}
+)
+func (s S) M() int {return s.x}
+var (
+  v = &V{&S{1}}
+  i I = v
+  vm = v.M
+  im = i.M
+  rm = r.ValueOf(&i).Elem().MethodByName("M").Interface().(func() int)
 )
 
-type S struct {
-	X int
-}
-
-func (s S) M() int {
-	return s.X
-}
-
-type T struct {
-	*S
-}
-
-type I interface {
-	M() int
-}
-
-func bar() int {
-	var v = &T{&S{X: 123}}
-	f := v.M
-	v.S = &S{X: 789}
-	return f()
-}
-
-func egg() int {
-	var v = &T{&S{X: 123}}
-	f := reflect.ValueOf(v).MethodByName("M").Interface().(func() int)
-	v.S = &S{X: 789}
-	return f()
-}
-
-
-func foo() int {
-	var v = &T{&S{X: 123}}
-	var i I = v
-	f := i.M
-	v.S = &S{X: 789}
-	return f()
-}
-
 func main() {
-	fmt.Println(bar()) // 123
-	fmt.Println(egg()) // 789
-	fmt.Println(foo()) // 789
+  v.S = &S{2}
+  i = &V{&S{3}}
+  println(vm(), im(), rm()) // 1 2 3
 }
 ```
 
