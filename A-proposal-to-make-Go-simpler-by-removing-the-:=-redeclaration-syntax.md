@@ -29,7 +29,7 @@ We all know that, although short variable declarations (`x, y := a, b`) do solve
 1. short declarations brings some confusions to Go programmers, in particular to new gophers.
    * It is not very clear to get which identifiers are new declared and which are redeclared at the first glance.
    * Almost every gophers ever dropped in the famous variable shadowing trap caused by using short declarations. A real world example: https://github.com/Azure/go-ntlmssp/pull/24
-   * Not all L-values suitable to act as target values are allowed be show up as the target values in short declarations. https://github.com/golang/go/issues/30318
+   * Not all L-values suitable to act as target values are allowed to show up as the target values in short declarations. https://github.com/golang/go/issues/30318
 
 Recently, I just got an idea which is inspired from this thread: https://github.com/golang/go/issues/377. The idea (almost) removes short declarations and also solves the problems short declarations solved. More importantly,
 it doesn't bring the problems short declarations brought. However, my perception might be limited. There might be
@@ -56,8 +56,7 @@ The following code shows the logic of the idea:
     }
 ```
 
-Selectors, dereferences, element indexing, and the above mentioned `:id` forms are allowed to show up as target values
-in a variable declaration, as long as there is at least one pure identifier in the declaration. The pure identifiers represent new declared variables. The new variables are initialized, others are re-assigned with new values.
+Selectors, dereferences, element indexing, and the above mentioned `:id` forms are allowed to show up as target values in a variable declaration, as long as there is at least one pure identifier in the declaration. The pure identifiers represent new declared variables. The new variables are initialized, others are re-assigned with new values.
 ```golang
     type T struct {
         i *int
