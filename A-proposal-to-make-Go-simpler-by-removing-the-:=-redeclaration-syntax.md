@@ -21,8 +21,8 @@ Suppose we can declare scope identifiers, here is an example to show the above i
     }
 ```
 
-**(The above description is just to make the following described new variable redeclaration syntax look natural.
-In fact `:id` may only be allowed to be used as L-values in variable declarations below.)**
+**_(The above description is just to make the following described new variable redeclaration syntax look natural.
+In fact `:id` may only be allowed to be used as L-values in variable declarations below.)_**
 
 We all know that, although short variable declarations (`x, y := a, b`) do solve some problems, they also brings some new ones. The new problems include:
 1. break the **one way to do a specified thing** principle in Go. We all know that short declarations overlap too much with standard declarations in functionalities.
@@ -72,6 +72,7 @@ in a variable declaration, as long as there is at least one pure identifier in t
        // *:p is not valid. In other words, :id must show up independently.
        ...
     }
+```
 
 The `:=` redeclaration syntax should be kept ONLY in the simple statements in control flows, just for aesthetics reason. In other words, `... := ...` is totally a shorthand of `var ... = ...` in the simple statements in control flows.
 ```golang
