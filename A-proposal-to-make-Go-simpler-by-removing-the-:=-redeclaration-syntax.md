@@ -6,13 +6,13 @@ Sometimes, it is not very clear for code readers to recognize the first parts of
 Let's extend the C++ notation a bit, by using the `::foo` to represent the identifier `foo` declared at the top
 level of the current package, and using `:bar` to represent the innermost declared identifier `bar`. The notation `:bar` is only meaningful when it is used as a target value in a variable declaration (see below).
 
-Suppose we can declare scope identifiers, here is an example to show the above ideas:
+Suppose we can declare scope identifiers, here is an example to show the above ideas (we use labels as scope identifiers here):
 ```golang
     var a = 1
     func f() {
         var a = 2
         {
-            scope x
+        x:
             var a = 3
             {
                 println(::a, x:a, a, :a) // 1 2 3 3
