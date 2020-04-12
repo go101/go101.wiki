@@ -8,6 +8,8 @@ Too many overlapping.
 
 And short variable declarations in nested scopes will cause some confusions for new gophers.
 
+And it is not always clear which identifier is new declared and which is re-declared. (Not explicit.)
+
 ### Go promotes simplicity, but verbosity exists in several places.
 
 1. The `if err != nil {...}` boilerplate.
