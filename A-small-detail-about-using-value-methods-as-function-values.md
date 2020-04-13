@@ -17,7 +17,7 @@ var (
 
 	// Here, the method will be promoted immediately. So vm <=> (*v.S).M
 	vm = v.M
-	// Here, im <=> (*v).M
+	// Here, im <=> v.M
 	im = i.M 
 	// Here, one more indirect.
 	rm = r.ValueOf(&i).Elem().MethodByName("M").Interface().(func() int)
