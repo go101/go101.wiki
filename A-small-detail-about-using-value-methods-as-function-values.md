@@ -24,7 +24,8 @@ var (
 )
 
 func main() {
-	v.S = &S{2}
+	v.S = &S{9}
+	*v = V{&S{2}}
 	i = &V{&S{3}}
 	println(vm(), im(), rm()) // 1 2 3
 }
