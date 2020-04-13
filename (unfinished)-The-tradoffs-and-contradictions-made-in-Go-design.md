@@ -10,6 +10,8 @@ And short variable declarations in nested scopes will cause some confusions for 
 
 And it is not always clear which identifier is new declared and which is re-declared. (Not explicit.)
 
+The original intention of short variable declarations is to make code less verbose. However, it makes code more verbose in several scenarios.
+
 ### Go promotes simplicity, but verbosity exists in several places.
 
 1. The `if err != nil {...}` boilerplate.
