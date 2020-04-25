@@ -33,6 +33,8 @@ Crash cases, or fatal unrecoverable errors (some of them might be compiler depen
 * When [data race detector](https://golang.org/doc/articles/race_detector.html)
   compiler dynamic analysis option is used, many data race cases will be detected at run time.
   Once a data race is detected, program crashes.
+* Set finalizer for an address twice.
+
 
 An example for the last crash case:
 ```golang
