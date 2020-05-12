@@ -37,7 +37,7 @@ var v0, err = f()
 ...
 var v1 T1
 var v2 T2
-v1, err = g()
+v1, v2, err = g()
 ```
 
 </td>
