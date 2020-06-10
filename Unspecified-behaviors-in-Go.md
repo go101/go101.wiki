@@ -1,6 +1,7 @@
 Go has much few unspecified behaviors than C, but there are still a few:
-* When explicitly convert a non-constant value to a floating or complex type,
-  and overflow happens, then the result is compiler dependent.
+* In all non-constant conversions involving floating-point or complex values,
+  if the result type cannot represent the value the conversion succeeds
+  but the result value is implementation-dependent.
 * [[The capacity of the result byte (or rune) slice of a conversion from a string is undefined]], different compilers may adopt different implementations.
 * [[Some evaluation orders in multi value assignments are unspecified]].
 * When an `append` call needs to re-allocate memory of the result slice, the capacity of the result slice is compiler dependent.
