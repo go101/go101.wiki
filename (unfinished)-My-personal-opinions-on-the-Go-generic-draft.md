@@ -9,7 +9,7 @@
   * no ways to indicate values of values of two types are comparable
   * no ways to indicate a types has a specified field (lack of field set definition)
   * no ways to indicate a type is embeddable
-  * no ways to indicate a type is an arbitrary container type
+  * no ways to indicate a type is one kind of a kind list, as long as their is a composite type kind in the list
 * All declared generic types are treated as named types. This might cause some subtle problem.
 
 It is not a good idea to reuse the `interface` keyword to avoid adding the `contract` keyword. The new draft just says `contract` and `interface` and too alike to make people confused. It is true for the current constraint definition possibilities. But if we can expand the constraint definition possibilities much, so that people know that interface is just one kind of many possible constraints, then people will not get confused.
