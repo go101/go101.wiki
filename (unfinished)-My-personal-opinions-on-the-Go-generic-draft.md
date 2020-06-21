@@ -21,7 +21,7 @@ The new draft version just says `contract` and `interface` and too alike to make
 
 (todo: slice conversion)
 
-The draft recommends all elementary types should present in the generic declarations. For examples, for iterate a map:
+The draft recommends all elementary types should present in the generic declarations, even if these types are not used in implementation code. For examples, for iterate a map:
 ```golang
 func filter(type K comparable, V interface{})(s map[K]V) {
 	for k, v := range s {
