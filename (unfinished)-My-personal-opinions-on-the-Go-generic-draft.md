@@ -9,10 +9,23 @@
   * no ways to indicate values of values of two types are comparable
   * no ways to indicate a types has a specified field (lack of field set definition)
   * no ways to indicate a type is embeddable
-  * no ways to indicate a type is one kind of a kind list, as long as their is a composite type kind in the list
+  * no ways (or difficultly) to indicate a type is one kind of a kind list, as long as their is a composite type kind in the list
 * All declared generic types are treated as named types. This might cause some subtle problems.
 
-It is not a good idea to reuse the `interface` keyword to avoid adding the `contract` keyword. The new draft just says `contract` and `interface` and too alike to make people confused. It is true for the current constraint definition possibilities. But if we can expand the constraint definition possibilities much, so that people know that interface is just one kind of many possible constraints, then people will not get confused.
+The syntax set proposed in the draft is consistent with the syntax sets of builtin functions and types.
+We should recall how builtin generic syntax sets was designed. There is a reason to design them as that.
 
-The draft recommends show all the elementary types in code in declaring generic types/functions. For examples, to declare a generic map type, the key and element types of the generic map type must present in code.
+The syntax sets of builtin functions and types are different. So I think the syntax sets for custom generic functions and types should be also different.
+
+The new draft version just says `contract` and `interface` and too alike to make people confused. However, using `interface` to define constraints make people (even more) confused in another way. It is true for the current constraint definition possibilities. But if we can expand the constraint definition possibilities much, so that people know that interface is just one kind of many possible constraints, then people will not get confused.
+
+Maybe we should introduce generics eventually. For example, 
+* at the first step, we can support types as function parameters, in the way of some builtin functions, so that the builtin functions don't look special.
+* at the second step, we can support generic types, in the way of builtin container types, so that the builtin types don't look special.
+
+One key point in design custom generics is still the constraint design.
+
+We should view the non-generic syntax as a special case of the future generic syntax.
+
+
 
