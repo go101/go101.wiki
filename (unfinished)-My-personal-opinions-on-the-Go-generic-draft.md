@@ -19,6 +19,19 @@ The syntax sets of builtin functions and types are different. So I think the syn
 
 The new draft version just says `contract` and `interface` and too alike to make people confused. However, using `interface` to define constraints make people (even more) confused in another way. It is true for the current constraint definition possibilities. But if we can expand the constraint definition possibilities much, so that people know that interface is just one kind of many possible constraints, then people will not get confused.
 
+(todo: slice conversion)
+
+The draft recommends all elementary types should present in the generic declarations. For examples, for iterate a map:
+```golang
+func filter(type K comparable, V interface{})(s map[K]V) {
+	for k, v := range s {
+		fmt.Printf("%s -> %s\n", k, v)
+	}
+
+}
+```
+The type `K` and `V` are not used in the code, they are just for type interfering purpose.
+
 Maybe we should introduce generics eventually. For example, 
 * at the first step, we can support types as function parameters, in the way of some builtin functions, so that the builtin functions don't look special.
 * at the second step, we can support generic types, in the way of builtin container types, so that the builtin types don't look special.
