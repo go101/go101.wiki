@@ -14,3 +14,5 @@
 
 It is not a good idea to reuse the `interface` keyword to avoid adding the `contract` keyword. The new draft just says `contract` and `interface` and too alike to make people confused. It is true for the current constraint definition possibilities. But if we can expand the constraint definition possibilities much, so that people know that interface is just one kind of many possible constraints, then people will not get confused.
 
+The draft recommends show all the elementary types in code in declaring generic types/functions. For examples, to declare a generic map type, the key and element types of the generic map type must present in code.
+
