@@ -13,6 +13,7 @@
 * All declared generic types are treated as named types. This might cause some subtle problems.
 
 The syntax set proposed in the draft is consistent with the syntax sets of builtin functions and types.
+This increases much learning cost.
 We should recall how builtin generic syntax sets was designed. There is a reason to design them as that.
 
 The syntax sets of builtin functions and types are different. So I think the syntax sets for custom generic functions and types should be also different.
