@@ -35,7 +35,7 @@ func filter(type K comparable, V interface{})(s map[K]V) {
 
 }
 ```
-The type `K` and `V` are not used in the code, they are just for type interfering purpose.
+The type `K` and `V` are not used in the code, they are just for type inference purpose.
 
 Maybe we should introduce generics eventually. For example, 
 * at the first step, we can support types as function parameters, in the way of some builtin functions, so that the builtin functions don't look special.
