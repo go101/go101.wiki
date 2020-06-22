@@ -1,7 +1,7 @@
 I write this post is just to express one opinion.
 It should not be viewed as a criticism, as it is normal for a draft design having some shortcomings at this phase.
 In fact, the draft design and the implementation made in the translation tool are quite well in many aspects.
-There are so many praises for the new draft version (and the previous version)
+There are so many praises and so less negative feedback for the new draft version (and the previous version)
 that I worry about this will make the generic design team too confident about the design.
 
 * The syntax set is inconsistent with builtin ones.
@@ -16,6 +16,13 @@ that I worry about this will make the generic design team too confident about th
   * no ways to indicate a type is embeddable
   * no ways (or difficultly) to indicate a type is one kind of a kind list, as long as their is a composite type kind in the list
 * All declared generic types are treated as named types. This might cause some subtle problems.
+
+The design team said, in this design draft that not all possible constraints are going to be permitted.
+Whether or not one kind of constraints will be supported is based on experience using real code.
+
+My personal opinion is a perfect design should try to support all possible constraints in Go.
+Because it is hard to predict how useful one kind of constraints will be.
+It is hard to get all the experiences in a not-long-enough period (such as several years).
 
 The syntax set proposed in the draft is consistent with the syntax sets of builtin functions and types.
 This increases much learning cost.
