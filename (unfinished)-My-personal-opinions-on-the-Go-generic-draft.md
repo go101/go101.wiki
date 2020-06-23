@@ -62,6 +62,12 @@ If we think it in another way (from top to bottom), we can get the key type from
 ```golang
 ```
 
+For many use cases, the from-top-to-bottom way doesn't need to declare many interface constraints.
+
+Example:
+```golang
+```
+
 Maybe we should introduce generics eventually. For example, 
 * at the first step, we can support types as function parameters, in the way of some builtin functions, so that the builtin functions don't look special.
 * at the second step, we can support generic types, in the way of builtin container types, so that the builtin types don't look special.
