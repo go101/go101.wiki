@@ -6,9 +6,13 @@ that I worry about this will make the generic design team too confident about th
 
 we see the progresses, that is good.
 * the first version, almost full Go features supported, but too non-serious, sometimes not very readable, sometimes causes ambiguities.
-* the second version, much more serious, but must less Go features supported.
-* the third version (the current version), ...
+* the second version, much more serious, but must less Go features supported. More verbose. some confusing.
+* the third version (the current version), save one keyword. Even more verbose. Confusing in another way.
 
+
+
+
+The shortcomings:
 * The syntax set is inconsistent with builtin ones.
 * The syntax is verbose and repetitive.
 * Using `interface` as constraints might avoid some confusion, but it also brings some others. It is not a good orthogonality.
