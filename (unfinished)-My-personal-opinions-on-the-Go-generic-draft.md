@@ -19,10 +19,13 @@ that I worry about this will make the generic design team too confident about th
 
 The design team said, in this design draft that not all possible constraints are going to be permitted.
 Whether or not one kind of constraints will be supported is based on experience using real code.
+That means some kinds of constraints will not get supported if there are many real important enough use cases found.
 
 My personal opinion is a perfect design should try to support all possible constraints in Go.
 Because it is hard to predict how useful one kind of constraints will be.
 It is hard to get all the experiences in a not-long-enough period (such as several years).
+
+And, even if some kind constraints are not useful as others, supporting them will get good long-tail effect.
 
 The syntax set proposed in the draft is consistent with the syntax sets of builtin functions and types.
 This increases much learning cost.
