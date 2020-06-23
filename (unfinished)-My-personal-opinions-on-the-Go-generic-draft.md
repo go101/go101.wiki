@@ -51,6 +51,16 @@ func filter(type K comparable, V interface{})(s map[K]V) {
 }
 ```
 The type `K` and `V` are not used in the code, they are just for type inference purpose.
+Do we need a type kind constraint?
+
+Another example, which get the keys of a map by using the current draft design (from bottom to top),
+```golang
+
+```
+
+If we think it in another way (from top to bottom), we can get the key type from a map type:
+```golang
+```
 
 Maybe we should introduce generics eventually. For example, 
 * at the first step, we can support types as function parameters, in the way of some builtin functions, so that the builtin functions don't look special.
@@ -60,5 +70,7 @@ One key point in design custom generics is still the constraint design.
 
 We should view the non-generic syntax as a special case of the future generic syntax.
 
+In the end, I need to say that there is nothing wrong with the experiment of the translation tool.
+I just feedback some opinions from an end user and Go lover.
 
 
