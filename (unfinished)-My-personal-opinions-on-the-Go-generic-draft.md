@@ -4,6 +4,11 @@ In fact, the draft design and the implementation made in the translation tool ar
 There are so many praises and so less negative feedback for the new draft version (and the previous version)
 that I worry about this will make the generic design team too confident about the design.
 
+we see the progresses, that is good.
+* the first version, almost full Go features supported, but too non-serious, sometimes not very readable, sometimes causes ambiguities.
+* the second version, much more serious, but must less Go features supported.
+* the third version (the current version), ...
+
 * The syntax set is inconsistent with builtin ones.
 * The syntax is verbose and repetitive.
 * Using `interface` as constraints might avoid some confusion, but it also brings some others. It is not a good orthogonality.
@@ -77,7 +82,7 @@ One key point in design custom generics is still the constraint design.
 We should view the non-generic syntax as a special case of the future generic syntax.
 
 In the end, I need to say that there is nothing wrong the ....
-We see the progress, that is good.
+
 I just feedback some opinions from an end user and Go lover.
 
 
