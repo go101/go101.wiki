@@ -70,7 +70,7 @@ One key point in design custom generics is still the constraint design.
 
 We should view the non-generic syntax as a special case of the future generic syntax.
 
-In the end, I need to say that there is nothing wrong with the experiment of the translation tool.
+In the end, I need to say that there is nothing wrong the ....
 I just feedback some opinions from an end user and Go lover.
 
 
