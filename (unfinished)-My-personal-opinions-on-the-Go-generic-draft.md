@@ -82,7 +82,49 @@ Maybe we should introduce generics eventually. For example,
 
 One key point in design custom generics is still the constraint design.
 
-We should view the non-generic syntax as a special case of the future generic syntax.
+We should view the non-generic syntax as a special case of the future generic syntax. So that it is only needed to explain one generic syntax in Go to gophers.
+
+And we should try to make the weirdness in Go look normal. The current type switch syntax is much weird. 
+
+```
+switch ; v := i.(type) {
+...
+nil:
+default:
+}
+
+// <=>
+
+switch ; v, T := i.(type); T {
+...
+nil:
+default:
+}
+
+
+// run at compile time
+switch aGenericType {
+case []int:
+case map[int]int:
+}
+
+switch aGenericType.(kind) {
+case int
+case []:
+case [...]:
+}
+```
+
+We can conclude that the zero value of a generic type is nil.
+The `if` and `switch` syntax needs to extend as:
+```
+if simpleStmt1; simpleStmt2; ..., simpleStmtN; condition {
+}
+
+switch simpleStmt1; simpleStmt2; ..., simpleStmtN; cmpOprand {
+}
+```
+
 
 In the end, I need to say that there is nothing wrong the ....
 
