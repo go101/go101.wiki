@@ -1,4 +1,4 @@
-I write this post is just to express one opinion.
+I write this post is just to express may personal opinion.
 It should not be viewed as a criticism, as it is normal for a draft design having some shortcomings at this phase.
 In fact, the draft design and the implementation made in the translation tool are quite well in many aspects.
 There are so many praises and so less negative feedback for the new draft version (and the previous version)
