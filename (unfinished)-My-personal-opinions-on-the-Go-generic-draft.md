@@ -25,6 +25,8 @@ The shortcomings:
   * no ways to indicate a types has a specified field (lack of field set definition)
   * no ways to indicate a type is embeddable
   * no ways (or difficultly) to indicate a type is one kind of a kind list, as long as their is a composite type kind in the list
+  * no ways to indicate the output result list definition of a function type but ignore the input parameter list definition.
+    Similarly, no ways to indicate the key type a map type but ignore the value type of the map type.
 * All declared generic types are treated as named types. This might cause some subtle problems.
 
 The design team said, in this design draft that not all possible constraints are going to be permitted.
