@@ -14,6 +14,9 @@ Type inference is important, whatever generic design will be adopted later.
 So it is good to implement and experiment this feature as earlier as possible.
 
 It should be a good chance to remove some weirdness in Go.
+Or even better, to solve some unsolved problems in Go:
+* support immutable values.
+* .
 
 The shortcomings:
 * The syntax set is inconsistent with builtin ones.
