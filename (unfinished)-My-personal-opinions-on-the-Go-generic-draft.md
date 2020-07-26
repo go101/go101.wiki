@@ -18,6 +18,9 @@ Or even better, to solve some unsolved problems in Go:
 * support immutable values.
 * .
 
+If some generic type constraints are declared as unexported, how
+outer packages use an exported ones, and at the same times need the unexported ones.
+
 The shortcomings:
 * The syntax set is inconsistent with builtin ones.
 * The syntax is verbose and repetitive.
