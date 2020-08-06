@@ -8,7 +8,7 @@ Go specification only [specifies a little on address alignment guarantees](https
 >
 > A struct or array type has size zero if it contains no fields (or elements, respectively) that have a size greater than zero. Two distinct zero-size variables may have the same address in memory. 
 
-But the popular Go compilers, `gc` (the one in Go SDK) and `gccgo`, make more address alignment guarantees.
+But the popular Go compilers, `gc` (the one in Go Toolchain) and `gccgo`, make more address alignment guarantees.
 They both make the following guarantees:
 ```
 type                      alignment guarantee (bytes)
