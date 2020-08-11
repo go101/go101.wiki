@@ -16,7 +16,7 @@ So it is good to implement and experiment this feature as earlier as possible.
 It should be a good chance to remove some weirdness in Go.
 Or even better, to solve some unsolved problems in Go:
 * support immutable values.
-* .
+* lazy evaluation
 
 If some generic type constraints are declared as unexported, how
 outer packages use an exported ones, and at the same times need the unexported ones.
