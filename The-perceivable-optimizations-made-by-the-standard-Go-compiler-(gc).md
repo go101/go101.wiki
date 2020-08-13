@@ -8,7 +8,7 @@ The list might be incomplete.
 1. Similarly, since Go Toolchain 1.11, the form `for k = range m {delete(m, k)}` will be [optimized](https://golang.org/doc/go1.11#performance-compiler) as a map clearing operation. However, this optimization is hard to be perceivable, for this form is the only way to clear a map. (Please note, the length of the underlying hashtable array of a map never shrink, so if you do want to release the underlying allocated memory, you should create a new map for `m`: `m = make(Tm)`.)
 1. [All sorts of](https://go101.org/article/bounds-check-elimination.html) bounds check elimination [optimizations](https://go101.org/article/tips.html#make-use-of-bce) (there are so many small BCE optimizations that the two articles couldn't list them all).
 1. Copying small-sized values are [specially optimized](https://go-review.googlesource.com/c/go/+/100718).
-1. Genereally, boxing a value into an interface value causes an allocation for storing the copy of the boxed value. However, boxing a pointer value doesn't cause such an allocation. (Since Go Toolchain 1.15, boxing small integer values also doesn't cause such allocations.)
+1. Genereally, boxing a value into an interface value causes an allocation for storing the copy of the boxed value. However, boxing a pointer value doesn't cause such an allocation. (Since Go Toolchain 1.15, boxing small integer values, one-byte integers, also doesn't cause such allocations.)
 1. One-case-plus-default-branches `select` blocks are specially optimized so that their executions are [as fast as](https://github.com/go101/go-benchmarks/tree/master/sync-cost) a mutex lock+unlock.
 
 
