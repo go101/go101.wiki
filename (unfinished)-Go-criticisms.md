@@ -1,6 +1,6 @@
 (Unfinished)
 
-* inconsistent function name styles in std packages
+* inconsistent function name styles in std packages. `flag.NArg`, `NumXXX`, ..., 
 * not support immutable exported values, use variables as finals, and don't think it is a problem.
 * some rules are too complicated to be explained clearly. Embedding rules. Selector rules.
 * inconsistent design details.
