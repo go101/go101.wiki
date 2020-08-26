@@ -47,7 +47,9 @@ It is hard to get all the experiences in a not-long-enough period (such as sever
 
 And, even if some kind constraints are not useful as others, supporting them will get good long-tail effect.
 
-The syntax set proposed in the draft is consistent with the syntax sets of builtin functions and types.
+Using interface as type constraints not only destroys the purity of interface, and limits the constraint possibilities.
+
+The syntax set proposed in the draft is inconsistent with the syntax sets of builtin functions and types.
 This increases much learning cost.
 We should recall how builtin generic syntax sets was designed. There is a reason to design them as that.
 
