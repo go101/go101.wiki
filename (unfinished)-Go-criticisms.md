@@ -15,7 +15,7 @@
 
   And it looks Go author tries to avoid add more keywords.
 * sometimes, no ways to get the most efficient way to do something
-* mot much control for runtime parameters, GOGC, stack size, ...
+* mot much control for runtime parameters, GOGC, stack size, ... (separated as a new article: Go runtime needs more customization)
   * runtime is ok for 99% programs, but not for some cases. 2-minute force gc. Unified max and initial stack sizes.
     * Lack of customization.
       * GC policy. Two-minutes force GC.
