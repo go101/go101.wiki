@@ -37,6 +37,8 @@ The shortcomings:
     Similarly, no ways to indicate the key type a map type but ignore the value type of the map type.
 * All declared generic types are treated as named types. This might cause some subtle problems.
 
+example1 1: convert slice, need a callback function, which is inefficient. But this is not a serious problem, for it is easy to add a convertable(To, From) builtin constraint.
+
 The design team said, in this design draft that not all possible constraints are going to be permitted.
 Whether or not one kind of constraints will be supported is based on experience using real code.
 That means some kinds of constraints will not get supported if there are many real important enough use cases found.
@@ -140,6 +142,10 @@ switch simpleStmt1; simpleStmt2; ..., simpleStmtN; cmpOprand {
 Operator overloading should be a thing in the generic design.
 At least we should be add more builtin types which use operator overloading.
 Matrix?
+
+Could we design the generics to make Go 1 is a special case of custom generics?
+For example, for a Go 1 function `foo(T1, T2)`. it can be viewed as `foo[T1 constraint1, T2 constraint2](T1, T2)` by compiler,
+where `constraint1` and `constraint2` are two constraints created implicitly by compiler.
 
 In the end, I need to say that there is nothing wrong the ....
 
