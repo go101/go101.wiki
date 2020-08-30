@@ -24,7 +24,7 @@ outer packages use an exported ones, and at the same times need the unexported o
 The shortcomings:
 * The syntax set is inconsistent with builtin ones.
 * The syntax is verbose and repetitive.
-* Using `interface` as constraints might avoid some confusion, but it also brings some others. It is not a good orthogonality.
+* Using `interface` as constraints might avoid some awful and confusion, but it also brings some others. It is not a good orthogonality.
   * interface is just one type of all kinds of constraints (it defines a method set).
   * type list is an underlying type constraint.
 * The constraint definition system is too limited, it doesn't explore the features/power of Go fully.
@@ -37,7 +37,12 @@ The shortcomings:
     Similarly, no ways to indicate the key type a map type but ignore the value type of the map type.
 * All declared generic types are treated as named types. This might cause some subtle problems.
 
-example1 1: convert slice, need a callback function, which is inefficient. But this is not a serious problem, for it is easy to add a convertable(To, From) builtin constraint.
+By the current design, there is not an efficient way to convert slice.
+Someone suggests that using a `convert` callback function to solve this problem,
+which is actually an ironical to the design, for this solution is against the intention of generics: make code look simple and efficient.
+
+But this is not a serious problem, for it is easy to add a convertible(To, From) builtin constraint.
+Other missing constraints might also be possible to be added later, but that will make the constraint interfaces look even more awful.
 
 The design team said, in this design draft that not all possible constraints are going to be permitted.
 Whether or not one kind of constraints will be supported is based on experience using real code.
