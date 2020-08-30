@@ -20,7 +20,7 @@
     * Lack of customization.
       * GC policy. Two-minutes force GC.
       * initial stack size and max stack size.
-    * do we need some custom hooks callbacks to do some custom adjustments. Such callbacks can only be set in main packages.
+    * do we need some custom hooks callbacks to do some custom adjustments? Such callbacks can only be set in main packages.
 * make system hang or almost not interactive when consumed memory reaches the limit
 * depending on compiler optimizations to fix some inefficiency caused by weak syntax. (string, []byte, ...)
 * ...
