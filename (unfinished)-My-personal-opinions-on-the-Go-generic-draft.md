@@ -103,7 +103,9 @@ One key point in design custom generics is still the constraint design.
 
 We should view the non-generic syntax as a special case of the future generic syntax. So that it is only needed to explain one generic syntax in Go to gophers.
 
-And we should try to make the weirdness in Go look normal. The current type switch syntax is much weird. 
+And we should try to make the weirdness in Go look normal. It is a good chance to achieve this.
+* iota (compile-time variables)
+* The current type switch syntax is much weird. 
 
 ```
 switch ; v := i.(type) {
