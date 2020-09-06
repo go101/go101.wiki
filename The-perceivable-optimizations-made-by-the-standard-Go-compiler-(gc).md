@@ -17,7 +17,7 @@ Copying small-sized values are specially optimized.
 
 1. Generally, boxing a value into an interface value causes an allocation for storing the copy of the boxed value. However, boxing a pointer value doesn't cause such an allocation. (Since Go Toolchain 1.15, boxing small integer values, from 0 to 255, also doesn't cause such allocations. A similar optimization is made for one-byte strings long before Go 1.15.)
 
-1. Since Go Toolchain 1.15, [using `make+copy` to clone slices are specially optimized](https://github.com/golang/go/issues/26252) to avoid the unnecessary element reset between the `make` call and the `copy` call. The optimization makes that [the `make+copy` clone way is always more efficient the `append` clone way](How-to-efficiently-clone-a-slice%3F) now.
+1. Since Go Toolchain 1.15, [using `make+copy` to clone slices is specially optimized](https://github.com/golang/go/issues/26252) to avoid the unnecessary element reset between the `make` call and the `copy` call. The optimization makes that [the `make+copy` clone way is always more efficient the `append` clone way](How-to-efficiently-clone-a-slice%3F) now.
 
 1. Copying small-sized values are [specially optimized](https://go-review.googlesource.com/c/go/+/100718).
 
