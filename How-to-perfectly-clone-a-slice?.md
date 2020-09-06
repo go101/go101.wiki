@@ -14,9 +14,8 @@ However, both of the two are not perfect.
 
 The following code will fix the problems of the above two ways.
 ```golang
-if a == nil {
-	b = nil
-} else {
+b = nil
+if a != nil {
 	b = make([]T, len(a))
 	copy(b, a)
 }
