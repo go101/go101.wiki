@@ -32,3 +32,5 @@ This solution guarantees that `b` is nil if `a` is nil and `b` is not nil if `a`
 It makes use of the fact that [a slice derived from a nil slice is still a nil slice](https://go101.org/article/container.html#subslice). And the three-index subslice form ensures that the result slice will not share any elements with the source slice.
 
 **_(Note: The way introduced in this article is not the best solution universally. For some scenarios, the target slice is expected to be nil even if the source slice is a non-nil blank one, to avoid sharing underlying elements.)_**
+
+**_(Note 2: There is an imperfection in the perfect clone implementation: [the final capacity might be not the same as the original one](https://github.com/go101/go101/issues/79).)_**
