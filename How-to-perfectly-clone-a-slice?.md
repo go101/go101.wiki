@@ -34,4 +34,4 @@ It makes use of the fact that [a slice derived from a nil slice is still a nil s
 
 **_(Note 2: There is an imperfection in the perfect clone implementation: [the final capacity might be not the same as the original one](https://github.com/go101/go101/issues/79).)_**
 
-**_(Note 3: [the `append` way is a little inefficient in executing than the `make_copy` way](How to efficiently clone a slice?).)_**
+**_(Note 3: [the `append` way is a little inefficient in executing than the `make_copy` way](How-to-efficiently-clone-a-slice%3F).)_**
