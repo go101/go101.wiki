@@ -29,8 +29,8 @@ func merge(x, y, z []T) []T {
 ```
 
 There are two problems of the above `merge` implementation:
-1. the `make` call sets all elements as zero values, which is totally unnecessary for this specified situation.
 1. the code is verbose.
+1. ~~the `make` call sets all elements as zero values, which is totally unnecessary for this specified situation.~~ (not true any more since Go Toolchain 1.15)
 
 It looks it is easy for compilers to make an optimization to avoid the first problem for simple cases.
 
