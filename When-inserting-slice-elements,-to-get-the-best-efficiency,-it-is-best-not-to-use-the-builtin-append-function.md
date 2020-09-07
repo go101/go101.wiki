@@ -61,6 +61,9 @@ func Benchmark_InsertC(b *testing.B) {
 
 The benchmark result:
 ```
+$ go version
+go version go1.15 linux/amd64
+
 # K == N/2, Cap == N+M
 
 $ go test -bench=.
