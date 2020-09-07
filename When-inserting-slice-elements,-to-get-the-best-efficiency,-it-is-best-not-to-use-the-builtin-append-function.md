@@ -1,5 +1,7 @@
 [The tricks using `append` shown in the official wiki](https://github.com/golang/go/wiki/SliceTricks#insert) are often (very) inefficient. In fact, [since Go 1.15](https://old.reddit.com/r/golang/comments/inorfa/til_makecopy_to_clone_a_slice_is_optimized_in_go/), `append` should be only used when the number of to be inserted elements is hard to predict,
 
+Don't be fooled by your cleverness!
+
 ```golang
 package main
 
