@@ -1,3 +1,4 @@
+[The one-line tricks shown in the official wiki](https://github.com/golang/go/wiki/SliceTricks#insert) are often (very) inefficient.
 
 ```golang
 package main
@@ -68,7 +69,7 @@ Benchmark_InsertA-4   	  553712	      2012 ns/op
 Benchmark_InsertB-4   	  578452	      1875 ns/op
 Benchmark_InsertC-4   	 4779915	       276 ns/op
 
-# K == N/2, Cap == M
+# K == N/2, Cap == N
 
 $ go test -bench=.
 2048 1184 1088
