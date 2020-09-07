@@ -1,4 +1,6 @@
-case: append one element then never append anymore. If you know the capacity is not sufficient, then use make+copy+assign, which is more efficient than using append.
+There are [some slice tricks in official Go wiki](https://github.com/golang/go/wiki/SliceTricks), some of them look simple but not always efficient. If you do care about the efficiency, you need to know the capacities of the manipulated slices.
+
+Case 1: append one element then never append anymore. If you know the capacity is not sufficient, then use make+copy+assign, which is more efficient than using append.
 ```golang
 package main
 
