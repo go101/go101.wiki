@@ -1,4 +1,4 @@
-[The one-line tricks shown in the official wiki](https://github.com/golang/go/wiki/SliceTricks#insert) are often (very) inefficient.
+[The tricks using `append` shown in the official wiki](https://github.com/golang/go/wiki/SliceTricks#insert) are often (very) inefficient.
 
 ```golang
 package main
