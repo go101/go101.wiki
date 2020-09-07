@@ -59,4 +59,4 @@ Wow! The efficiency difference is so large, which is unexpected.
 
 ***(NOTE 1: the conclusion in this article is only valid for the cases that slice element types don't contain pointer fields. If the slice element type is string or non-basic types, then the efficiency differences between the two ways are small. For some cases, the append way might be even slower.)***
 
-***(NOTE 2: the efficiency difference between the two ways may be eliminated by future compiler optimizations. In fact, since Go Toolchain v1.15, the result has been inverted.)***
+***(NOTE 2: the efficiency difference between the two ways may be eliminated by future compiler optimizations. _Edit: In fact, since Go Toolchain v1.15, the result has been inverted._)***
