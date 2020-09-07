@@ -15,18 +15,16 @@ func InsertB(s []int, k int, vs ...int) []int {
 	return append(s[:k:k], append(vs, s[k:]...)...)
 }
 
-func InsertC(s []int, k int, vs ...int) []int {
+func InsertC(s []int, k int, vs ...int) (r []int) {
 	if n := len(s) + len(vs); n <= cap(s) {
-		s2 := s[:n]
-		copy(s2[k+len(vs):], s[k:])
-		copy(s2[k:], vs)
-		return s2
+		r = s[:n]
+	} else {
+		r = make([]int, len(s) + len(vs))
+		copy(r, s[:k])
 	}
-	s2 := make([]int, len(s) + len(vs))
-	copy(s2, s[:k])
-	copy(s2[k:], vs)
-	copy(s2[k+len(vs):], s[k:])
-	return s2
+	copy(r[k+len(vs):], s[k:])
+	copy(r[k:], vs)
+	return
 }
 
 const N, M, K, Cap = 1024, 64, N/2, N
@@ -56,8 +54,10 @@ func Benchmark_InsertC(b *testing.B) {
 		sc2 = InsertC(sc, K, vs...)
 	}
 }
+```
 
-/*
+The benchmark result:
+```
 # K == N/2, Cap == N+M
 
 $ go test -bench=.
@@ -77,7 +77,6 @@ goarch: amd64
 Benchmark_InsertA-4   	  168444	      7925 ns/op
 Benchmark_InsertB-4   	  242209	      4902 ns/op
 Benchmark_InsertC-4   	  342867	      3409 ns/op
-*/
 ```
 
 
