@@ -54,6 +54,11 @@ It is hard to get all the experiences in a not-long-enough period (such as sever
 
 And, even if some kind constraints are not useful as others, supporting them will get good long-tail effect.
 
+More constraints
+* https://groups.google.com/g/golang-nuts/c/_umohvLU2NY
+* underlying type match problem. `[]MyByte` can't be used as type arguments constrained by `[]byte`
+* parameterized interface methods
+
 Using interface as type constraints not only destroys the purity of interface, and limits the constraint possibilities.
 
 The syntax set proposed in the draft is inconsistent with the syntax sets of builtin functions and types.
@@ -153,6 +158,12 @@ Matrix?
 Could we design the generics to make Go 1 is a special case of custom generics?
 For example, for a Go 1 function `foo(T1, T2)`. it can be viewed as `foo[T1 constraint1, T2 constraint2](T1, T2)` by compiler,
 where `constraint1` and `constraint2` are two constraints created implicitly by compiler.
+
+Could generics solve some problems in Go 1?
+* accept both read-only byte slices and strings as arguments of io.Reader.Read.
+  Or even for `[]byte` return results: https://groups.google.com/g/golang-nuts/c/3Wpphh61-T4
+
+
 
 In the end, I need to say that there is nothing wrong the ....
 
