@@ -14,10 +14,10 @@ do obey our expectation: they don't modify the byte elements of the passed argum
 So in practice, it is unnecessary to duplicate the underlying bytes when strings are passed as arguments.
 
 Please read the related issues for more information:
-* https://github.com/golang/go/issues/18822: optimize Write([]byte(stringVal)) to not copy the string
-* https://github.com/golang/go/issues/2205: read-only escape analysis and avoiding string <-> []byte copies
-* https://github.com/golang/go/issues/13848: optimize WriteTo to use an intermediate buffer for large strings
-* https://github.com/golang/go/issues/26210: os.File.WriteString() makes a copy of the string
+* https://github.com/golang/go/issues/18822: optimize `Write([]byte(stringVal))` to not copy the string
+* https://github.com/golang/go/issues/2205: read-only escape analysis and avoiding `string` <-> `[]byte` copies
+* https://github.com/golang/go/issues/13848: optimize `WriteTo` to use an intermediate buffer for large strings
+* https://github.com/golang/go/issues/26210: `os.File.WriteString()` makes a copy of the string
 
 It is quite hard for compilers and runtime to detect whether or not some `Write` alike functions will modify
 the byte elements of their `[]byte` parameters. So here I made a proposal by introducing a new builtin type
