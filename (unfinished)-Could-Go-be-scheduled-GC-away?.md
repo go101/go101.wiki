@@ -1,0 +1,3 @@
+ARC: loop reference problem.
+
+...
