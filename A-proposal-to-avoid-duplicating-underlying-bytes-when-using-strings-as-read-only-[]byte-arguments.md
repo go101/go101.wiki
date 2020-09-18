@@ -65,13 +65,14 @@ type bytesview interface {
 	type string, []byte
 }
 
-type Writer[T bytesview] interface {
+type BytesWriter[T bytesview] interface {
 	Write(data T) (n int, err error)
 }
 
-type StringWriter = Writer[string]
-type BytesWriter = Writer[[]byte]
+type StringWriter = BytesWriter[string]
+type Writer = BytesWriter[[]byte] // to be compatible with Go 1
 
+// *Buffer implements both StringWriter and Writer
 type Buffer struct{
 	// ...
 }
