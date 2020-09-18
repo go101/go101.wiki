@@ -166,6 +166,7 @@ Could generics solve some problems in Go 1?
 * lazy evaluations
 
 The cost of change will become larger and larger. It would be great to solve some problems in Go 2.
+It is a chance.
 
 It is best to get the effect that letting people think Go 1 is one special case of Go 2.
 
