@@ -34,8 +34,9 @@ The proposal:
 > The results `y.cap == -x.len`. The negative means the value `y` comes from a `string` value.
 > 
 > `bytesview` values can be converted to string type, explicitly.
-> When a `bytesview` value `x` is converted to `string` and `x.cap > 0`, a duplication for byte elements is needed.
-> Otherwise, no duplication is needed.
+> When a `bytesview` value `x` is converted to `string` and `x.cap < 0`, no duplication is needed.
+> Otherwise, a duplication for byte elements is needed **(Edit: but if compiler could improve the result string
+> is only used the current function, then the duplication is also not needed)**.
 >
 > `bytesview` values can be converted to `[]byte` type, explicitly.
 > When a `bytesview` value `x` is converted to `[]byte`, a duplication for byte elements is always needed.
