@@ -39,6 +39,7 @@ The proposal:
 >
 > `bytesview` values can be converted to `[]byte` type, explicitly.
 > When a `bytesview` value `x` is converted to `[]byte`, a duplication for byte elements is always needed.
+> (Edit: maybe such conversions should be forbidden.)
 >
 > Elements of `bytesview` values can't be modified, and can't be taken addresses.
 > Deriving from `bytesview` values results `bytesview` values.
