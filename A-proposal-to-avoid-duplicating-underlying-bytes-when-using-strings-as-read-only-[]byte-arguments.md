@@ -57,3 +57,30 @@ type Writer interface {
 Then, either `[]byte` or `string` values can be passed to the `Write` methods, and no duplication for byte elements is needed when `string` values are passed.
 
 In fact, some (but not all) common functions between the standard `strings` and `bytes` packages can be put in a `bytesview` package to avoid duplicated code.
+
+**[Update]: maybe this proposal can be easier to be implemented in Go 2 custom generics age.**
+
+```golang
+type bytesview interface {
+	type string, []byte
+}
+
+type Writer[T bytesview] interface {
+	Write(data T) (n int, err error)
+}
+
+type StringWriter = Writer[string]
+type BytesWriter = Writer[[]byte]
+
+type Buffer struct{
+	// ...
+}
+
+// Yes, here we use the type constraint "bytesview" as a parameter value type.
+// That means the *Buffer type has two methods with the name "Write".
+// This is some like function overloading in C++, but there is only one method declration.
+func (buf *Buffer) Write(data bytesview) (n int, err error) {
+	// ...
+	return
+}
+```
