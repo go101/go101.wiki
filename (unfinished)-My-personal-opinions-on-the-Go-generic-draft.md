@@ -9,6 +9,10 @@ we see the progresses, that is good.
 * the second version, much more serious, but must less Go features supported. More verbose. some confusing.
 * the third version (the current version), save one keyword. Even more verbose. Confusing in another way.
 
+I have two worry-abouts:
+* constraints are not enough, and it is still not sure whether or not it is a good idea to reuse interfaces as type constraints
+* generic receivers are verbose and make code hard to read.
+
 Type inference is implemented quite good in the translation tool. 
 Type inference is important, whatever generic design will be adopted later.
 So it is good to implement and experiment this feature as earlier as possible.
@@ -35,6 +39,8 @@ The shortcomings:
   * no ways (or difficultly) to indicate a type is one kind of a kind list, as long as their is a composite type kind in the list
   * no ways to indicate the output result list definition of a function type but ignore the input parameter list definition.
     Similarly, no ways to indicate the key type a map type but ignore the value type of the map type.
+  * no ways to constraint a type is any of a type list (instead of the underlying types of the list).
+    This is useful to [define overloaded methods](A proposal to avoid duplicating underlying bytes when using strings as read only []byte arguments).
 * All declared generic types are treated as named types. This might cause some subtle problems.
 
 By the current design, there is not an efficient way to convert slice.
