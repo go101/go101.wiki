@@ -170,6 +170,8 @@ It is a chance.
 
 It is best to get the effect that letting people think Go 1 is one special case of Go 2.
 
+To keep Go still compete with other languages, the design must be excellent.
+
 In the end, I need to say that there is nothing wrong the ....
 
 I just feedback some opinions from an end user and Go lover.
