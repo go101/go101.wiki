@@ -165,6 +165,8 @@ Could generics solve some problems in Go 1?
 * or even more general read-only values problem
 * lazy evaluations
 
+The cost of change will become larger and larger. It would be great to solve some problems in Go 2.
+
 
 In the end, I need to say that there is nothing wrong the ....
 
