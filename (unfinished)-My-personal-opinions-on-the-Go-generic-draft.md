@@ -163,6 +163,7 @@ Could generics solve some problems in Go 1?
 * accept both read-only byte slices and strings as arguments of io.Reader.Read.
   Or even for `[]byte` return results: https://groups.google.com/g/golang-nuts/c/3Wpphh61-T4
 * or even more general read-only values problem
+* lazy evaluations
 
 
 In the end, I need to say that there is nothing wrong the ....
