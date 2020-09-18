@@ -79,7 +79,8 @@ type Buffer struct{
 // Yes, here we use the type constraint "bytesview" as a parameter value type.
 // That means the *Buffer type has two methods with the name "Write".
 // One has a "string" parameter and the other has a "[]byte" parameter.
-// This is some like function overloading in C++, but there is only one method declration.
+// This is some like function overloading in C++, but there is only one method
+// declaration in the supposed Go design.
 func (buf *Buffer) Write(data bytesview) (n int, err error) {
 	// ...
 	return
