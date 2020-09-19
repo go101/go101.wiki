@@ -36,7 +36,7 @@ The proposal:
 > `bytesview` values can be converted to string type, explicitly.
 > When a `bytesview` value `x` is converted to `string` and `x.cap < 0`, no duplication is needed.
 > Otherwise, a duplication for byte elements is needed **(Edit: but if compiler could prove the result string
-> is only used the current goroutine, then the duplication may be avoided)**.
+> is only used in the current goroutine, then the duplication may be avoided)**.
 >
 > `bytesview` values can be converted to `[]byte` type, explicitly.
 > When a `bytesview` value `x` is converted to `[]byte`, a duplication for byte elements is always needed.
