@@ -170,6 +170,7 @@ Could generics solve some problems in Go 1?
   Or even for `[]byte` return results: https://groups.google.com/g/golang-nuts/c/3Wpphh61-T4
 * or even more general read-only values problem
 * lazy evaluations
+* need more compile time functions, including some simple custom ones
 
 The cost of change will become larger and larger. It would be great to solve some problems in Go 2.
 It is a chance.
