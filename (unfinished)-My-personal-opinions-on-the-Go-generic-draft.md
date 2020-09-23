@@ -9,9 +9,10 @@ we see the progresses, that is good.
 * the second version, much more serious, but must less Go features supported. More verbose. some confusing.
 * the third version (the current version), save one keyword. Even more verbose. Confusing in another way.
 
-I have two worry-abouts:
-* constraints are not enough, and it is still not sure whether or not it is a good idea to reuse interfaces as type constraints
+I have three worry-abouts:
 * generic receivers are verbose and make code hard to read.
+* constraints are not enough, and it is still not sure whether or not it is a good idea to reuse interfaces as type constraints
+* some complex constraints need carefully thinking to define.
 
 Type inference is implemented quite good in the translation tool. 
 Type inference is important, whatever generic design will be adopted later.
