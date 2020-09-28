@@ -83,5 +83,7 @@ But support directional channels. The inconsistency: sometimes using rules to av
 
 convenient vs performance loss spike. 
 
+### Not support loop import like C++ and Java.
+
 ----
 * ... (unfinished)
