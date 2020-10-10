@@ -17,6 +17,8 @@ More directives:
 * `goexit`
 * ...
 
+In fact, `panic` should be also a directive instead of a function.
+
 ### Super types
 
 Need a super type concept. Types are values.
