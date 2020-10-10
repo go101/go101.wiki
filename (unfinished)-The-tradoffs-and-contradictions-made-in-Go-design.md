@@ -42,6 +42,10 @@ func _(c Config) {
 }
 ```
 
+4. 3-index slice form is verbose
+
+https://github.com/golang/go/issues/25638
+
 ### Interface brings much flexibility to Go, but it hurts performance.
 
 It brings much difficulty to escape analyzing and read-only parameter detection.
