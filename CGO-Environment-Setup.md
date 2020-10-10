@@ -1,9 +1,9 @@
 One Linux, it is easy, just install `gcc`, or `build-essential`.
 
-On Mac, the [official document](https://golang.org/doc/install#requirements) says
+For Mac, the [official document](https://golang.org/doc/install#requirements) says
 > You only need to install the command line tools for Xcode. If you have already installed Xcode 4.3+, you can install it from the Components tab of the Downloads preferences panel. 
 
-The [official document](https://golang.org/doc/install#requirements) says
+For Windows, the [official document](https://golang.org/doc/install#requirements) says
 > ... [on Windows], use MinGW (386) or MinGW-W64 (amd64) gcc. No need for cygwin or msys.
 
 MinGW means **_Minimalist GNU for Windows_**.
