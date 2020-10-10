@@ -15,9 +15,10 @@ check(f())
 More directives:
 * `assert`
 * `goexit`
+* `exit`
 * ...
 
-In fact, `panic` should be also a directive instead of a function.
+In fact, `panic` should be also a directive instead of a function, for it affacts code flow.
 
 ### Super types
 
