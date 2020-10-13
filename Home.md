@@ -7,6 +7,7 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
    * [[Some details about byte slices and rune slices in Go]].
    * [[The capacity of the result byte (or rune) slice of a conversion from a string is unspecified]].
    * [[The support of builtin slice manipulations in Go is incomplete]].
+   * [[Three index slice uses are often verbose]].
 * Assignments related:
    * [[Some evaluation orders in multi value assignments are unspecified]].
    * [[An ambiguity of (or dispute on) the evaluation order of LHS (left hand side) items in a multi value assignment]].
