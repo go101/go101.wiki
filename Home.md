@@ -5,7 +5,7 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
    * [How to efficiently clone a slice?](How-to-efficiently-clone-a-slice%3F)
    * [[When inserting slice elements, to get the best efficiency, it is best not to use the builtin append function]].
    * [[Some details about byte slices and rune slices in Go]].
-   * [[The capacity of the result byte (or rune) slice of a conversion from a string is undefined]].
+   * [[The capacity of the result byte (or rune) slice of a conversion from a string is unspecified]].
    * [[The support of builtin slice manipulations in Go is incomplete]].
 * Assignments related:
    * [[Some evaluation orders in multi value assignments are unspecified]].
