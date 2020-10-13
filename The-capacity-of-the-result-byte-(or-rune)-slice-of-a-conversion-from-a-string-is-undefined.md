@@ -81,7 +81,5 @@ var h = []byte("Hello")
 
 func main() {
 	hc := append(h, " C"...)
-	_ = append(h, " Go"...)
-	fmt.Printf("%d, %d, %s\n", cap(h), len(h), hc)
-}
-```
+
+BTW, the capacity of the result slice is also unspecified if the new slice and the base slice don't share elements.
