@@ -1,4 +1,4 @@
-One Linux, it is easy, just install `gcc`, or `build-essential`.
+On Linux, it is easy, just install `gcc`, or `build-essential`.
 
 For Mac, the [official document](https://golang.org/doc/install#requirements) says
 > You only need to install the command line tools for Xcode. If you have already installed Xcode 4.3+, you can install it from the Components tab of the Downloads preferences panel. 
