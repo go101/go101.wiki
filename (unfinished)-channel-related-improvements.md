@@ -9,3 +9,5 @@
 * sends on closed channel don't panic if the supposed ok destination values present
   * https://github.com/golang/go/issues/21985
   * https://github.com/golang/go/issues/28017
+* clone and splice
+  * https://github.com/golang/go/issues/26282
