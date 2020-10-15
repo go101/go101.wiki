@@ -74,6 +74,8 @@ We should recall how builtin generic syntax sets was designed. There is a reason
 
 The syntax sets of builtin functions and types are different. So I think the syntax sets for custom generic functions and types should be also different.
 
+If is st to keep the consistency if it is possible. Otherwise, it increases the learning burden.
+
 The new draft version just says `contract` and `interface` and too alike to make people confused. However, using `interface` to define constraints make people (even more) confused in another way. It is true for the current constraint definition possibilities. But if we can expand the constraint definition possibilities much, so that people know that interface is just one kind of many possible constraints, then people will not get confused.
 
 The new draft also makes it possible that each multi-type constraint can be decomposed into several one-type constraints. This really brings some convenience, but it also brings many complexities. If the relations between some parameter types are complex, then there will be many one-type constraints needed, which might make the code hard to read. In fact, the Graph example in the draft is already some quirk.
