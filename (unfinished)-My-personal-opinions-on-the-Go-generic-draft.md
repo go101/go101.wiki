@@ -23,6 +23,8 @@ Or even better, to solve some unsolved problems in Go:
 * support immutable values.
 * lazy evaluation
 
+At the same time, the generic design should try to not introduce new weirdness.
+
 If some generic type constraints are declared as unexported, how
 outer packages use an exported ones, and at the same times need the unexported ones.
 
