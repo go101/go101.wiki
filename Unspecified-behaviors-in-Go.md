@@ -8,5 +8,5 @@ Go has much few unspecified behaviors than C, but there are still a few:
 * [What is exactly a byte (or rune) slice](Some-details-about-byte-slices-and-rune-slices-in-Go).
 * This a compile-time behavior. [Whether or not duplicated constant `case` comparison values are allowed is compiler dependent](https://github.com/golang/go/issues/28357).
 * [A corner panic-recover case](https://github.com/golang/go/issues/34530), and [whether or not runtime.Goexit() can cancel a panic](https://github.com/golang/go/issues/35378).
-* Max channel element size is not specified in Go specification. The official standard Go compiler adopts 65535 as the max channel element size.
+* Max channel element size is not specified in Go specification. The official standard Go compiler adopts 65535 as the max channel element size. gccgo doesn't make the limitation but will crash with fatal error `error: invalid type for make function` when make a channel with element size larger than 65535.
 * ... More? Welcome everybody improve this list.
