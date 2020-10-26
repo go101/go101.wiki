@@ -2,13 +2,13 @@ _**(Bold lines are syntax changes, other are semantic changes.)**_
 
 * Go 1.1:
     1. integer division by a constant zero started to fail to compile.
-    1. **started to support [method values](https://golang.org/ref/spec#Method_values).**
-    1. **more kinds of [terminating statements were](https://golang.org/ref/spec#Terminating_statements) added. Go 1.0 only had two kinds of terminating statements: `return` and `panic`.**
+    1. **started to support (method values)[https://golang.org/ref/spec#Method_values].**
+    1. **more kinds of (terminating statements were)[https://golang.org/ref/spec#Terminating_statements] added. Go 1.0 only had two kinds of terminating statements: `return` and `panic`.**
 * Go 1.2:
-    1. fixed [nil pointer problem](https://docs.google.com/document/d/14DgGJKGQeBTNJDXo3YxnlSwv7ouRqvj7BMmZw17vWV0/pub).
+    1. fixed (nil pointer problem)[https://docs.google.com/document/d/14DgGJKGQeBTNJDXo3YxnlSwv7ouRqvj7BMmZw17vWV0/pub].
     1. **started to support three-index (sub-)slice syntax.**
 * **Go 1.4: started to support no-iteration-variable `for-range` loop: `for range aContainer`.**
-* **Go 1.5: some map literals started to be able to [be simplified](https://golang.org/doc/go1.5#language).**
+* **Go 1.5: some map literals started to be able to (be simplified)[https://golang.org/doc/go1.5#language].**
 * Go 1.8: ignore field tags, values of two struct types with the same underlying type can be converted to each other's type.
 * **Go 1.9: started to support type aliases.**
 * **Go 1.10: relaxed method expression receiver requirements. That means `struct{io.Reader}.Read` started to become valid.**
