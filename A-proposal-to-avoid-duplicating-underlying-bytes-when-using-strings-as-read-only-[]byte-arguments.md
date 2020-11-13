@@ -18,6 +18,7 @@ Please read the related issues for more information:
 * https://github.com/golang/go/issues/2205: read-only escape analysis and avoiding `string` <-> `[]byte` copies
 * https://github.com/golang/go/issues/13848: optimize `WriteTo` to use an intermediate buffer for large strings
 * https://github.com/golang/go/issues/26210: `os.File.WriteString()` makes a copy of the string
+* https://github.com/golang/go/issues/5376: byte view: type that can represent a `[]byte` or `string`
 
 It is quite hard for compilers and runtime to detect whether or not some `Write` alike functions will modify
 the byte elements of their `[]byte` parameters. So here I made a proposal by introducing a new builtin type
