@@ -87,6 +87,10 @@ But support directional channels. The inconsistency: sometimes using rules to av
 
 convenient vs performance loss spike. 
 
+* https://dgraph.io/blog/post/manual-memory-management-golang-jemalloc/ and cockroach/pepple
+* https://github.com/golang/go/issues/42430
+* https://github.com/golang/go/issues/39983
+
 ### Not support loop import like C++ and Java.
 
 ----
