@@ -124,6 +124,12 @@ And we should try to make the weirdness in Go look normal. It is a good chance t
 * The current type switch syntax is much weird. 
 
 ```
+v, ok = i.(T)
+// is a shorthand of
+v, ok = i.(T.value)
+```
+
+```
 switch ; v := i.(type) {
 ...
 nil:
