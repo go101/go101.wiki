@@ -186,6 +186,9 @@ Could generics solve some problems in Go 1?
 The cost of change will become larger and larger. It would be great to solve some problems in Go 2.
 It is a chance.
 
+There would be benefits and cost by supporting generics.
+If the benefits are not large enough and the cost is not small enough, Go will get lost.
+
 It is best to get the effect that letting people think Go 1 is one special case of Go 2.
 
 To keep Go still compete with other languages, the design must be excellent.
