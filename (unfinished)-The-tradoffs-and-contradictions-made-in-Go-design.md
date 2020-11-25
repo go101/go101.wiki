@@ -46,6 +46,12 @@ func _(c Config) {
 
 https://github.com/golang/go/issues/25638
 
+### making mas and slices builtin bring convenience, but also causes some unhappyness
+
+slices and maps are not comparable:
+* https://github.com/golang/go/issues/23725
+* https://github.com/golang/go/issues/38377
+
 ### Interface brings much flexibility to Go, but it hurts performance.
 
 It brings much difficulty to escape analyzing and read-only parameter detection.
