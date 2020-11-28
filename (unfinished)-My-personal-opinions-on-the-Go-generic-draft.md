@@ -123,6 +123,8 @@ And we should try to make the weirdness in Go look normal. It is a good chance t
 * iota (compile-time variables)
 * The current type switch syntax is much weird. 
 
+A functionality-limited generic design which removes the weirdness and make Go more consistent and simpler is much better than a functionality-rich generic design which introduces many complexities and more weirdness to Go.
+
 ```
 v, ok = i.(T)
 // is a shorthand of
