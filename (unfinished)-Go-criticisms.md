@@ -1,6 +1,6 @@
 (Unfinished)
 
-* inconsistent function name styles in std packages. `flag.NArg`, `NumXXX`, ..., 
+* inconsistent function name styles in std packages. `flag.NArg`, `NumXXX`, ..., and `testing.T`, `metadata.MD`, `context.Context`: https://github.com/golang/go/issues/42877#issuecomment-737443216
 * not support immutable exported values, use variables as finals, and don't think it is a problem.
 * some rules are too complicated to be explained clearly. Embedding rules. Selector rules.
 * inconsistent design details.
