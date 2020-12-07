@@ -56,6 +56,8 @@ slices and maps are not comparable:
 
 It brings much difficulty to escape analyzing and read-only parameter detection.
 
+And it makes some hurdles in reading code sometimes.
+
 ### Programming with Go channels are flexible and enjoyable, but it is so enjoyable that some Go programmers would still like using channels to implement something even if channel is not the best solution for the job.
 
 And many new gophers often overestimate their understanding of Go channels so that some racing code will be written when using channels.
