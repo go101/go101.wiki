@@ -197,6 +197,8 @@ To keep Go still compete with other languages, the design must be excellent.
 
 In the end, I need to say that there is nothing wrong the ....
 
+Need more openness for ideas. Go 1.18 is too hurry-up.
+
 I just feedback some opinions from an end user and Go lover.
 
 
