@@ -194,6 +194,7 @@ If the benefits are not large enough and the cost is not small enough, Go will g
 It is best to get the effect that letting people think Go 1 is one special case of Go 2.
 
 To keep Go still compete with other languages, the design must be excellent.
+I mean it must be much better than other languages. It determines Go's future.
 
 In the end, I need to say that there is nothing wrong the ....
 
