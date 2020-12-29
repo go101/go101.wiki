@@ -73,6 +73,7 @@ Using interface as type constraints not only destroys the purity of interface, a
 The syntax set proposed in the draft is inconsistent with the syntax sets of builtin functions and types.
 This increases much learning cost.
 We should recall how builtin generic syntax sets was designed. There is a reason to design them as that.
+* https://github.com/golang/go/issues/43404
 
 The syntax sets of builtin functions and types are different. So I think the syntax sets for custom generic functions and types should be also different.
 
