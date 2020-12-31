@@ -17,7 +17,11 @@ func copy(dest, src []T) int {
 }
 ```
 
-Meanwhile, the three functions can't handle all situations in the most efficient way. For example, the situation when we want to merge N slices as one new slice. Assume N is 3, the code is like:
+Meanwhile, the three functions can't handle all situations in the most efficient way. 
+
+### Case 1: when we want to merge N slices as one new slice. 
+
+Assume N is 3, the code is like:
 ```golang
 func merge(x, y, z []T) []T {
 	r := make([]T, 0, len(x) + len(y) + len(z))
@@ -39,6 +43,15 @@ To avoid the second problem, a `merge` function call can be rewritten as one lin
 
 Does Go needs a builtin `func merge(...[]T) []T` function?
 
+### Case 2: there is not a simple way to decap slices
+
+See:
+* https://github.com/golang/go/issues/43341
+* https://github.com/golang/go/issues/38081
+* https://github.com/golang/go/issues/25638
+
+### Case 3: no safe ways to derive an array pointer (or an array) from a slice
+
 Another missed functionality is [deriving an array pointer from a slice](https://github.com/golang/go/issues/395) safely without duplicating the underlying elements. Or, it would be great if it is possible to [initialize an array from a slice](https://github.com/golang/go/issues/36890):
 ```golang
 // S values can be used as map keys
@@ -57,3 +70,5 @@ func f(v []int)
     ... // use s
 }
 ```
+
+**[Update]: [deriving an array pointer from a slice](https://github.com/golang/go/issues/395) will be supported since Go 1.17.**
