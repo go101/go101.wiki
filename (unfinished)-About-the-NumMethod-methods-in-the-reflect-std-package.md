@@ -1,0 +1,1 @@
+it is not bad, at least we have a simple way to check if an interface is blank
