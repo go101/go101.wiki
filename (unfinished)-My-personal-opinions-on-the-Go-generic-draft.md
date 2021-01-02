@@ -199,7 +199,8 @@ I mean it must be much better than other languages. It determines Go's future.
 
 In the end, I need to say that there is nothing wrong the ....
 
-Need more openness for ideas. Go 1.18 is too hurry-up.
+Need more openness for ideas and need more discussions on all kinds of sub-topics. Go 1.18 is too hurry-up.
+* explicit type list is good `func (v string|[]byte)`
 
 I just feedback some opinions from an end user and Go lover.
 
