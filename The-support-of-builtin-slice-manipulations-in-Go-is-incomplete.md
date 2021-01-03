@@ -50,7 +50,7 @@ See:
 * https://github.com/golang/go/issues/38081
 * https://github.com/golang/go/issues/25638
 
-### Case 3: not a simple and safe to check whether or not elements of two slices overlap
+### Case 3: not a simple and safe way to check whether or not elements of two slices overlap
 
 The wireguard-go project provides [an unsafe way](https://github.com/golang/crypto/blob/eec23a3978ad/internal/subtle/aliasing.go#L15) to do this:
 ```Go
