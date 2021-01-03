@@ -50,7 +50,20 @@ See:
 * https://github.com/golang/go/issues/38081
 * https://github.com/golang/go/issues/25638
 
-### Case 3: no safe ways to derive an array pointer (or an array) from a slice
+### Case 3: not a safe to check whether or not elements of two slices overlap
+
+The wireguard-go project provides [an unsafe way](https://github.com/golang/crypto/blob/eec23a3978ad/internal/subtle/aliasing.go#L15) to do this:
+```Go
+func AnyOverlap(x, y []byte) bool {
+	return len(x) > 0 && len(y) > 0 &&
+		uintptr(unsafe.Pointer(&x[0])) <= uintptr(unsafe.Pointer(&y[len(y)-1])) &&
+		uintptr(unsafe.Pointer(&y[0])) <= uintptr(unsafe.Pointer(&x[len(x)-1]))
+}
+```
+
+This unsafe way might be really unsafe, for no [official confirmed valid patterns](https://golang.org/pkg/unsafe/#Pointer) will guarantee this implementation is a valid unsafe use.
+
+### Case 4: no safe ways to derive an array pointer (or an array) from a slice
 
 Another missed functionality is [deriving an array pointer from a slice](https://github.com/golang/go/issues/395) safely without duplicating the underlying elements. Or, it would be great if it is possible to [initialize an array from a slice](https://github.com/golang/go/issues/36890):
 ```golang
