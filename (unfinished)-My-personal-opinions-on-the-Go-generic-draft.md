@@ -1,4 +1,4 @@
-Alternative title: Go custom generic: an opportunity to solve some prolems and remove weirdness in Go 1  
+Alternative title: Go custom generic: an opportunity to solve some prolems and remove specialities/weirdness in Go 1  
 
 I write this post is just to express may personal opinion.
 It should not be viewed as a criticism, as it is normal for a draft design having some shortcomings at this phase.
