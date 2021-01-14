@@ -13,7 +13,7 @@ copy(b, a)
 b = append(a[:0:0], a...)
 ```
 
-In fact, way 2 is also more efficient than way 1 (for the standard Go compiler).
+In fact, way 2 is also more efficient than way 1 (for the standard Go compiler **before v1.15**).
 The following benchmarks prove this fact.
 
 ```golang
