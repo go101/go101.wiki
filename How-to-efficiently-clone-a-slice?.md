@@ -1,4 +1,4 @@
-**_!!! (Since Go Toolchain 1.15, [`make+copy` is specially optimized by the official Go compiler](https://github.com/golang/go/issues/26252), so that the conclusion made in this article is not valid anymore. In fact, now, [`make+copy` is always more efficient than the append way](https://github.com/go101/go-benchmarks/tree/master/append-vs-make), which is more [in line with expectation](https://github.com/golang/go/issues/26734).)_**
+**_!!! (Since Go Toolchain 1.15, [`make+copy` is specially optimized by the official Go compiler](https://github.com/golang/go/issues/26252), so that the conclusion made in this article is not valid anymore. In fact, now, [`make+copy` is always more efficient than the append way](https://github.com/go101/go-benchmarks/tree/master/append-vs-make) per pure-clone purpose, which is more [in line with expectation](https://github.com/golang/go/issues/26734).)_**
 
 Consider the following two ways to clone a slice `a` of type `[]T`,
 from the article [How to perfectly clone a slice?](How-to-perfectly-clone-a-slice%3F),
