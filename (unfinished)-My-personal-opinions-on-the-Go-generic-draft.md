@@ -38,7 +38,7 @@ The shortcomings:
   * interface is just one type of all kinds of constraints (it defines a method set).
   * type list is an underlying type constraint.
 * The constraint definition system is too limited, it doesn't explore the features/power of Go fully.
-  * no ways to indicate values of a type are convertible to another type
+  * no ways to indicate values of a type are convertible to another type (http://golang.org/design/go2draft-type-parameters#no-way-to-express-convertibility)
   * no ways to indicate values of values of two types are comparable
   * no ways to indicate a types has a specified field (lack of field set definition)
   * no ways to indicate a type is embeddable
