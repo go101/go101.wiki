@@ -207,4 +207,21 @@ Need more openness for ideas and need more discussions on all kinds of sub-topic
 
 I just feedback some opinions from an end user and Go lover.
 
+```
+interfaces are special contracts, they restrict single types.
+Go generics need a more type-intervening restation defition
+
+in fact, a type is also a contract. For example, a slice type []T means
+* its elements must be of T
+* types specified memory layouts
+  * this is the key different between interfaces and contracts
+  * 
+
+Is it possible to discard the type argument concept totally?
+* contract oriented instead of type oriented
+* the type concept is still needed, but they are viewed as special contracts
+* assignment is the main obstacle. There are implications or type oriented parameters:
+  * values of the same type can be assigned and converted (from/to) and compared.
+
+```
 
