@@ -39,3 +39,4 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
    * [[A small detail about using value methods as function values]]. 
 * Others
    * [[CGO Environment Setup]].
+   * [[How to specify the minimum Go toolchain version required by a package?]]
