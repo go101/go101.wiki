@@ -2,8 +2,10 @@ The current official Go toolchain doesn't provide a mechanism to specify the min
 
 This might be not a common feature needed frequently in Go programming, but sometimes it is really needed. Then how to specify the minimum Go version required by a package? It is easy. In the package, we can deliberately import some new packages or use some new exported identifiers introduced in the minimum Go version (if this hasn't been done). 
 
-For example, `switch` (a package requires it must be compiled with the minimum Go toolchain version):
-* `case` 1.16, then the package can import `io/fs` or `embed` package, or it can use the `archive/zip.Reader.Open` method, `flag.Func`/`log.Default` function, etc.
-* `case` 1.15, then the package can use `sync.(*Map).LoadAndDelete`/`time.(*Ticker).Reset` method, or `bufio.ErrBadReadCount` variable, etc.
+For example, `switch` (a package requires it must be compiled with the minimum Go toolchain version)`{`
+* `case` 1.16`:` then the package can import `io/fs` or `embed` package, or it can use the `archive/zip.Reader.Open` method, `flag.Func`/`log.Default` function, etc.
+* `case` 1.15`:` then the package can use `sync.(*Map).LoadAndDelete`/`time.(*Ticker).Reset` method, or `bufio.ErrBadReadCount` variable, etc.
+
+`}`
 
 We can find the new packages and new exported identifiers from the corresponding Go release notes.
