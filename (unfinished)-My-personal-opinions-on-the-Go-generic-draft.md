@@ -129,39 +129,17 @@ And we should try to make the weirdness in Go look normal. It is a good chance t
 
 A functionality-limited generic design which removes the weirdness and make Go more consistent and simpler is much better than a functionality-rich generic design which introduces many complexities and more weirdness to Go.
 
-```
-v, ok = i.(T)
-// is a shorthand of
-v, ok = i.(T.value)
-```
 
 ```
-switch ; v := i.(type) {
-...
-nil:
-default:
-}
+	switch v := x.(type) {
+	...
+	}
 
-// <=>
+	// <=>
 
-switch ; v, T := i.(type); T {
-...
-nil:
-default:
-}
-
-
-// run at compile time
-switch aGenericType {
-case []int:
-case map[int]int:
-}
-
-switch aGenericType.(kind) {
-case int
-case []:
-case [...]:
-}
+	switch T, v := x.type, x.(x.type); T {
+	...
+	}
 ```
 
 We can conclude that the zero value of a generic type is nil.
