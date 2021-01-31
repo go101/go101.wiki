@@ -11,7 +11,7 @@ _(**Bold lines are syntax changes**, others are semantic changes.)_
 * **Go 1.5: some map literals started to be able to [be simplified](https://golang.org/doc/go1.5#language).**
 * Go 1.8: ignore field tags, values of two struct types with the same underlying type can be converted to each other's type.
 * **Go 1.9: started to support type aliases.**
-* **Go 1.10: relaxed method expression receiver requirements. That means `struct{io.Reader}.Read` started to become valid.**
+* **Go 1.10: relaxed method expression receiver requirements. That means `struct{io.Reader}.Read` started to become valid** in specificaiton (though it had been accepted by the official Go compiler for a long time).
 * **Go 1.13:**
     1. **started to support `0b` and `0B` prefixed binary integer literals.**
     1. **started to support `0o` and `0O` prefixed octal integer literals.**
