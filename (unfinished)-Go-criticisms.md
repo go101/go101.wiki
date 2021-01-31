@@ -7,6 +7,7 @@
 * nil for many kinds of types.
 * some weirdness. Type switch, type assertion. make and new.
 * Goexit is generall function, but it behaves as builtin one.
+* panic/recover mechanism is still not well defined.
 * reject ideas just for some complexities are added to code parser instead of from the view of user experience. 
    * in the try/check proposal
    * in the contract proposal
