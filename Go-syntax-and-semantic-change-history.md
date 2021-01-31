@@ -1,4 +1,4 @@
-_**(Bold lines are syntax changes, other are semantic changes.)**_
+_(**Bold lines are syntax changes**, others are semantic changes.)_
 
 * Go 1.1:
     1. integer division by a constant zero started to fail to compile.
