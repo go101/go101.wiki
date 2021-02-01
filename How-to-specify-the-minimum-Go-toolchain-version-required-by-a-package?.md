@@ -8,4 +8,7 @@ For example, `switch` (a package requires it must be compiled with the minimum G
 
 `}`
 
+Ref:
+* https://github.com/golang/proposal/blob/master/design/28221-go2-transitions.md#proposal-go-2-transition
+
 We can find the new packages and new exported identifiers from the corresponding Go release notes.
