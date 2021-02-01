@@ -11,4 +11,4 @@ For example, `switch` (a package requires it must be compiled with the minimum G
 We can find the new packages and new exported identifiers from the corresponding Go release notes.
 
 Ref:
-* https://github.com/golang/proposal/blob/master/design/28221-go2-transitions.md#proposal-go-2-transition
+* https://github.com/golang/proposal/blob/master/design/28221-go2-transitions.md
