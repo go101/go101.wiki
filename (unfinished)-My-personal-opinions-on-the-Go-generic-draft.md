@@ -3,6 +3,8 @@ Alternative title: Go custom generic: an opportunity to solve some prolems and r
 
 ----
 
+Removing specialities/divergencies/inconsisencies should be a goal.
+
 ```
 // Two styles of function declaration/call:
 func f(v T)
