@@ -1,7 +1,33 @@
 Alternative title: Go custom generic: an opportunity to solve some prolems and remove specialities/weirdness in Go 1  
 * interfaces should be viewed one kind of type constraints
 
-I write this post is just to express may personal opinion.
+----
+
+```
+// Two styles of function declaration/call:
+func f(v T)
+func make(T container, ...int)
+```
+
+vs.
+
+```
+// Three styles of function declaration/call:
+func f(v T)
+func make(T container, ...int)
+func MyMake[T MyContainer, ...int)
+```
+
+vs.
+
+```
+// One style:
+func f(T1 contract1, T2 contract2, v1 type1, v2 type2)
+```
+
+----
+
+I write this post is just to express may personal opinion, otally from user view, instead of implementation development view.
 It should not be viewed as a criticism, as it is normal for a draft design having some shortcomings at this phase.
 In fact, the draft design and the implementation made in the translation tool are quite well in many aspects.
 There are so many praises and so less negative feedback for the new draft version (and the previous version)
