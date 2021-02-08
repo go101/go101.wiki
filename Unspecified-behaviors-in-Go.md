@@ -1,6 +1,6 @@
 Go has much few unspecified behaviors than C, but there are still a few:
 * In all non-constant conversions involving floating-point or complex values,
-  if the result type cannot represent the value the conversion succeeds
+  if the result type cannot represent the value then the conversion succeeds
   but the result value is implementation-dependent.
 * [[The capacity of the result byte (or rune) slice of a conversion from a string is undefined]], different compilers may adopt different implementations.
 * [[Some evaluation orders in multi value assignments are unspecified]].
