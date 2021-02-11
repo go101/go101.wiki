@@ -1,3 +1,7 @@
+This is neither a conuter-proposal nor a deny of the official proposal. It just provides more ideas and thinking.
+
+----
+
 Alternative title: Go custom generic: an opportunity to solve some prolems and remove specialities/weirdness in Go 1  
 * interfaces should be viewed one kind of type constraints
 
