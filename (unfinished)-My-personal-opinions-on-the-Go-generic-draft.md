@@ -172,6 +172,9 @@ A functionality-limited generic design which removes the weirdness and make Go m
 	switch T, v := x.type, x.(x.type); T {
 	...
 	}
+
+var x int
+var y x.type // similar to decltype in C++
 ```
 
 We can conclude that the zero value of a generic type is nil.
