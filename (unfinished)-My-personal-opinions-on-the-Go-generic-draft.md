@@ -1,5 +1,9 @@
 This is neither a conuter-proposal nor a deny of the official proposal. It just provides more ideas and thinking.
 
+Experiments are important, even if the current road is the best one.
+
+It just the personal taste from me, a general go user.
+
 ----
 
 Alternative title: Go custom generic: an opportunity to solve some prolems and remove specialities/weirdness in Go 1  
