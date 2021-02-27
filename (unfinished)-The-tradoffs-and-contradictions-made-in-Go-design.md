@@ -46,6 +46,12 @@ func _(c Config) {
 
 https://github.com/golang/go/issues/25638
 
+### Simplicity vs. Less Performant
+
+lazy value will improve performance, but increase complexity much
+
+https://github.com/golang/go/issues/37739 
+
 ### making mas and slices builtin bring convenience, but also causes some unhappyness
 
 slices and maps are not comparable:
