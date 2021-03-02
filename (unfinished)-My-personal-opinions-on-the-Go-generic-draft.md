@@ -4,6 +4,10 @@ Experiments are important, even if the current road is the best one.
 
 It just the personal taste from me, a general go user.
 
+The current proposal spends much effort to define a Go 1 compatible way to define contracts.
+
+A good design should contain Go 1 builtin generics.
+
 ----
 
 Alternative title: Go custom generic: an opportunity to solve some prolems and remove specialities/weirdness in Go 1  
