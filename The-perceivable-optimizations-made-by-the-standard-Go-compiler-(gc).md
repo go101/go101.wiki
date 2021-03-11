@@ -19,7 +19,7 @@ Copying small-sized values are specially optimized.
 
 1. Since Go Toolchain 1.15, [using `make+copy` to clone slices is specially optimized](https://github.com/golang/go/issues/26252) to avoid the unnecessary element reset between the `make` call and the `copy` call. The optimization makes that [the `make+copy` clone way is always more efficient the `append` clone way](How-to-efficiently-clone-a-slice%3F) now.
 
-1. Copying small-sized values are [specially optimized](https://go-review.googlesource.com/c/go/+/100718).
+1. Copying small-sized values are [specially optimized](https://go-review.googlesource.com/c/go/+/100718). There is not a clear definition for what are small-size values. We can think [struct values with no more than 4 native words as small-size values](https://github.com/golang/go/issues/24416). Note: [arrays with lengths >= 2 are not viewed as small-size values](https://github.com/inetaf/netaddr/pull/106).
 
 1. One-case-plus-default-branches `select` blocks are specially optimized so that their executions are [as fast as](https://github.com/go101/go-benchmarks/tree/master/sync-cost) a mutex lock+unlock.
 
