@@ -1,4 +1,18 @@
-This is neither a conuter-proposal nor a deny of the official proposal. It just provides more ideas and thinking.
+
+
+----
+
+Alternative title: Go custom generic: an opportunity to solve some problems and remove specialties/weirdness in Go 1
+* specialty: type switch
+* problem: no overall immutable value support
+
+-----------------
+
+interfaces should be viewed just only one kind of type constraints
+
+----------------------
+
+This is neither a counter-proposal nor a deny of the official proposal. It just provides more ideas and thinking.
 
 Experiments are important, even if the current road is the best one.
 
@@ -7,11 +21,6 @@ It just the personal taste from me, a general go user.
 The current proposal spends much effort to define a Go 1 compatible way to define contracts.
 
 A good design should contain Go 1 builtin generics.
-
-----
-
-Alternative title: Go custom generic: an opportunity to solve some prolems and remove specialities/weirdness in Go 1  
-* interfaces should be viewed one kind of type constraints
 
 ----
 
