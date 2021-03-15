@@ -5,6 +5,7 @@ This is a fresh way which might be not mature yet.
 Please read:
 * https://github.com/golang/go/issues/43078
 * https://dev.to/kristoff/zig-makes-go-cross-compilation-just-work-29ho
+* https://andrewkelley.me/post/zig-cc-powerful-drop-in-replacement-gcc-clang.html
 
 ### Use GCC or Xcode (for Mac only)
 
