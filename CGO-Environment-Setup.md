@@ -1,3 +1,14 @@
+
+### Use `zig cc`
+
+This is a fresh way which might be not mature yet.
+Please read:
+* https://github.com/golang/go/issues/43078
+* https://dev.to/kristoff/zig-makes-go-cross-compilation-just-work-29ho
+
+### Use GCC or Xcode (for Mac only)
+
+
 On Linux, it is easy, just install `gcc`, or `build-essential`.
 
 For Mac, the [official document](https://golang.org/doc/install#requirements) says
