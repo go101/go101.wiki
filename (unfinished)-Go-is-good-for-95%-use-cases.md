@@ -18,4 +18,5 @@
       * random is not always good
     * for range a channel, to get a the data sequence id, you must use a new extra
       channel chan MyData{id int; realData T}, inefficient
+    * often hard to reach the simplest form: https://github.com/golang/go/issues/44578#issuecomment-799872333
     * ...
