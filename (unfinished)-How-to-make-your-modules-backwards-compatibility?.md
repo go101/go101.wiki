@@ -4,3 +4,5 @@ https://blog.golang.org/versioning-proposal
 * Exported method sets can't shrink
 * Exported field set can't shrink
 * ...
+
+ref: https://blog.merovius.de/2015/07/29/backwards-compatibility-in-go.html
