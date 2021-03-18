@@ -1,3 +1,5 @@
+Go modules requires compatibility, but now there is not a way to enforce this.
+
 https://blog.golang.org/versioning-proposal
 
 * Exported names can't be changed
