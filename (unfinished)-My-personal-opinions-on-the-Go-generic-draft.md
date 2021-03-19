@@ -5,6 +5,7 @@
 Alternative title: Go custom generic: an opportunity to solve some problems and remove specialties/weirdness in Go 1
 * specialty: type switch
 * problem: no overall immutable value support
+* problem: no simple way to construct simple implementors https://github.com/golang/go/issues/21670
 
 -----------------
 
