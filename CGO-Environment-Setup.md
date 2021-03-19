@@ -1,5 +1,5 @@
 
-### Use `zig cc`
+## Use `zig cc`
 
 This is a fresh way which might be not mature yet.
 Please read:
@@ -7,8 +7,7 @@ Please read:
 * https://dev.to/kristoff/zig-makes-go-cross-compilation-just-work-29ho
 * https://andrewkelley.me/post/zig-cc-powerful-drop-in-replacement-gcc-clang.html
 
-### Use GCC or Xcode (for Mac only)
-
+## Use Xcode (for Mac only) or GCC
 
 On Linux, it is easy, just install `gcc`, or `build-essential`.
 
@@ -31,3 +30,7 @@ There are several ways to install MinGW on Windows:
 
 Some ways provide the choice to install 32-bit or 64-bit MinGW version. Some ways might config the `PATH` automatically, some might not, so you need do it manually.
 
+## CGO cross platform compile
+
+* https://github.com/karalabe/xgo
+* https://github.com/tpoechtrager/osxcross
