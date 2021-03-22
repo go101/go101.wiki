@@ -7,6 +7,8 @@ Alternative title: Go custom generic: an opportunity to solve some problems and 
 * problem: no overall immutable value support
 * problem: no simple way to construct simple implementors https://github.com/golang/go/issues/21670 https://github.com/golang/go/issues/25860
 
+We should make the complexity in Go convergent, instead of divergent.
+
 -----------------
 
 interfaces should be viewed just only one kind of type constraints
