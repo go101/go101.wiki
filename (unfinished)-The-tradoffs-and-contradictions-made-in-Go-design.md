@@ -44,6 +44,8 @@ func _(c Config) {
 
 4. 3-index slice form is verbose
 
+5. some slice operations: [clone](https://github.com/golang/go/issues/45038) etc.
+
 https://github.com/golang/go/issues/25638
 
 ### Simplicity vs. Less Performant
