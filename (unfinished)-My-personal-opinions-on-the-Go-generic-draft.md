@@ -9,7 +9,13 @@ Alternative title: Go custom generic: an opportunity to solve some problems and 
 
 We should make the complexity in Go convergent, instead of divergent.
 
+Removing specialities/divergencies/inconsisencies should be a goal.
+
 -----------------
+
+consistency could reduce complexity.
+
+--------------
 
 interfaces should be viewed just only one kind of type constraints
 
@@ -27,7 +33,10 @@ A good design should contain Go 1 builtin generics.
 
 ----
 
-Removing specialities/divergencies/inconsisencies should be a goal.
+possibilities brought by generics
+* Join(...string|[]string)
+* Write(string|[]byte)
+* ...
 
 ```
 // Two styles of function declaration/call:
