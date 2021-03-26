@@ -8,9 +8,9 @@ Alternative title: Go custom generic: an opportunity to solve some problems and 
 * problem: no overall immutable value support
 * problem: no simple way to construct simple implementors https://github.com/golang/go/issues/21670 https://github.com/golang/go/issues/25860
 
-We should make the complexity in Go convergent, instead of divergent.
+We should make the complexity in Go convergent, instead of divergent, by remove old (and avoid adding new) specialties and inconsistencies
 
-Removing specialities/divergencies/inconsisencies should be a goal.
+Removing specialties/divergences/inconsistencies should be a goal.
 
 Reduce inconsistency means reducing complexity.
 
