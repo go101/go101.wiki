@@ -6,7 +6,7 @@ The digital versions of this book are available in the following places:
 * [Amazon Kindle store](https://www.amazon.com/dp/B07Q3HWZ98), _$39.99_, Amazon gets 65%, Tapir gets 35%.
 * [Free ebooks](https://github.com/go101/go101/releases), including pdf, epub and azw3 formats.
 
-Tapir has spent 3+ years on writing the Go 101 book and maintaining the [go101.org](https://go101.org) website. New contents will continue being added to the book and the website from time to time. If you would like to, you can also support this book by [playing Tapir's games](https://www.tapirgames.com) (for both Android and iPhone/iPad):
+Tapir has spent 4+ years on writing the Go 101 book and maintaining the [go101.org](https://go101.org) website. New contents will continue being added to the book and the website from time to time. If you would like to, you can also support this book by [playing Tapir's games](https://www.tapirgames.com) (for both Android and iPhone/iPad):
 * [Color Infection](https://www.tapirgames.com/App/Color-Infection) (★★★★★) - a physics based casual puzzle original game. 140+ levels.
 * [Rectangle Pushers](https://www.tapirgames.com/App/Rectangle-Pushers) (★★★★★) - a casual puzzle original game. 104+ levels.
 * [Let's Play With Particles](https://www.tapirgames.com/App/Let-Us-Play-With-Particles) - a casual action original game. Three game modes are included.
