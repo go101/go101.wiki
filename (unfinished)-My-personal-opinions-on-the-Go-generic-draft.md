@@ -4,12 +4,15 @@
 
 Alternative title: Go custom generic: an opportunity to solve some problems and remove specialties/weirdness in Go 1
 * specialty: type switch
+* some functions are evaluated at compile time some times
 * problem: no overall immutable value support
 * problem: no simple way to construct simple implementors https://github.com/golang/go/issues/21670 https://github.com/golang/go/issues/25860
 
 We should make the complexity in Go convergent, instead of divergent.
 
 Removing specialities/divergencies/inconsisencies should be a goal.
+
+Reduce inconsistency means reducing complexity.
 
 -----------------
 
