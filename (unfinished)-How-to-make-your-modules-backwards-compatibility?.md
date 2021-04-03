@@ -8,5 +8,7 @@ https://blog.golang.org/versioning-proposal
 * ...
 
 * methods change (add/remove/sig-change) might affect implementation relations, so ...
+  * https://github.com/golang/go/issues/45357
+  * https://github.com/golang/go/issues/45349
 
 ref: https://blog.merovius.de/2015/07/29/backwards-compatibility-in-go.html (missing remove subpackages)
