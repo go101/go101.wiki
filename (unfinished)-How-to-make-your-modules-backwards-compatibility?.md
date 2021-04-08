@@ -11,6 +11,8 @@ https://blog.golang.org/versioning-proposal
   * https://github.com/golang/go/issues/45357
   * https://github.com/golang/go/issues/45349
 
-ref: https://blog.merovius.de/2015/07/29/backwards-compatibility-in-go.html (missing remove subpackages)
-
-ref: https://github.com/golang/go/issues/34600 https://go.googlesource.com/exp/+/master/apidiff/README.md
+ref: 
+* https://github.com/golang/go/issues/34600 
+* https://go.googlesource.com/exp/+/master/apidiff/README.md
+* https://github.com/golang/go/issues/45420
+* https://blog.merovius.de/2015/07/29/backwards-compatibility-in-go.html (missing remove subpackages)
