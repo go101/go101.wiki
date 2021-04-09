@@ -13,7 +13,7 @@ https://blog.golang.org/versioning-proposal
 
 ref: 
 * https://github.com/golang/go/issues/34600 
-* https://go.googlesource.com/exp/+/master/apidiff/README.md https://github.com/golang/exp/tree/master/apidiff
+* https://github.com/golang/exp/tree/master/apidiff
 * https://github.com/golang/go/issues/45420
 * https://blog.merovius.de/2015/07/29/backwards-compatibility-in-go.html (missing remove subpackages)
 * https://github.com/adonovan/spaghetti
