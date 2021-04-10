@@ -112,5 +112,5 @@ r.M = r.M.bind(r); // If this line is missing,
 g(r.M);
 ```
 
-Although JavaScript support function values well (despite the just mentioned drawback), now it also supports arrow functions (kind of lambda expressions), which in fact is not a necessary feature for JavaScript. I often have a feeling that JavaScript is becoming another C++ by supporting many new features (with duplicated functionalities) in recent years in a surprising pace, which results that there are many ways to do the same thing in modern JavaScript.
+Although JavaScript supports function values well (despite the just mentioned drawback), now it also supports arrow functions (kind of lambda expressions), which in fact is not a necessary feature for JavaScript. I often have a feeling that JavaScript is becoming another C++ by supporting many new features (with duplicated functionalities) in recent years in a surprising fast pace, which results that there are many ways to do the same thing in modern JavaScript.
 
