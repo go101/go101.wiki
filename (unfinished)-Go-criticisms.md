@@ -17,12 +17,13 @@
 
   And it looks Go author tries to avoid add more keywords.
 * sometimes, no ways to get the most efficient way to do something
-* mot much control for runtime parameters, GOGC, stack size, ... (separated as a new article: Go runtime needs more customization)
+* pure runtime tuning. Not much control for runtime parameters, GOGC, stack size, ... (separated as a new article: Go runtime needs more customization)
   * runtime is ok for 99% programs, but not for some cases. 2-minute force gc. Unified max and initial stack sizes.
     * Lack of customization.
       * GC policy. Two-minutes force GC.
       * initial stack size and max stack size.
     * do we need some custom hooks callbacks to do some custom adjustments? Such callbacks can only be set in main packages.
+  * "out of memory" handling: https://github.com/golang/go/issues/14162 https://github.com/golang/go/issues/16843 https://github.com/golang/go/issues/29696
 * make system hang or almost not interactive when consumed memory reaches the limit
 * depending on compiler optimizations to fix some inefficiency caused by weak syntax. (string, []byte, ...)
 * ...
