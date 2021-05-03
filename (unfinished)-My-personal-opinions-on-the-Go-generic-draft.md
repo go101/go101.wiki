@@ -26,7 +26,8 @@ interfaces should be viewed just only one kind of type constraints
 
 This is neither a counter-proposal nor a deny of the official proposal. It just provides more ideas and thinking.
 
-Experiments are important, even if the current road is the best one.
+Experiments are important, even if the current road is not the best one.
+Many ideas could not spring up without experiments.
 
 It just the personal taste from me, a general go user.
 
