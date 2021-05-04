@@ -40,7 +40,8 @@ A good design should contain Go 1 builtin generics.
 possibilities brought by generics
 * Join(...string|[]string)
 * Write(string|[]byte)
-* Wrap abitrary function and add a new resuls: `_ = debug && alwaysTrue(log.Println)(....)`
+* Wrap arbitrary function and add a new results: `_ = debug && alwaysTrue(log.Println)(....)`
+* Convert functions values by discarding some or all returns.
 * ...
 
 ```
