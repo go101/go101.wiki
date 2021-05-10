@@ -69,6 +69,11 @@ if s != nil {
 ### 6. The generics implementation
 
 [Generics](https://github.com/golang/go/issues/45955) to rescue?
+```Go
+import "slices"
+
+sClone = slices.Clone(s)
+```
 
 Drawback: need to import a package.
 
