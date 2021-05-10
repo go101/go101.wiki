@@ -59,6 +59,10 @@ if s != nil {
 
 Drawback: it is verbose.
 
-## So?
+
+### 6. The generics implementation
 
 [Generics](https://github.com/golang/go/issues/45955) to rescue?
+
+Drawback: need to import a package.
+
