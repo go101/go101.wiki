@@ -12,7 +12,7 @@ sClone = make([]T, len(s))
 copy(sClone, s)
 ```
 
-This is fastest way since Go toolchain v1.15.
+This is the fastest way since Go toolchain v1.15.
 
 * Drawback 1: if `s` is nil, the result `sClone` is not nil.
 * Drawback 2: a little verbose.
