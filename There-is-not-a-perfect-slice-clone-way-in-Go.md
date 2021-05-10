@@ -32,6 +32,8 @@ sClone = append(make([]T, 0, len(s)), s...)
 
 ```Go
 sClone = append([]T(nil), s...)
+// or
+sClone = append([]T{}, s...)
 ```
 
 * Drawback 1: if `s` is a non-nil blank slice, the result `sClone` is nil.
