@@ -59,6 +59,6 @@ if s != nil {
 
 Drawback: it is verbose.
 
-### So?
+## So?
 
 [Generics](https://github.com/golang/go/issues/45955) to rescue?
