@@ -25,7 +25,7 @@ sClone = append(make([]T, 0, len(s)), s...)
 ```
 
 * Drawback 1: if `s` is nil, the result `sClone` is not nil.
-* Drawback 2: as of Go toolchain v1.16, this way is always a bit slower than the above two-line `make+copy` way.
+* Drawback 2: as of Go toolchain v1.16, this way is always a slower than the above two-line `make+copy` way. [The larger the slices, the bigger the performance difference](https://github.com/golang/go/issues/46079).
 * Drawback 3: need to import the containing package of type `T` if `T` is declared in another package.
 
 ### 3. One-line `append` implementation A
