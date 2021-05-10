@@ -44,7 +44,7 @@ sClone = append(s[:0:0], s...)
 This implementation has an advantage: the result `sClone` is nil if `s` is nil, and is not nil if `s` is not nil.
 
 * Drawback 1: several extra element slots might be allocated to fit [a memory block class size](https://golang.org/src/runtime/sizeclasses.go), which might hurt performance a bit.
-* Drawback 2: if the length of non-nil `s` is derived from a large slice, then `sClone` and the large slice will both reference the underlying element sequence. The underlying element sequence will never get garbage collected if `sClone` is still used, even if the capacity of `sClone` is zero.
+* Drawback 2: if the length of non-nil `s` is derived from a large slice is zero, then `sClone` and the large slice will both reference the underlying element sequence. The underlying element sequence will never get garbage collected if `sClone` is still used, even if the capacity of `sClone` is zero.
 
 ### 5. The verbose implementation
 
