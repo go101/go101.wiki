@@ -5,7 +5,7 @@ Here, I list all the slice clone implementations and their respective drawbacks.
 
 ## The implementations
 
-1. Two-line `make+copy`
+### 1. Two-line `make+copy`
 
 ```Go
 sClone = make([]T, len(s))
@@ -17,18 +17,16 @@ This is fastest way since Go toolchain v1.15.
 * Drawback 1: if `s` is nil, the result `sClone` is not nil.
 * Drawback 2: a little verbose.
 
-2. One-line `make+append`
+### 2. One-line `make+append`
 
 ```Go
 sClone = append(make([]T, 0, len(s)), s...)
 ```
 
-
-
 * Drawback 1: if `s` is nil, the result `sClone` is not nil.
 * Drawback 2: as of Go toolchain v1.16, this way is always a bit slower than the above two-line `make+copy` way.
 
-3. One-line `append` implementation A
+### 3. One-line `append` implementation A
 
 ```Go
 sClone = append([]T(nil), s...)
@@ -37,7 +35,7 @@ sClone = append([]T(nil), s...)
 * Drawback 1: if s is not nil, the result `sClone` is nil.
 * Drawback 2: several extra element slots might be allocated to fit [a memory block class size](https://golang.org/src/runtime/sizeclasses.go), which might hurt performance a bit.
 
-4. One-line `append` implementation B
+### 4. One-line `append` implementation B
 
 ```Go
 sClone = append(s[:0:0], s...)
@@ -48,7 +46,7 @@ This implementation has an advantage: the result `sClone` is nil if `s` is nil, 
 * Drawback 1: several extra element slots might be allocated to fit [a memory block class size](https://golang.org/src/runtime/sizeclasses.go), which might hurt performance a bit.
 * Drawback 2: if the length of non-nil `s` is derived from a large slice, then `sClone` and the large slice will both reference the underlying element sequence. The underlying element sequence will never get garbage collected if `sClone` is still used, even if the capacity of `sClone` is zero.
 
-5. The verbose implementation
+### 5. The verbose implementation
 
 ```Go
 if s != nil {
