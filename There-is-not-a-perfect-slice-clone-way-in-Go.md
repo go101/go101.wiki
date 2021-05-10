@@ -32,7 +32,7 @@ sClone = append(make([]T, 0, len(s)), s...)
 sClone = append([]T(nil), s...)
 ```
 
-* Drawback 1: if s is not nil, the result `sClone` is nil.
+* Drawback 1: if `s` is a non-nil blank slice, the result `sClone` is nil.
 * Drawback 2: several extra element slots might be allocated to fit [a memory block class size](https://golang.org/src/runtime/sizeclasses.go), which might hurt performance a bit.
 
 ### 4. One-line `append` implementation B
