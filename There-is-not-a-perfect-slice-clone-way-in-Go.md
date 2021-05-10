@@ -45,7 +45,7 @@ sClone = append(s[:0:0], s...)
 ```
 
 This implementation has two advantage: 
-1. the result `sClone` is nil if `s` is nil, and is not nil if `s` is not nil.
+1. make sure that the result `sClone` is nil if `s` is nil, and is not nil if `s` is not nil.
 1. don't need to import the containing package of type `T` even if `T` is declared in another package.
 
 * Drawback 1: several extra element slots might be allocated to fit [a memory block class size](https://golang.org/src/runtime/sizeclasses.go), which might hurt performance a bit.
