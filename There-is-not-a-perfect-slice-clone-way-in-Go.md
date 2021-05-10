@@ -16,6 +16,7 @@ This is fastest way since Go toolchain v1.15.
 
 * Drawback 1: if `s` is nil, the result `sClone` is not nil.
 * Drawback 2: a little verbose.
+* Drawback 3: need to import the containing package of type `T` if `T` is declared in another package.
 
 ### 2. One-line `make+append`
 
@@ -25,6 +26,7 @@ sClone = append(make([]T, 0, len(s)), s...)
 
 * Drawback 1: if `s` is nil, the result `sClone` is not nil.
 * Drawback 2: as of Go toolchain v1.16, this way is always a bit slower than the above two-line `make+copy` way.
+* Drawback 3: need to import the containing package of type `T` if `T` is declared in another package.
 
 ### 3. One-line `append` implementation A
 
@@ -34,6 +36,7 @@ sClone = append([]T(nil), s...)
 
 * Drawback 1: if `s` is a non-nil blank slice, the result `sClone` is nil.
 * Drawback 2: several extra element slots might be allocated to fit [a memory block class size](https://golang.org/src/runtime/sizeclasses.go), which might hurt performance a bit.
+* Drawback 3: need to import the containing package of type `T` if `T` is declared in another package.
 
 ### 4. One-line `append` implementation B
 
@@ -57,7 +60,8 @@ if s != nil {
 }
 ```
 
-Drawback: it is verbose.
+* Drawback 1: it is verbose.
+* Drawback 2: need to import the containing package of type `T` if `T` is declared in another package.
 
 
 ### 6. The generics implementation
