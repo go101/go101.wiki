@@ -1,0 +1,1 @@
+Moved to [there is not a perfect way to clone slices in Go].
