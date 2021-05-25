@@ -34,12 +34,11 @@ func merge(x, y, z []T) []T {
 
 There are three problems of the above `merge` implementation:
 1. the code is verbose.
-1. ~~the `make` call sets all elements as zero values, which is totally unnecessary for this specified situation.~~ (not true any more since Go Toolchain 1.15)
-1. For official runtime implementation, there the `make` call might cause a small portion of the allocation memory block lost. (But if there no more elements expected to be appended to the result slice later, this is not a bad thing.)
+1. [the `make` call sets all elements as zero values](https://github.com/golang/go/issues/46079#issuecomment-847024295), which is totally unnecessary for this specified situation.
 
-It looks it is easy for compilers to make an optimization to avoid the first problem for simple cases.
+It looks it is possible for compilers to make an optimization to avoid the second problem for simple cases (but as of Go toolchain 1.16, this has not been done yet).
 
-To avoid the second problem, a `merge` function call can be rewritten as one line `append(x[:len(x):len(x)], append(y[:len(y):len(y)], z...)...)`, though the one line is still not very clean, and [the one line implementation needs two allocations](https://github.com/golang/go/issues/31592).
+To avoid the first problem, a `merge` function call can be rewritten as one line `append(x[:len(x):len(x)], append(y[:len(y):len(y)], z...)...)`, though the one line is still not very clean, and [the one line implementation might need at most two allocations and some elements are unnecessarily copied twice](https://github.com/golang/go/issues/31592).
 
 Does Go needs a builtin `func merge(...[]T) []T` function?
 
