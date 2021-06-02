@@ -64,7 +64,7 @@ This unsafe way might be really unsafe, for no [official confirmed valid pattern
 
 ### Case 4: no safe ways to derive an array pointer (or an array) from a slice
 
-Another missed functionality is [deriving an array pointer from a slice](https://github.com/golang/go/issues/395) safely without duplicating the underlying elements. Or, it would be great if it is possible to [initialize an array from a slice](https://github.com/golang/go/issues/36890):
+Another missed functionality is [deriving an array pointer from a slice](https://github.com/golang/go/issues/395) safely without duplicating the underlying elements. Or, it would be [great if it is possible](https://github.com/golang/go/issues/46505) to [initialize an array from a slice](https://github.com/golang/go/issues/36890):
 ```golang
 // S values can be used as map keys
 type S struct {
