@@ -85,4 +85,4 @@ func f(v []int)
 
 **[Update]: [deriving an array pointer from a slice](https://github.com/golang/go/issues/395) will be supported since Go 1.17.**
 
-**[Update 2]: there is [a generic slice package proposal](https://github.com/golang/go/issues/45955), which should solve most of the problems mentioned above.**
+**[Update 2]: there is [a generic slice package proposal](https://github.com/golang/go/issues/45955), which should solve most of the problems mentioned above (still need a compiler optimization for the `merge` function to avoid initializing elements).**
