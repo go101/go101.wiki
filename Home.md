@@ -3,7 +3,7 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
 * Slices related:
    * [How to perfectly clone a slice?](How-to-perfectly-clone-a-slice%3F)
    * [How to efficiently clone a slice?](How-to-efficiently-clone-a-slice%3F)
-   * [[There is not a perfect slice clone way in Go]].
+   * [[There is not a perfect way to clone slices in Go]].
    * [[When inserting slice elements, to get the best efficiency, it is best not to use the builtin append function]].
    * [[Some details about byte slices and rune slices in Go]].
    * [[The capacity of the result byte (or rune) slice of a conversion from a string is unspecified]].
