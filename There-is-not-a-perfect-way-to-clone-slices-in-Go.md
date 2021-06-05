@@ -82,6 +82,6 @@ Drawback: need to import a package.
 ## But
 
 in practice, we rarely need a perfect way to clone a slice.
-It is very probably one of the above ways could satisfy a specified use case.
+For a specified use case, it is very probably that one of the above ways could satisfy the need.
 
  
