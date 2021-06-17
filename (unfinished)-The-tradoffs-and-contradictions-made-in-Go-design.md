@@ -62,9 +62,11 @@ slices and maps are not comparable:
 
 ### Interface brings much flexibility to Go, but it hurts performance.
 
-It brings much difficulty to escape analyzing and read-only parameter detection.
+It brings much difficulty to escape and inline analyzing and read-only parameter detection.
 
 And it makes some hurdles in reading code sometimes.
+
+example: https://github.com/golang/go/issues/44808
 
 ### Programming with Go channels are flexible and enjoyable, but it is so enjoyable that some Go programmers would still like using channels to implement something even if channel is not the best solution for the job.
 
