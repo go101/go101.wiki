@@ -64,7 +64,7 @@ slices and maps are not comparable:
 
 It brings much difficulty to escape and inline analyzing and read-only parameter detection.
 
-And it makes some hurdles in reading code sometimes.
+And it makes some hurdles in reading code sometime (using Golds may lower the hurdles much).
 
 example: https://github.com/golang/go/issues/44808
 
