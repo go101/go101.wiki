@@ -18,6 +18,9 @@ Reduce inconsistency means reducing complexity.
 
 consistency could reduce complexity.
 
+// A good Go generic design should be compatible with the current builtin ones.
+// This is the minimum requirement. 
+
 --------------
 
 interfaces should be viewed just only one kind of type constraints
