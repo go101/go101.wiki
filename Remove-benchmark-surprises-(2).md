@@ -111,14 +111,3 @@ $ go test -gcflags=-S .
 ```
 
 I don't know what is the reason for the surprising results. I could only guess the cause is related to CPU cache alike things.
-
-In the end, I removed the surprise by initializing the original data with the following line:
-```Go
-		s[i] = (len(s) - i) ^ i
-```
-
-After the modification, the benchmark results become:
-```
-BenchmarkFilter3-4   	 3451876	      1038 ns/op
-BenchmarkFilter4-4   	 3094038	      1160 ns/op
-```
