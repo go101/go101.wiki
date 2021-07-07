@@ -5,6 +5,10 @@ Here is the code to compare two filter functions.
 package filters
 
 import "testing"
+import "math/rand"
+import "time"
+
+var now = time.Now().UnixNano()
 
 func init() {
 	s3 := Filter3(buildOrginalData())
@@ -12,6 +16,7 @@ func init() {
 	if len(s3) != len(s4) {
 		panic("len(s3) != len(s4)")
 	}
+	println(len(s3))
 	for i := range s3 {
 		if s3[i] != s4[i] {
 			panic("s3 != s4")
@@ -20,9 +25,10 @@ func init() {
 }
 
 func buildOrginalData() []int {
+	rand.Seed(now)
 	s := make([]int, 1024)
 	for i := range s {
-		s[i] = i
+		s[i] = rand.Int()
 	}
 	return s
 }
@@ -82,8 +88,8 @@ goos: linux
 goarch: amd64
 pkg: go101.org/benchmarks/filters
 cpu: Intel(R) Core(TM) i5-4210U CPU @ 1.70GHz
-BenchmarkFilter3-4   	 3396674	      1038 ns/op
-BenchmarkFilter4-4   	 3989230	       897.8 ns/op
+BenchmarkFilter3-4   	 1000000	      1095 ns/op
+BenchmarkFilter4-4   	 1297081	       892.8 ns/op
 ```
 
 Surprising? Surely. Is it because the generated machine code for the function `Filter4` is more performant?
