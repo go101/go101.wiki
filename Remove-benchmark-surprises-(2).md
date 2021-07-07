@@ -116,3 +116,5 @@ $ go test -gcflags=-S .
 ```
 
 I don't know what is the reason for the surprising results. I could only guess the cause is related to CPU cache alike things.
+
+(... to be continued)
