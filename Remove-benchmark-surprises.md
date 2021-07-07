@@ -126,7 +126,7 @@ const N = 8192
 
 var struct3_0_a [N]struct{ a, b, c int }
 func Benchmark_CopyStruct_3_fields_a(b *testing.B) {
-	var struct3_1 struct{ a, b, c int }
+	var struct3_1 = struct{ a, b, c int }{a: 1}
 	for i := 0; i < b.N; i++ {
 		for k := range struct3_0_a {
 			struct3_0_a[k] = struct3_1
@@ -136,7 +136,7 @@ func Benchmark_CopyStruct_3_fields_a(b *testing.B) {
 
 var struct3_0_b [N]struct{ a, b, c int }
 func Benchmark_CopyStruct_3_fields_b(b *testing.B) {
-	var struct3_1 struct{ a, b, c int }
+	var struct3_1 = struct{ a, b, c int }{b: 1}
 	for i := 0; i < b.N; i++ {
 		for k := range struct3_0_b {
 			struct3_0_b[k] = struct3_1
@@ -146,7 +146,7 @@ func Benchmark_CopyStruct_3_fields_b(b *testing.B) {
 
 var struct3_0_c [N]struct{ a, b, c int }
 func Benchmark_CopyStruct_3_fields_c(b *testing.B) {
-	var struct3_1 struct{ a, b, c int }
+	var struct3_1 = struct{ a, b, c int }{c: 1}
 	for i := 0; i < b.N; i++ {
 		for k := range struct3_0_c {
 			struct3_0_c[k] = struct3_1
@@ -164,4 +164,35 @@ Benchmark_CopyStruct_3_fields_c-4   	  107017	     10987 ns/op
 ```
 
 Finally, all looks normal now. I verified the benchmarks will not interfere with each other now (removing any will not affect the results).
+
+So it looks we should not use a single destination variable in benchmarks. Let's apply the principle to the initial code:
+```Go
+package foo
+
+import "testing"
+
+const N = 8192
+
+var struct3_0_a [N]struct{ a, b, c int }
+func Benchmark_CopyStruct_3_fields(b *testing.B) {
+	var struct3_1 struct{ a, b, c int }
+	for i := 0; i < b.N; i++ {
+		for k := range struct3_0_a {
+			struct3_0_a[k] = struct3_1
+		}
+	}
+}
+
+func Benchmark_xxx(b *testing.B) {
+	for i := 0; i < b.N; i++ {
+	}
+}
+
+func Benchmark_yyy(b *testing.B) {
+	for i := 0; i < b.N; i++ {
+	}
+}
+```
+
+I verified now the `xxx` and `yyy` dummy benchmarks have not impacts on the `Benchmark_CopyStruct_3_fields` benchmark.
 
