@@ -161,8 +161,7 @@ cpu: Intel(R) Core(TM) i5-4210U CPU @ 1.70GHz
 Benchmark_CopyStruct_3_fields_a-4   	  105168	     10928 ns/op
 Benchmark_CopyStruct_3_fields_b-4   	  110257	     10881 ns/op
 Benchmark_CopyStruct_3_fields_c-4   	  107017	     10987 ns/op
-
 ```
 
-Finally, all looks normal now. 
+Finally, all looks normal now. I verified the result doesn't depend on benchmark count now.
 
