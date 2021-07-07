@@ -110,7 +110,7 @@ $ go test -gcflags=-S .
 (...)
 ```
 
-I don't get the answer. I could only guess the cause is related to CPU cache alike things.
+I don't know what is the reason for the surprising results. I could only guess the cause is related to CPU cache alike things.
 
 In the end, I removed the surprise by initializing the original data with the following line:
 ```Go
