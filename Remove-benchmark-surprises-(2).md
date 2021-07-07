@@ -16,7 +16,6 @@ func init() {
 	if len(s3) != len(s4) {
 		panic("len(s3) != len(s4)")
 	}
-	println(len(s3))
 	for i := range s3 {
 		if s3[i] != s4[i] {
 			panic("s3 != s4")
