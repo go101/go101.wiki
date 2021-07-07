@@ -1,4 +1,4 @@
-__(Note: the results of some benchmark might depends on different CPU models.)__
+**_(Note: the results of some benchmark might depends on different CPU models. So the behaviors described here might be not the same on yoyr machine.)_**
 
 The results of some benchmark might surprise you.
 
