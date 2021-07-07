@@ -173,12 +173,12 @@ import "testing"
 
 const N = 8192
 
-var struct3_0_a [N]struct{ a, b, c int }
+var struct3_0 [N]struct{ a, b, c int }
 func Benchmark_CopyStruct_3_fields(b *testing.B) {
 	var struct3_1 struct{ a, b, c int }
 	for i := 0; i < b.N; i++ {
-		for k := range struct3_0_a {
-			struct3_0_a[k] = struct3_1
+		for k := range struct3_0 {
+			struct3_0[k] = struct3_1
 		}
 	}
 }
