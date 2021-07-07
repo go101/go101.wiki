@@ -1,4 +1,4 @@
-**_(The surprise is [not presented on some CPU models](https://groups.google.com/g/golang-nuts/c/qSeTnOR00yI/m/ztVHz37ZDQAJ).)_**
+**_(Note: the surprise is [not presented on some CPU models](https://groups.google.com/g/golang-nuts/c/qSeTnOR00yI/m/ztVHz37ZDQAJ).)_**
 
 Here is the code to compare two filter functions.
 ```Go
