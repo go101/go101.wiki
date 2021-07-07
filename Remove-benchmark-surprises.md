@@ -32,7 +32,7 @@ func Benchmark_yyy(b *testing.B) {
 }
 ```
 
-Run the benchmarks, I got:
+Run the benchmarks, I got (goos: linux, goarch: amd64):
 ```
 cpu: Intel(R) Core(TM) i5-4210U CPU @ 1.70GHz
 Benchmark_CopyStruct_3_fields-4   	   91976	     12509 ns/op
