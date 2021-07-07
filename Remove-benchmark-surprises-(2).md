@@ -117,4 +117,96 @@ $ go test -gcflags=-S .
 
 I don't know what is the reason for the surprising results. I could only guess the cause is related to CPU cache alike things.
 
-(... to be continued)
+----
+
+It is found that the test file is not written correctly.
+The filtered data should be reset in each loop.
+The corrected one:
+```Go
+package filters
+
+import "testing"
+import "math/rand"
+import "time"
+
+var now = time.Now().UnixNano()
+
+func init() {
+	s3 := Filter3(buildOrginalData())
+	s4 := Filter4(buildOrginalData())
+	if len(s3) != len(s4) {
+		panic("len(s3) != len(s4)")
+	}
+	for i := range s3 {
+		if s3[i] != s4[i] {
+			panic("s3 != s4")
+		}
+	}
+}
+
+func buildOrginalData() []int {
+	rand.Seed(now)
+	s := make([]int, 1024)
+	for i := range s {
+		s[i] = rand.Int()
+	}
+	return s
+}
+
+func check(v int) bool {
+	return v%2 == 0
+}
+
+// Lose elements.
+func Filter3(data []int) []int {
+	var k = 0
+	for _, v := range data {
+		if check(v) {
+			data[k] = v
+			k++
+		}
+	}
+	return data[:k]
+}
+
+// Keep all elements.
+func Filter4(data []int) []int {
+	var k = 0
+	for i, v := range data {
+		if check(v) {
+			data[i] = data[k]
+			data[k] = v
+			k++
+		}
+	}
+	return data[:k]
+}
+
+func BenchmarkFilter3(b *testing.B) {
+	data := buildOrginalData()
+	data2 := make([]int, len(data))
+	b.ResetTimer()
+	for i := 0; i < b.N; i++ {
+		copy(data2, data)
+		_ = Filter3(data2)
+	}
+}
+
+func BenchmarkFilter4(b *testing.B) {
+	data := buildOrginalData()
+	data2 := make([]int, len(data))
+	b.ResetTimer()
+	for i := 0; i < b.N; i++ {
+		copy(data2, data)
+		_ = Filter4(data2)
+	}
+}
+```
+
+The benchmark results:
+```
+BenchmarkFilter3-4   	  951205	      1159 ns/op
+BenchmarkFilter4-4   	  804158	      1455 ns/op
+```
+
+No surprises here. ;D
