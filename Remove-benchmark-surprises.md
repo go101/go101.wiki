@@ -163,5 +163,5 @@ Benchmark_CopyStruct_3_fields_b-4   	  110257	     10881 ns/op
 Benchmark_CopyStruct_3_fields_c-4   	  107017	     10987 ns/op
 ```
 
-Finally, all looks normal now. I verified the result doesn't depend on benchmark count now.
+Finally, all looks normal now. I verified the benchmarks will not interfere with each other now (removing any will not affect the results).
 
