@@ -48,7 +48,7 @@ Benchmark_xxx-4                   	1000000000	         0.3912 ns/op
 ```
 
 Er!? What causes the difference for the `CopyStruct_3_field` benchmark in the two runs?
-I don't get it. The only reason I could think of is CPU cache alike things.
+I don't get it. The only reason I could think of is CPU cache alike things (such as branch prediction and loop alignment which I haven't understood much yet).
 
 Let's change the line
 ```
