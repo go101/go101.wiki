@@ -47,7 +47,7 @@ Benchmark_CopyStruct_3_fields-4   	  182472	      6369 ns/op
 Benchmark_xxx-4                   	1000000000	         0.3912 ns/op
 ```
 
-Er!? Why causes the difference for the `CopyStruct_3_field` benchmark in the two runs?
+Er!? What causes the difference for the `CopyStruct_3_field` benchmark in the two runs?
 I don't get it. The only reason I could think of is CPU cache alike things.
 
 Let's change the line
@@ -67,7 +67,7 @@ Benchmark_CopyStruct_3_fields-4   	  176892	      6355 ns/op
 
 Viva! We removed the surprise in the benchmark results successfully!
 
-But really? Let's modify the code more:
+But really? Wait a moment. Let's modify the code more:
 ```Go
 package foo
 
@@ -114,7 +114,7 @@ Benchmark_CopyStruct_3_fields_c-4   	  183008	      6146 ns/op
 ```
 
 WTF! We just initialize different fields of `struct3_1`, then the performance differences are so large?!
-(BTW, if the `CopyStruct_3_fields_c` benchmark is removed, then the same behavior happens as before.)
+(BTW, if the `CopyStruct_3_fields_c` benchmark is removed, then the same behavior happens as before for benchmark `CopyStruct_3_fields_a`.)
 
 Okay, the last attempt:
 ```Go
