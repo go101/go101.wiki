@@ -85,5 +85,5 @@ Benchmark_InsertB-4   	  242209	      4902 ns/op
 Benchmark_InsertC-4   	  342867	      3409 ns/op
 ```
 
-
+**_(Note: as of Go toolchina 1.16, there is no way to implement slice insertion in the most efficient way. The `make` call in the `InsertC` function will [initialize all new allocated elements, which is actually unnecessary](https://github.com/golang/go/issues/46079#issuecomment-847024295).)_**
 
