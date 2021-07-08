@@ -194,5 +194,5 @@ func Benchmark_yyy(b *testing.B) {
 }
 ```
 
-I have verified that the `xxx` and `yyy` dummy benchmarks have not impacts on the `Benchmark_CopyStruct_3_fields` benchmark now.
+I have verified that the `xxx` and `yyy` dummy benchmarks have no impacts on the `Benchmark_CopyStruct_3_fields` benchmark now.
 
