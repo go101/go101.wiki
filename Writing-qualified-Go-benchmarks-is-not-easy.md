@@ -2,7 +2,7 @@
 
 The results of some benchmark might surprise you.
 
-Example 1:
+An example:
 ```Go
 package foo
 
