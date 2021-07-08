@@ -1,6 +1,6 @@
 **_(Note: the results of some benchmark might depends on different CPU models. So the behaviors described here might be not the same on your machine.)_**
 
-The results of some benchmark might surprise you.
+The results of some benchmarks might surprise you.
 
 An example:
 ```Go
