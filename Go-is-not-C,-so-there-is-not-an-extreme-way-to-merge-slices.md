@@ -11,7 +11,7 @@ y = make([]T, len(x))
 copy(y, x)
 ```
 
-For other scenarios, `make` calls will still reset elements.
+For [other scenarios](https://github.com/golang/go/issues/46079), `make` calls will still reset elements.
 For example, the `make` call in the following code.
 
 ```Go
