@@ -1,5 +1,5 @@
 The builtin `make` function may be used to allocate a slice.
-As Go is a memory safe language which tries to remove the unspecified behaviors in C,
+As Go is a memory safe language which tries to remove the [unspecified behaviors](https://github.com/go101/go101/wiki/Unspecified-behaviors-in-Go) in C,
 all the elements allocated by a `make` call will be reset to zero in the `make` call.
 
 Go toolchain 1.15 introduces [an optimization](https://github.com/go101/go101/wiki/How-to-efficiently-clone-a-slice%3F)
