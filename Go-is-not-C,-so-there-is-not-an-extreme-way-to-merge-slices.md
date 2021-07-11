@@ -1,0 +1,30 @@
+The builtin `make` function may be used to allocate a slice.
+As Go is a memory safe language which tries to remove the unspecified behaviors in C,
+all the elements allocated by a `make` call will be reset to zero in the `make` call.
+
+Go toolchain 1.15 introduces an optimization to avoid resetting the elements in the `make` calls
+in the following alike code.
+
+```Go
+y = make([]T, len(x))
+copy(y, x)
+```
+
+For other scenarios, `make` calls will still reset elements.
+For example, the `make` call in the following code.
+
+```Go
+func MergeSlices(data ...[]int) []int {
+	n := 0
+	for _, s := range data {
+		n += len(s)
+	}
+	r := make([]int, 0, n)
+	for _, s := range data {
+		r = append(r, s...)
+	}
+	return r
+}
+```
+
+That means there is not an extreme way to merge slices in Go.
