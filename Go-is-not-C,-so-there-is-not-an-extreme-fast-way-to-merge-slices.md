@@ -28,4 +28,4 @@ func MergeSlices(data ...[]int) []int {
 }
 ```
 
-That means there is not an extreme way to merge slices in Go.
+That means there is not an extreme fast way to merge slices in Go.
