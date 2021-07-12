@@ -63,6 +63,9 @@ func MergeSlices(data ...[]byte) []byte {
 
 func ClearSlice(data []byte) []byte {
 	type _ int
+
+	// The following loop will be optimized
+	// as a memclr call internally.
 	for i := range data {
 		data[i] = 0
 	}
