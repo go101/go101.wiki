@@ -31,8 +31,8 @@ func MergeSlices(data ...[]int) []int {
 
 That means there is not an extreme fast way to merge slices in Go.
 
-How large is the performance downgrade caused by the unnecessary element resetting? About 20%.
-This could be proved by the following benchmark code.
+How large is the performance downgrade caused by the unnecessary element resetting? From 5% to 40%, depending on sizes of the merged slices and CPU models. For example, on my machine, the downgrade in merging the 3 slices shown in the following code is about 20%.
+
 ```Go
 package main
 
@@ -87,6 +87,9 @@ func Benchmark_ClearSlice(b *testing.B) {
 
 The benchmark result:
 ```
+goos: linux
+goarch: amd64
+cpu: Intel(R) Core(TM) i5-4210U CPU @ 1.70GHz
 Benchmark_MergeSlices-4     66850       17283 ns/op      81920 B/op      1 allocs/op
 Benchmark_ClearSlice-4      375154       2998 ns/op	     0 B/op      0 allocs/op
 ```
