@@ -87,8 +87,8 @@ func Benchmark_ClearSlice(b *testing.B) {
 
 The benchmark result:
 ```
-Benchmark_MergeSlices-4   	   66850	     17283 ns/op	   81920 B/op	       1 allocs/op
-Benchmark_ClearSlice-4    	  375154	      2998 ns/op	       0 B/op	       0 allocs/op
+Benchmark_MergeSlices-4     66850       17283 ns/op      81920 B/op      1 allocs/op
+Benchmark_ClearSlice-4      375154       2998 ns/op	     0 B/op      0 allocs/op
 ```
 
 2998.0 / (17283 - 2998) == 0.21
