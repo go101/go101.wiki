@@ -30,3 +30,62 @@ func MergeSlices(data ...[]int) []int {
 ```
 
 That means there is not an extreme fast way to merge slices in Go.
+
+How large is the performance downgrade? 20%.
+This could be proved by the following benchmark code.
+```Go
+package main
+
+import "testing"
+
+var (
+	x = make([]byte, 10000)
+	y = make([]byte, 20000)
+	z = make([]byte, 50000)
+	
+	w = MergeSlices(x, y, z)
+	
+	r [128][]byte
+)
+
+func MergeSlices(data ...[]byte) []byte {
+	type _ int
+	n := 0
+	for _, s := range data {
+		n += len(s)
+	}
+	r := make([]byte, 0, n)
+	for _, s := range data {
+		r = append(r, s...)
+	}
+	return r
+}
+
+func ClearSlice(data []byte) []byte {
+	type _ int
+	for i := range data {
+		data[i] = 0
+	}
+	return data
+}
+
+func Benchmark_MergeSlices(b *testing.B) {
+	for i := 0; i < b.N; i++ {
+		r[i&127] = MergeSlices(x, y, z)
+	}
+}
+
+func Benchmark_ClearSlice(b *testing.B) {
+	for i := 0; i < b.N; i++ {
+		r[i&127] = ClearSlice(w)
+	}
+}
+```
+
+The benchmark result:
+```
+Benchmark_MergeSlices-4   	   66850	     17283 ns/op	   81920 B/op	       1 allocs/op
+Benchmark_ClearSlice-4    	  375154	      2998 ns/op	       0 B/op	       0 allocs/op
+```
+
+2998.0 / (17283 - 2998) == 0.21
