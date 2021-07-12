@@ -31,7 +31,7 @@ func MergeSlices(data ...[]int) []int {
 
 That means there is not an extreme fast way to merge slices in Go.
 
-How large is the performance downgrade caused by the unnecessary element resetting? 20%.
+How large is the performance downgrade caused by the unnecessary element resetting? About 20%.
 This could be proved by the following benchmark code.
 ```Go
 package main
