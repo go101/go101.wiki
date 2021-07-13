@@ -1,5 +1,5 @@
 
-Many people like to blame Go channels, but [what they described shows they are inexperienced in using Go channels](https://news.ycombinator.com/item?id=27810459).
+Many people like blaming Go channels, but [what they described shows they are inexperienced in using Go channels](https://news.ycombinator.com/item?id=27810459).
 They want to use channels to solve any problems, which is absolutely a mistake.
 The channel feature in Go is just a bonus feature, it is a good supplementary to the traditional concurrency synchronization techniques.
 It solves the synchronization problem in some use cases gracefully and intuitively.
