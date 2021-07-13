@@ -21,6 +21,7 @@ The contents of these wiki articles are not suitable to be put in the [Go 101](h
    * [[Small design details I like in Go]].
    * [[What are named types?]]
    * [[Writing qualified Go benchmarks is not easy]].
+   * [[Channel in Go is a bonus feature, expect channels to solve all problems is a mistake]].
 * Some summaries:
    * [[Why can't Go programs run as fast as C programs?]]
    * [[Go syntax and semantic change history]].
