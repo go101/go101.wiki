@@ -1,0 +1,17 @@
+
+* https://news.ycombinator.com/item?id=27810459
+
+Many people like to blame Go channels, but what they described shows they are inexperienced in using Go channels.
+They want to use channels to solve any problems, which is absolutely a mistake.
+The channel feature in Go is just a bonus feature, it is a good supplementary to the traditional concurrency synchronization techniques.
+
+Don't overuse channels just because it is fun.
+
+to make good use of channels, you should
+1. learn how to use them.
+1. know when not to use them
+
+
+If you don't want to understand channels in deep, then just remember two principles:
+1. never close a channel which is probably closed already.
+1. never close a channel of the close operation might happen at the same time with another close or write operation on the same channel. 
