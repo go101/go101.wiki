@@ -16,3 +16,6 @@ To make good use of channels, you should
 If you don't want to understand channels in deep, then just remember two principles:
 1. never close a channel which is probably closed already.
 1. never close a channel of the close operation might happen at the same time with another close or write operation on the same channel.
+
+And if you find you couldn't use channels to solve a problem, just seek for other solutions.
+Hating channels for they are incapable of handling all problems is immaturity.
