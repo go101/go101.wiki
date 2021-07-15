@@ -63,7 +63,7 @@ In fact, some (but not all) common functions between the standard `strings` and 
 
 ```golang
 type bytesview interface {
-	type string, []byte
+	string | []byte
 }
 
 type BytesWriter[T bytesview] interface {
