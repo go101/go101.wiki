@@ -1,4 +1,6 @@
-**_(Note: the results of some benchmark might depends on different CPU models. So the behaviors described here might be not the same on your machine.)_**
+**_(Note: the results of some benchmark might depends on different CPU models and compiler versions. So the behaviors described here might be not the same on your machine.)_**
+
+(Note, the following results are produced by `go version go1.17beta1 linux/amd64`, some of them have changed since `go version go1.17rc1 linux/amd64`.
 
 The results of some benchmarks might surprise you.
 
