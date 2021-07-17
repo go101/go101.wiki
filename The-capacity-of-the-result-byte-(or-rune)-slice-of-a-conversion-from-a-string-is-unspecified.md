@@ -1,4 +1,4 @@
-(Note: the behaviors might have changed in recent Go toolchain versions.)
+**_(Note: the behaviors described in this article might have changed in recent Go toolchain versions.)_**
 
 The capacity of the result slice of the conversion `[]byte(aString)` is guaranteed to be not less than `len(aString)`.
 However, how large the capacity is is unspecified.
