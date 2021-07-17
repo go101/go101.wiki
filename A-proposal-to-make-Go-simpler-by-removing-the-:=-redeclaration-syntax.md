@@ -2,7 +2,7 @@ _(This is a rewritten of [this comment](https://github.com/golang/go/issues/377#
 
 
 Propsoal:
-* `''foo` represents the identifier `foo` declared at the top level of the current package
+* `''bar` represents the identifier `bar` declared at the top level of the current package
 * `'bar` represents the innermost declared identifier `bar`.
 * `foo'bar` represents the declared identifier `bar` seen by label `foo`.
 
