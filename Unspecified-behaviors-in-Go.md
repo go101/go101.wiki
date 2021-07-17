@@ -2,7 +2,7 @@ Go has much few unspecified behaviors than C, but there are still a few:
 * In all non-constant conversions involving floating-point or complex values,
   if the result type cannot represent the value then the conversion succeeds
   but the result value is implementation-dependent.
-* [[The capacity of the result byte (or rune) slice of a conversion from a string is undefined]], different compilers may adopt different implementations.
+* [[The capacity of the result byte (or rune) slice of a conversion from a string is unspecified]], different compilers may adopt different implementations.
 * [[Some evaluation orders in multi value assignments are unspecified]].
 * When an `append` call needs to re-allocate memory of the result slice, the capacity of the result slice is compiler dependent.
 * [What is exactly a byte (or rune) slice](Some-details-about-byte-slices-and-rune-slices-in-Go).
