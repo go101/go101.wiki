@@ -64,6 +64,7 @@ Selectors, dereferences, element indexing, and the above mentioned `:id` forms a
 
     func bar() {
        // "err" is new declared, others are not.
+       // All p means the package-level declared p.
        var *p, t.i, t.s[1], 'p, err = 1, p, 2, t.i, errors.New("bar")
        ...
     }
