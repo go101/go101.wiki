@@ -1,1 +1,1 @@
-Sorry, the page is moved to [[Go is not C, so there is not an extreme fast way to merge uncertain number of slices]]. The new title is more accurate.
+The page is moved to [[Go is not C, so there is not an extreme fast way to merge uncertain number of slices]]. The new title is more accurate.
