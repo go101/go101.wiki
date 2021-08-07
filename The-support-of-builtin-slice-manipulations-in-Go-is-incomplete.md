@@ -42,6 +42,12 @@ To avoid the first problem, a `merge` function call can be rewritten as one dirt
 
 Does Go needs a builtin `func merge(...[]T) []T` function?
 
+Some similar proposals:
+* https://github.com/golang/go/issues/44628
+* https://github.com/golang/go/issues/37694
+* https://github.com/golang/go/issues/25828
+* https://github.com/golang/go/issues/14325
+
 ### Case 2: there is not a simple way to decap slices
 
 See:
