@@ -50,7 +50,7 @@ Benchmark_xxx-4                   	1000000000	         0.3912 ns/op
 ```
 
 Er!? What causes the difference for the `CopyStruct_3_field` benchmark in the two runs?
-I don't get it. The only possible reasons I could think of are [CPU cache](https://perf.wiki.kernel.org/index.php/Tutorial), [branch prediction and loop alignment](https://leveluppp.ghost.io/benchmarks-in-go-can-be-surprising/) which [I haven't understood much](https://nibblestew.blogspot.com/2021/02/why-most-programming-language.html) yet).
+I don't get it. The only possible reasons I could think of are [CPU cache](https://perf.wiki.kernel.org/index.php/Tutorial), [memory alignment](https://danluu.com/3c-conflict/), [branch prediction and loop alignment](https://leveluppp.ghost.io/benchmarks-in-go-can-be-surprising/) which [I haven't understood much](https://nibblestew.blogspot.com/2021/02/why-most-programming-language.html) yet).
 
 Let's change the line
 ```
