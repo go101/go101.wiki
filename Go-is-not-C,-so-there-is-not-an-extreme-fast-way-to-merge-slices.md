@@ -7,7 +7,7 @@ to avoid resetting some elements allocated in a `make` call presenting in the fo
 
 ```Go
 // x is a slice which element type is T.
-// n is an integer, either constant or not.
+// n is an integer expression, either constant or not.
 y = make([]T, n)
 copy(y, x)
 // The element in y[:len(x)] are not reset.
