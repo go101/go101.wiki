@@ -3,12 +3,14 @@ As Go is a memory safe language which tries to remove the [unspecified behaviors
 all the elements allocated by a `make` call will be reset to zero in the `make` call.
 
 Go toolchain 1.15 introduces [an optimization](https://github.com/golang/go/issues/26252)
-to avoid resetting the elements in the `make` calls in the following alike code.
+to avoid resetting some elements allocated in a `make` call presenting in the following alike code.
 
 ```Go
-// clone a slice
-y = make([]T, len(x))
+// x is a slice which element type is T.
+// n is an integer, either constant or not.
+y = make([]T, n)
 copy(y, x)
+// The element in y[:len(x)] are not reset.
 ```
 
 For [other scenarios](https://github.com/golang/go/issues/46079), `make` calls will still reset elements,
