@@ -10,7 +10,7 @@ to avoid resetting some elements allocated in a `make` call presenting in the fo
 // n is an integer expression, either constant or not.
 y = make([]T, n)
 copy(y, x)
-// If the compiler could prove that len(x) <= n,
+// If the compiler could easily prove that len(x) <= n,
 // then the element in y[:len(x)] will not get reset.
 ```
 
