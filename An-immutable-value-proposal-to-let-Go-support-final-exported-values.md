@@ -182,10 +182,14 @@ if i < 0 || i >= x.len {
    panic("index out of range")
 }
 // This condition judgement is the new overhead.
+// This overhead could be saved by cooperating with solution 1.
 if x.cap < 0 {
    panic("final value can not be modified")
 }
-*(x.ptr+ i*elemSize) = v
+*(x.ptr+ i * elemSize) = v 
+// or 
+// return x.ptr+ i * elemSize
+// for address taking.
 ```
 
 ### Possible solution 3
