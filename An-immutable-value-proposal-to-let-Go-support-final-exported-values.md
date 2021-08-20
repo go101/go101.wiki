@@ -171,7 +171,7 @@ func _ () {
 
 It looks the current slice element modification operations have already checked whether or not the target element is allocated on an immutable zone. See [the last example in the wiki page](https://github.com/go101/go101/wiki/Panic-and-crash-cases) for evidence. But I'm not sure whether or not this is true. If this is true, then final elements of slices can also be allocated in immutable zones so that the above mentioned "25% more overhead" will not exist.
 
-[update]: [Ralph Corderoy explained that constant strings are allocated on read-only memory pages](https://groups.google.com/d/msg/golang-dev/R3QZsnl4dT4/6HZ50nTaDQAJ). So I think final strings can also be allocated on read-only memory pages. This is so great that the above mentioned "25% more overhead" can be avoided! **(_[update:] there is still a problem. Values allocated on read-only memory pages can be taken addresses, which is disallowed by this proposal. So maybe it is not a bad idea to merge this solution with the following solution 2 into one: taking addresses will check cap but modifying elements will not._)**
+[update]: [Ralph Corderoy explained that constant strings are allocated on read-only memory pages](https://groups.google.com/d/msg/golang-dev/R3QZsnl4dT4/6HZ50nTaDQAJ). So I think final strings can also be allocated on read-only memory pages. This is so great that the above mentioned "25% more overhead" can be avoided! **(_[update:] there is still a problem. Values allocated on read-only memory pages can be taken addresses, which is disallowed by this proposal. So maybe it is not a bad idea to merge this solution with the following solution 2 into one: taking addresses will check cap but modifying elements will not. After all taking element addresses is a rare operation in practice._)**
 
 ### Possible solution 2
 
@@ -185,7 +185,7 @@ if i < 0 || i >= x.len {
 if x.cap < 0 {
    panic("final value can not be modified")
 }
-*(x.ptr+ i) = v
+*(x.ptr+ i*elemSize) = v
 ```
 
 ### Possible solution 3
