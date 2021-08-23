@@ -22,3 +22,4 @@ The new syntax will simplify many use cases in pratice:
 * https://github.com/golang/go/issues/47414: from `lines[0][:len(lines[0]):len(lines[0])]` to `lines[0][::]`
 * https://github.com/golang/go/issues/43341: from `tmp := bytes.TrimSuffix(b, ".go"); tmp[:len(tmp):len(tmp)]` to `bytes.TrimSuffix(b, ".go")[::]`
 * https://github.com/golang/go/issues/38081: from `cfg.OrigEnv[:len(cfg.OrigEnv):len(cfg.OrigEnv)]` to `cfg.OrigEnv[::]`
+* https://github.com/golang/go/issues/41239#issuecomment-688110927 from `b[:64+1:64+1]` to `b[:64+1:]`
