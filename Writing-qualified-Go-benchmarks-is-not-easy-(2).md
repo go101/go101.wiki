@@ -116,7 +116,7 @@ package arrays
 
 import "testing"
 
-const N = 1 << 10
+const N = 1 << 22
 
 var rn [128][]byte
 var sn [256][]byte
@@ -151,45 +151,81 @@ func Benchmark_Copy2(b *testing.B) {
 
 Benchmark results:
 ```Go
+============= N = 1 << 3
+Benchmark_Copy-4    	265870846	         4.725 ns/op
+Benchmark_Copy2-4   	662209806	         1.764 ns/op
+============= N = 1 << 4
+Benchmark_Copy-4    	232859503	         5.141 ns/op
+Benchmark_Copy2-4   	685967611	         1.721 ns/op
+============= N = 1 << 5
+Benchmark_Copy-4    	239420575	         5.330 ns/op
+Benchmark_Copy2-4   	613426688	         1.996 ns/op
+============= N = 1 << 6
+Benchmark_Copy-4    	205204020	         5.575 ns/op
+Benchmark_Copy2-4   	413017797	         2.757 ns/op
+============= N = 1 << 7
+Benchmark_Copy-4    	133034646	         9.042 ns/op
+Benchmark_Copy2-4   	134175619	         8.727 ns/op
+============= N = 1 << 8
+Benchmark_Copy-4    	73357461	        14.76 ns/op
+Benchmark_Copy2-4   	78996730	        14.44 ns/op
+============= N = 1 << 9
+Benchmark_Copy-4    	40122158	        28.12 ns/op
+Benchmark_Copy2-4   	41346220	        26.80 ns/op
+============= N = 1 << 10
+Benchmark_Copy-4    	17018251	        68.17 ns/op
+Benchmark_Copy2-4   	19062338	        60.29 ns/op
 ============= N = 1 << 11
-Benchmark_Copy-4    	33852781	        32.04 ns/op
-Benchmark_Copy2-4   	24412292	        48.25 ns/op
+Benchmark_Copy-4    	 6544729	       170.1 ns/op
+Benchmark_Copy2-4   	 8269941	       143.7 ns/op
 ============= N = 1 << 12
-Benchmark_Copy-4    	17771125	        60.35 ns/op
-Benchmark_Copy2-4   	16151433	        69.07 ns/op
-============= N = 1 << 13
-Benchmark_Copy-4    	10766739	       105.0 ns/op
-Benchmark_Copy2-4   	 9237463	       116.2 ns/op
+Benchmark_Copy-4    	 3478111	       336.2 ns/op
+Benchmark_Copy2-4   	 4245861	       282.1 ns/op
 ============= N = 1 << 14
-Benchmark_Copy-4    	 3964130	       285.5 ns/op
-Benchmark_Copy2-4   	 4646456	       247.5 ns/op
+Benchmark_Copy-4    	  468548	      2402 ns/op
+Benchmark_Copy2-4   	  694322	      1836 ns/op
 ============= N = 1 << 15
-Benchmark_Copy-4    	  692235	      1580 ns/op
-Benchmark_Copy2-4   	  708300	      1544 ns/op
+Benchmark_Copy-4    	  200827	      5609 ns/op
+Benchmark_Copy2-4   	  309507	      4257 ns/op
 ============= N = 1 << 16
-Benchmark_Copy-4    	  350407	      3167 ns/op
-Benchmark_Copy2-4   	  365772	      3072 ns/op
+Benchmark_Copy-4    	  100725	     11403 ns/op
+Benchmark_Copy2-4   	  166532	      6338 ns/op
 ============= N = 1 << 17
-Benchmark_Copy-4    	  178909	      6314 ns/op
-Benchmark_Copy2-4   	  183840	      6234 ns/op
+Benchmark_Copy-4    	   48674	     22334 ns/op
+Benchmark_Copy2-4   	   99123	     11749 ns/op
 ============= N = 1 << 18
-Benchmark_Copy-4    	   55940	     20741 ns/op
-Benchmark_Copy2-4   	   73346	     14212 ns/op
+Benchmark_Copy-4    	   26468	     43519 ns/op
+Benchmark_Copy2-4   	   50439	     22233 ns/op
 ============= N = 1 << 19
-Benchmark_Copy-4    	   28227	     41710 ns/op
-Benchmark_Copy2-4   	   34206	     34539 ns/op
+Benchmark_Copy-4    	   13542	     88751 ns/op
+Benchmark_Copy2-4   	   25936	     43789 ns/op
 ============= N = 1 << 20
-Benchmark_Copy-4    	   14760	     76836 ns/op
-Benchmark_Copy2-4   	   16948	     68485 ns/op
+Benchmark_Copy-4    	   13244	     95547 ns/op
+Benchmark_Copy2-4   	   12650	     86699 ns/op
 ============= N = 1 << 21
-Benchmark_Copy-4    	    6390	    167592 ns/op
-Benchmark_Copy2-4   	    5311	    189360 ns/op
+Benchmark_Copy-4    	    6241	    161304 ns/op
+Benchmark_Copy2-4   	    6361	    181916 ns/op
 ============= N = 1 << 22
-Benchmark_Copy-4    	    3724	    315876 ns/op
-Benchmark_Copy2-4   	    3248	    357447 ns/op
+Benchmark_Copy-4    	    3504	    333637 ns/op
+Benchmark_Copy2-4   	    3385	    375761 ns/op
 ```
 
 Code 3:
+```Go
+
+```
+
+Benchmark results:
+```
+============= N = 1 << 3
+Benchmark_Copy-4    	544302172	         2.141 ns/op
+Benchmark_Copy2-4   	697237242	         1.709 ns/op
+============= N = 1 << 4
+Benchmark_Copy-4    	555366889	         2.132 ns/op
+Benchmark_Copy2-4   	688027172	         1.690 ns/op
+```
+
+Code 4:
 ```Go
 package arrays
 
