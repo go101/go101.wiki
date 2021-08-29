@@ -212,7 +212,41 @@ Benchmark_Copy2-4   	    3385	    375761 ns/op
 
 Code 3:
 ```Go
+package arrays
 
+import "testing"
+
+const N = 1 << 11
+
+var rn [128][]byte
+var sn [256][]byte
+
+func init() {
+	for i := range rn {
+		rn[i] = make([]byte, N)
+	}
+	for i := range sn {
+		sn[i] = make([]byte, N)
+	}
+	
+	var n = 0
+	for x := N >> 1; x > 0; x >>= 1 {
+		n++
+	}
+	println("============= N = 1 <<", n)
+}
+
+func Benchmark_Copy(b *testing.B) {
+	for i := 0; i < b.N; i++ {
+		copy(rn[i&127][:N], sn[i&255][:N])
+	}
+}
+
+func Benchmark_Copy2(b *testing.B) {
+	for i := 0; i < b.N; i++ {
+		*(*[N]byte)(rn[i&127][:N]) = *(*[N]byte)(sn[i&255][:N])
+	}
+}
 ```
 
 Benchmark results:
