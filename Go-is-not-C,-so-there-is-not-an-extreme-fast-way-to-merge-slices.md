@@ -10,8 +10,7 @@ to avoid resetting some elements allocated in a `make` call presenting in the fo
 // n is an integer expression, either constant or not.
 y = make([]T, n)
 copy(y, x)
-// If the compiler could easily prove that len(x) <= n,
-// then the element in y[:len(x)] will not get reset.
+// Only the elements within y[len(x):] will be reset.
 ```
 
 For [other scenarios](https://github.com/golang/go/issues/46079), `make` calls will still reset elements,
