@@ -16,6 +16,11 @@ Reduce inconsistency means reducing complexity.
 
 -----------------
 
+* mergeByteSlice(... ByteSliceOrString), and mergeString(... ByteSliceOrString)
+* 
+
+----------------
+
 consistency could reduce complexity.
 
 // A good Go generic design should be compatible with the current builtin ones.
