@@ -281,3 +281,7 @@ Is it possible to discard the type argument concept totally?
 
 ```
 
+https://lobste.rs/s/wigfz6/go_generics_have_new_type_sets_way_doing
+
+
+
