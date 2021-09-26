@@ -8,7 +8,12 @@
 * nil for many kinds of types.
 * some weirdness. Type switch, type assertion. make and new.
 * Goexit is generall function, but it behaves as builtin one.
-* panic/recover mechanism is still not well defined.
+* panic/recover/Goexit mechanism is still not well defined.
+* what are byte slices are still not defined clearly.
+* still has some unsolved alias problems
+* CoC problem
+* atomic memory order not defined, makes difficulties for custom high performant libs
+* go is not c, often hard to make an extreme implementation
 * reject ideas just for some complexities are added to code parser instead of from the view of user experience. 
    * in the try/check proposal
    * in the contract proposal
