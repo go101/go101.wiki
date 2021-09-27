@@ -1,5 +1,10 @@
 (Unfinished)
 
+Some contents listed here are criticisms, instead, they are just known problems which have not been solved.
+And please note that, some of the criticisms are just corner cases, ...
+It would be pity if you think Go is not a good language after you read this article.
+
+
 Mention that there are many other criticisms of Go, most of them are not reasonable.
 
 * inconsistent function name styles in std packages. `flag.NArg`, `NumXXX`, ..., and `testing.T`, `metadata.MD`, `context.Context`: https://github.com/golang/go/issues/42877#issuecomment-737443216. `reflect`: https://github.com/golang/go/issues/41563#issue-706724309, `.Foo() bool` generally, but sometimes `.IsFoo() bool`.
