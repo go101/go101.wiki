@@ -38,6 +38,7 @@ Mention that there are many other criticisms of Go, most of them are not reasona
   * "out of memory" handling: https://github.com/golang/go/issues/14162 https://github.com/golang/go/issues/16843 https://github.com/golang/go/issues/29696
 * make system hang or almost not interactive when consumed memory reaches the limit
 * depending on compiler optimizations to fix some inefficiency caused by weak syntax. (string, []byte, ...)
+* lame features, not polished, cgo, gomobile, wasm, ...
 * ...
 
 it looks Go core team is only willing to make some small changes to Go to get some big features.
