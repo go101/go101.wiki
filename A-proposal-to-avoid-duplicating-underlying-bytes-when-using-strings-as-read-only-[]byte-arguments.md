@@ -59,7 +59,7 @@ Then, either `[]byte` or `string` values can be passed to the `Write` methods, a
 
 In fact, some (but not all) common functions between the standard `strings` and `bytes` packages can be put in a `bytesview` package to avoid duplicated code.
 
-**[Update]: maybe this proposal can be easier to be implemented in Go 2 custom generics age.**
+**[Update]: maybe this proposal can be more easily implemented in the custom generics age.**
 
 ```golang
 type bytesview interface {
