@@ -62,7 +62,7 @@ func main() {
 	h2 := []byte("Hello")
 	fmt.Println(cap(h1), len(h1)) // 32 5
 	fmt.Println(cap(h2), len(h2)) // 8 5
-	fmt.Println(h2)
+	fmt.Println(h2)	
 }
 ```
 The reason why the two capacities of the result slices the two conversions are different
@@ -83,5 +83,7 @@ var h = []byte("Hello")
 
 func main() {
 	hc := append(h, " C"...)
-
+	fmt.Printf("%d, %d, %s\n", len(hc), cap(hc), hc)
+}
+```
 BTW, the capacity of the result slice is also unspecified if the new slice and the base slice don't share elements.
