@@ -1,1 +1,1 @@
-Changed to [[The capacity of the result byte (or rune) slice of a conversion from a string is unspecified]].
+Moved to [[The capacity of the result byte (or rune) slice of a conversion from a string is unspecified]].
