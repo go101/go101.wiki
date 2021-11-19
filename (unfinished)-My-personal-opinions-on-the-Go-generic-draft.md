@@ -28,6 +28,12 @@ consistency could reduce complexity.
 
 --------------
 
+func f[T string|[]byte](vs ...T) {}
+
+Problem: all values in vs must be all string or []byte, no fixing.
+
+---------------
+
 interfaces should be viewed just only one kind of type constraints
 
 ----------------------
@@ -44,6 +50,7 @@ The current proposal spends much effort to define a Go 1 compatible way to defin
 A good design should contain Go 1 builtin generics.
 
 ----
+
 
 possibilities brought by generics
 * Join(...string|[]string)
