@@ -7,8 +7,8 @@ The reasons why a Go program will be always slower than a well-written correspon
 1. Go runtime needs doing many schedule jobs.
 1. Most types don't support ordering comparisons. which causes the difficulties to remove duplicated values of such types. An alternative sorting way or a map must be utilized.
 1. Some std package designs make that there are no ways to do some jobs in the most effective way.
-  * https://github.com/golang/go/issues/26262
-  * https://github.com/golang/go/issues/50167
+   * https://github.com/golang/go/issues/26262
+   * https://github.com/golang/go/issues/50167
 1. Lacking of macro/template, so function argument expressions will always be evaluated, even if the evaluation results are not used in the end.
 1. ... (more? Welcome to improve this list.)
 
