@@ -9,7 +9,7 @@ The reasons why a Go program will be always slower than a well-written correspon
 1. Some std package designs make that there are no ways to do some jobs in the most effective way.
    * https://github.com/golang/go/issues/26262
    * https://github.com/golang/go/issues/50167
-1. Lacking of macro/template, so function argument expressions will always be evaluated, even if the evaluation results are not used in the end.
+1. Lacking of macro/template, so function argument expressions will always be evaluated, [even if the evaluation results are not used in the end](https://github.com/golang/go/issues/37739).
 1. ... (more? Welcome to improve this list.)
 
 But, Go programs are fast enough for most use cases. And, the safety and convenience benefits provided by Go are big advantages over C.
