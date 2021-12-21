@@ -83,6 +83,12 @@ func f(T1 contract1, T2 contract2, v1 type1, v2 type2)
 
 ----
 
+Use interface for both method set and constraints might confuse some people: https://groups.google.com/g/golang-nuts/c/pO2sclKEoQs
+
+constraints are not unions: https://groups.google.com/g/golang-nuts/c/_N6m0ViD_xU
+
+----
+
 I write this post is just to express may personal opinion, otally from user view, instead of implementation development view.
 It should not be viewed as a criticism, as it is normal for a draft design having some shortcomings at this phase.
 In fact, the draft design and the implementation made in the translation tool are quite well in many aspects.
