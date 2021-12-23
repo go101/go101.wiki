@@ -64,29 +64,35 @@ In fact, some (but not all) common functions in the standard `strings` and `byte
 **~[Update 1]: maybe this proposal can be more easily implemented in the custom generics age.~**
 
 ```golang
-type bytesview interface {
-	string | []byte
+package main
+
+type MyWriter[bytesview string | []byte] struct {
 }
 
-type BytesWriter[T bytesview] interface {
-	Write(data T) (n int, err error)
+func (s *MyWriter[T]) Write(v T) (int, error) {
+	return len(v), nil
 }
 
-type StringWriter = BytesWriter[string]
-type Writer = BytesWriter[[]byte] // to be compatible with Go 1
+var str = "Hello, world!"
+var bs = []byte(str)
 
-// *Buffer implements both StringWriter and Writer
-type Buffer struct{
-	// ...
+func main() {
+	var bytesWriter MyWriter[[]byte]
+	bytesWriter.Write(bs)
+
+	var stringWriter = MyWriter[string](bytesWriter)
+	stringWriter.Write(str)
 }
+```
 
-// Yes, here we use the type constraint "bytesview" as a parameter value type.
-// That means the *Buffer type has two methods with the name "Write".
-// One has a "string" parameter and the other has a "[]byte" parameter.
-// This is some like function overloading in C++, but there is only one method
-// declaration in the supposed Go design.
-func (buf *Buffer) Write(data bytesview) (n int, err error) {
-	// ...
-	return
+**(Update: Generics could not solve this problem, because the `Write` method might be implemented by someone as the following shown)**
+
+```Go
+func (s *MyWriter[T]) Write(v T) (int, error) {
+	switch v := interface{}(v).(type) {
+	case []byte:
+		v[0] = 1
+	}
+	return len(v), nil
 }
 ```
