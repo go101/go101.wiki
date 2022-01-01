@@ -1,4 +1,6 @@
-[Go 101](https://github.com/go101/go101) is a book focusing on Go syntax/semantics and all kinds of details. You can follow [@go100and1](https://twitter.com/go100and1) to learn some Go details, facts, tips, etc, and read some Go articles from time to time.
+Please follow the official Twitter account of **Go 101**, [@go100and1](https://twitter.com/go100and1), to learn some Go details, facts, tips, etc, and read some Go articles from time to time.
+
+[Go 101](https://github.com/go101/go101) is a book focusing on Go syntax/semantics and all kinds of details.
 
 The digital versions of this book are available in the following places:
 * [Leanpub store](https://leanpub.com/go101), $19.99+, Leanpub gets 20%, Tapir gets 80%.
