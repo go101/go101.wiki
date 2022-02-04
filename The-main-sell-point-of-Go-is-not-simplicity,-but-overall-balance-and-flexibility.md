@@ -4,27 +4,27 @@ I have different opinions.
 Go is not the simplest language among popular ones, either from syntax view or from concept set view.
 At least, there are several other popular language which are also easy to learn as Go and on a par with Go from the simplicity view.
 
-In my opinion, the reason why Go becomes popular depends on many factors:
-1. Go is supported by Google and embraced by the industry.
-1. Go programs have not an obvious weak point (except lack of generics and immutable value support), though they are also not the strongest (comparing to other languages). Here the points include
-    * memory consumption
-    * warming-up time
-    * code execution speed
-    * reflection support
-    * static analysis support (tools)
-    * code readability
-    * learning curve
-    * cross-platform support
-    * backward compatibility
-1. Go fills the market blank of static+flexible languages in the world.
+In my opinion, the reason why Go becomes popular is due to it achieves a good balance between the following factors:
+    * small memory consumption
+    * short warming-up time
+    * fast code execution speed
+    * great code readability
+    * low learning curve
 
-Honestly, the second factor is the most important one to Go's success.
-However, personally, I think the last factor is the main sell point of Go.
+Surely, other factors also matter:
+    * good reflection support
+    * good static analysis support (tools)
+    * good cross-platform support
+    * great backward compatibility
+    * supported by Google and embraced by the industry
 
-Specifically, Go's flexibility is mainly reflect in the following aspects:
-* great type deduction support in Go.
-* supporting a unique and interesting (and flexible) built-in concurrency programming model.
-* supporting function values perfectly.
+However, the fact that Go is very flexible despite it is a static language interests me most.
+I mean, Go fills the market blank of programming languages which are both static and flexible in the world.
+
+Specifically, Go's flexibility is mainly reflected from the following aspects:
+* great type deduction support.
+* supporting a fun and flexible built-in concurrency programming model.
+* supporting function values (as first-class citizen) perfectly.
 
 Let's view some examples of the last aspect.
 
@@ -50,7 +50,7 @@ func main() {
 }
 ```
 
-Of all the other static languages I have used, I feel they are all too rigid, in an unexpected way.
+Of all the other static languages I have used, I feel they are all too rigid, in an unexpected difficult way.
 For example, C++ doesn't support using methods (member functions) as function values.
 ```C++
 class C {
@@ -74,13 +74,12 @@ int main() {
 }
 ```
 
-(Yes, we can use the following shown JavaScript way with [the help of `std::bind` and `std::function`](https://gist.github.com/go101/28ecd6ad2425898f2cbf68b7302bd95f) to use member functions as callbacks, but this is so weird, verbose, and unnatural.)
+(Yes, we can use the following shown JavaScript-style way with [the help of `std::bind` and `std::function`](https://gist.github.com/go101/28ecd6ad2425898f2cbf68b7302bd95f) to use member functions as callbacks, but this is so weird, verbose, and unnatural.)
 
 Java even doesn't support function values. A single-method interface is needed to simulate function callbacks.
 
-Many languages introduce lambda expressions to add some flexibility.
-But this doesn't solve the rigid problem, member functions still can't be used as function values.
-(Supporting lambda expressions is a compensation, not a solution, to become flexible.)
+Many languages introduce lambda expressions to achieve the flexibility,
+but which increases language complexity.
 
 JavaScript is a dynamic language which supports function values.
 It really supports using member functions as function values,
@@ -112,5 +111,5 @@ r.M = r.M.bind(r); // If this line is missing,
 g(r.M);
 ```
 
-Although JavaScript supports function values well (despite the just mentioned drawback), now it also supports arrow functions (kind of lambda expressions), which in fact is not a necessary feature for JavaScript. I often have a feeling that JavaScript is becoming another C++ by supporting many new features (with duplicated functionalities) in recent years in a surprising fast pace, which results that there are many ways to do the same thing in modern JavaScript.
+Although JavaScript supports function values well (despite the just mentioned drawback), now it also supports arrow functions (kind of lambda expressions), which in fact is not a necessary feature for JavaScript. I often have a feeling that JavaScript is becoming another C++ by supporting many new features (with duplicate functionalities) in recent years in a surprising fast pace, which leads to that there are many ways to do the same thing in modern JavaScript.
 
