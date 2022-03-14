@@ -2,10 +2,11 @@
 ## Use `zig cc`
 
 This is a fresh way which might be not mature yet.
-Please read:
+Some refs:
 * https://github.com/golang/go/issues/43078
 * https://dev.to/kristoff/zig-makes-go-cross-compilation-just-work-29ho
 * https://andrewkelley.me/post/zig-cc-powerful-drop-in-replacement-gcc-clang.html
+* https://blog.afoolishmanifesto.com/posts/golang-zig-cross-compilation/
 
 ## Use Xcode (for Mac only) or GCC
 
