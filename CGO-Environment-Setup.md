@@ -4,6 +4,7 @@
 This is a fresh way which might be not mature yet.
 Some refs:
 * https://github.com/golang/go/issues/43078
+* https://lucor.dev/post/cross-compile-golang-fyne-project-using-zig
 * https://dev.to/kristoff/zig-makes-go-cross-compilation-just-work-29ho
 * https://andrewkelley.me/post/zig-cc-powerful-drop-in-replacement-gcc-clang.html
 * https://blog.afoolishmanifesto.com/posts/golang-zig-cross-compilation/
