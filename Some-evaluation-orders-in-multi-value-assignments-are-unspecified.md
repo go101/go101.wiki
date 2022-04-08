@@ -176,3 +176,5 @@ func main() {
 	println(x[0], x[1])
 }
 ```
+
+[Update]: there is an example for argument passing: https://github.com/golang/go/issues/52146.
