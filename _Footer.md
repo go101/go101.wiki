@@ -1,13 +1,9 @@
 Please follow the official Twitter account of **Go 101**, [@go100and1](https://twitter.com/go100and1), to learn some Go details, facts, tips, etc, and read some Go articles from time to time.
 
-[Go 101](https://github.com/go101/go101) is a book focusing on Go syntax/semantics and all kinds of details.
+<b>[Go 101](https://go101.org)</b> is a series of books on Go programming.
 
-The digital versions of this book are available in the following places:
-* [Leanpub store](https://leanpub.com/go101), $19.99+
-* [Apple Books store](https://itunes.apple.com/us/book/id1459984231), $19.99
-* [Free ebooks](https://github.com/go101/go101/releases), including pdf, epub and azw3 formats.
-
-More books in **Go 101** series
+Books in **Go 101** series
+* [Go (Fundamentals) 101](https://go101.org/article/101.html) focuses on Go syntax/semantics (except custom generics related) and all kinds of runtime related things.
 * [Go Optimizations 101](https://go101.org/optimizations/101.html) provides some code performance optimization tricks, tips, and suggestions.
 * [Go Details & Tips 101](https://go101.org/details-and-tips/101.html) collects many details and provides several tips in Go programming. 
 * [Go Generics 101](https://go101.org/generics/101.html) explains Go custom generics in detail.
