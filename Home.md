@@ -1,4 +1,4 @@
-The contents of many following wiki articles are not suitable to be put in the [Go 101](https://go101.org) books, so I put them here.
+Index:
 
 * Slices related:
    * [How to perfectly clone a slice?](How-to-perfectly-clone-a-slice%3F)
