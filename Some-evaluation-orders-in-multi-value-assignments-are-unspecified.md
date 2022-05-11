@@ -178,3 +178,5 @@ func main() {
 ```
 
 [Update]: there is an example for argument passing: https://github.com/golang/go/issues/52146.
+
+[Update 2]] another example: https://github.com/golang/go/issues/52811 (a bug of gccgo and gollvm)
