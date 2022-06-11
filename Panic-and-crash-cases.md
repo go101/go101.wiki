@@ -15,7 +15,7 @@ For the standard Go compiler, the following cases will cause run-time recoverabl
 * Comparing interface values with the same incomparable dynamic type.
 * Using interface value with incomparable dynamic types as map keys.
 * Sending values to or closing closed channels.
-* On 32-bit OS, applying 64 bit atomic operations on non-8-bytes aligned words.
+* On 32-bit OS, applying 64 bit atomic operations on non-8-bytes aligned words (by using the `[Load|Store|Swap][I|Ui]nt64`functions).
 * (Since Go Toolchain 1.14,) [when `-gcflags=all=-d=checkptr` compiler dynamic analysis option is used,
   many incorrect unsafe pointer uses will be detected at run time](https://github.com/golang/go/issues/22218).
   Such incorrect uses causes panics.
