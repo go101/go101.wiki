@@ -27,14 +27,15 @@ Crash cases, or fatal unrecoverable errors (some of them might be compiler depen
 * Out of memory when allocating memory.
 * Segmentation violation (generally by using `unsafe.Pointer` wrongly).
 * Concurrent map read and map write detected.
+* Unlock an unlocked mutex.
 * All goroutines are asleep - deadlock!
 * A goroutine exceeds the MaxStack limit while growing its stack.
 * Modify immutable memory zone (mainly through unsafe ways. See the last example below.).
-* No goroutines (main called runtime.Goexit) - deadlock!
 * When [data race detector](https://golang.org/doc/articles/race_detector.html)
   compiler dynamic analysis option is used, many data race cases will be detected at run time.
   Once a data race is detected, program crashes.
 * Set finalizer for an address twice.
+* No goroutines (main called runtime.Goexit) - deadlock!
 
 
 An example for the last crash case:
