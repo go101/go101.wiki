@@ -37,7 +37,7 @@ func main() {
 The above example shows that, at least for some specified circumstances, slice types will present some non-reference type behaviors.
 
 There are three defects in the above possible second definition:
-1. the first defect is one is the same as the second defect described above for the first possible definition.
+1. the first defect is the same as the second defect described above for the first possible definition.
 1. the second defect is that there are no ways to verify function types are reference types or not, without using the unsafe mechanism, for function values are immutable internally. So it is okay to view function types as both reference types and non-reference types. 
 1. the third defect is that viewing interface types as reference types is totally wrong. The official Go FAQ [states it clearly](https://golang.org/doc/faq#pass_by_value)
 
