@@ -1,6 +1,6 @@
 Please follow the official Twitter account of **Go 101**, [@go100and1](https://twitter.com/go100and1), to learn some Go details, facts, tips, etc, and read some Go articles from time to time.
 
-<b>[Go 101](https://go101.org)</b> is a series of books on Go programming.
+<b>[Go 101](https://go101.org)</b> is a series of books about Go programming.
 
 Books in **Go 101** series
 * [Go (Fundamentals) 101](https://go101.org/article/101.html) focuses on Go syntax/semantics (except custom generics related) and all kinds of runtime related things.
