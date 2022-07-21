@@ -11,6 +11,7 @@ For the standard Go compiler, the following cases will cause run-time recoverabl
 * Index out of range.
   * Index out of range when indexing array/slice elements.
   * Index out of range when deriving slices from arrays/slices.
+* Create slices with too large capacities.
 * Type assertion failed but only one return result is presented.
 * Comparing interface values with the same incomparable dynamic type.
 * Using interface value with incomparable dynamic types as map keys.
