@@ -10,6 +10,7 @@ Mention that there are many other criticisms of Go, most of them are not reasona
 * inconsistent function name styles in std packages. `flag.NArg`, `NumXXX`, ..., and `testing.T`, `metadata.MD`, `context.Context`: https://github.com/golang/go/issues/42877#issuecomment-737443216. `reflect`: https://github.com/golang/go/issues/41563#issue-706724309, `.Foo() bool` generally, but sometimes `.IsFoo() bool`.
   * `bytes.(*Buffer).Len` and more: https://twitter.com/cuonglm_/status/1367698805584322564
 * not support immutable exported values, use variables as finals, and don't think it is a problem.
+* redeclaration causes confusions. (It looks it is awared of at the starting: [compiler do vet thing](https://github.com/golang/go/issues/54019)) 
 * some rules are too complicated to be explained clearly. Embedding rules. Selector rules.
 * inconsistent design details.
 * nil for many kinds of types.
