@@ -42,6 +42,8 @@ Mention that there are many other criticisms of Go, most of them are not reasona
 * lame features, not polished, cgo, gomobile, wasm, ...
 * String() method produce garbage fast
 * generics still has many problems
+* multiple value assignments many problems. evaluation order
+* package level variables, immutable, initialization order
 * ...
 
 it looks Go core team is only willing to make some small changes to Go to get some big features.
