@@ -40,6 +40,8 @@ Mention that there are many other criticisms of Go, most of them are not reasona
 * make system hang or almost not interactive when consumed memory reaches the limit
 * depending on compiler optimizations to fix some inefficiency caused by weak syntax. (string, []byte, ...)
 * lame features, not polished, cgo, gomobile, wasm, ...
+* String() method produce garbage fast
+* generics still has many problems
 * ...
 
 it looks Go core team is only willing to make some small changes to Go to get some big features.
