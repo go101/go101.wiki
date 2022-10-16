@@ -42,14 +42,14 @@ package main
 import "fmt"
 
 func main() {
-	fmt.Printf("%.32f \n", (float32(0.02) - float32(0.01)) * 100)
-	fmt.Printf("%.32f \n", (float64(0.02) - float64(0.01)) * 100)
-	fmt.Println()
-	fmt.Printf("%.32f \n", (float32(0.03) - float32(0.02)) * 100)
-	fmt.Printf("%.32f \n", (float64(0.03) - float64(0.02)) * 100)
-	fmt.Println()
-	fmt.Printf("%.32f \n", (float32(0.06) - float32(0.01)) * 100)
-	fmt.Printf("%.32f \n", (float64(0.06) - float64(0.01)) * 100)
+	fmt.Printf("%.32f \n", (float32(0.02) - 0.01) * 100)
+	fmt.Printf("%.32f \n", (float64(0.02) - 0.01) * 100)
+	
+	fmt.Printf("%.32f \n", (float32(0.03) - 0.02) * 100)
+	fmt.Printf("%.32f \n", (float64(0.03) - 0.02) * 100)
+	
+	fmt.Printf("%.32f \n", (float32(0.06) - 0.01) * 100)
+	fmt.Printf("%.32f \n", (float64(0.06) - 0.01) * 100)
 }
 ```
 
