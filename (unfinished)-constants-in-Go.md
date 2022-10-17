@@ -1,3 +1,5 @@
+https://twitter.com/go100and1/status/1581936784585261057
+
 f0 and g0 both compile.
 
 ```Go
