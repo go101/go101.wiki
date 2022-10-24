@@ -36,7 +36,7 @@ Index:
    * [A proposal to support read-only and practical immutable values in Go](https://github.com/go101/immutable-value-proposal/blob/master/README-v9.a.md).
    * [[Go immutable value proposal list]].
 * More facts and details:
-   * [[About memory ordering guarantees made by atomic operations in Go]].
+   * ~[[About memory ordering guarantees made by atomic operations in Go]]~.
    * [[The Go standard packages are not totally standard]].
    * [[Go specification makes very few address alignment guarantees]].
    * [[Explain semicolon insertion rules with a small example]].
