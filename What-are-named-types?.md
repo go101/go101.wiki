@@ -1,3 +1,8 @@
+
+**(Update: since Go 1.18, the `named type` terminology comes back to Go specification. So most problems mentioned in this article are gone now.)**
+
+----
+
 Before Go 1.9, type alias has not been supported yet, the definition of `named type` is clear: `a type which is denoted by an identifier`.
 
 Since Go 1.9, the terminology `named type` is removed from Go specification, some of its uses are replaced by `defined type`. A `defined type` is a type declared in a type definition declaration (which is different to type alias declaration).
