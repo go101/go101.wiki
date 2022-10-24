@@ -19,7 +19,7 @@ Index:
    * [[About the terminology "reference type" in Go]].
    * [[The main sell point of Go is not simplicity, but overall balance and flexibility]].
    * [[Small design details I like in Go]].
-   * [[What are named types?]]
+   * ~[[What are named types?]]~
    * [[Writing qualified Go benchmarks is not easy]]. [(2)](https://github.com/go101/go101/wiki/Writing-qualified-Go-benchmarks-is-not-easy-(2)). [(3)](https://github.com/go101/go101/wiki/Writing-qualified-Go-benchmarks-is-not-easy-(3)).
    * [[Channel in Go is a bonus feature, expect channels to solve all problems is a mistake]].
 * Some summaries:
