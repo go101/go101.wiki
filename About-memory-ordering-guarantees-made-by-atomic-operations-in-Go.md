@@ -1,6 +1,8 @@
 
 **(Update: this article is obsolete now. Since [Go 1.19](https://go101.org/article/memory-model.html#atomic), Go has clarified [memory ordering guarantees for atomic operations](https://go101.org/article/memory-model.html#atomic).)**
 
+----
+
 Does the following program always print `789`?
 
 ```golang
