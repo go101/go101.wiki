@@ -1,3 +1,7 @@
+**(Update: [since Go 1.19, the second interpretation mentioned below is officially confirmed as the definition of `byte slice`](https://go101.org/blog/2022-08-22-some-undocumented-changes-in-go-1.18-and-1.19.html).)**
+
+----
+
 Official Go documentations mention the terminologies `byte slice` and `rune slice` in many places,
 but never give them clear definitions, which causes some inconsistencies between the standard Go compiler (gc)
 and gccgo.
