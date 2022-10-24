@@ -66,3 +66,5 @@ func main() {
 There are [some situations compilers should guarantee 64-bit numeric values are 8-byte aligned on any arch/OS](https://go101.org/article/memory-layout.html#64bit-atomic-operation).
 
 There is [a proposal which proposes 64-bit numeric values should be always 8-byte aligned](https://github.com/golang/go/issues/599). At present (Go 1.13), the proposal has not been accepted yet.
+
+**(Update: although the just mentioned proposal is not accepted yet, since Go 1.19, two types, [atomic.Int64](https://pkg.go.dev/sync/atomic#Int64) and [atomic.Uint64](https://pkg.go.dev/sync/atomic#Uint64), has been added to Go. Values of the two types are always 8-byte aligned, even on 32-bit architectures.)**
