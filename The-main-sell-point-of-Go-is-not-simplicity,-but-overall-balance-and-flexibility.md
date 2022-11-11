@@ -6,19 +6,19 @@ At least, there are several other popular language which are also easy to learn 
 
 In my opinion, the reason why Go becomes popular is due to it achieves a good balance between the following factors:
 
-    * small memory consumption
-    * short warming-up time
-    * fast code execution speed
-    * great code readability
-    * low learning curve
+* small memory consumption
+* short warming-up time
+* fast code execution speed
+* great code readability
+* low learning curve
 
 Surely, other factors also matter:
 
-    * good reflection support
-    * good static analysis support (tools)
-    * good cross-platform support
-    * great backward compatibility
-    * supported by Google and embraced by the industry
+* good reflection support
+* good static analysis support (tools)
+* good cross-platform support
+* great backward compatibility
+* supported by Google and embraced by the industry
 
 However, the fact that Go is very flexible despite it is a static language interests me most.
 I mean, Go fills the market blank of programming languages which are both static and flexible in the world.
