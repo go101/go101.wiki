@@ -8,7 +8,7 @@ Books in **Go 101** series
 * [Go Details & Tips 101](https://go101.org/details-and-tips/101.html) collects many details and provides several tips in Go programming. 
 * [Go Generics 101](https://go101.org/generics/101.html) explains Go custom generics in detail.
 
-Tapir has spent 4+ years on writing the Go 101 book and maintaining the [go101.org](https://go101.org) website. New contents will continue being added to the book and the website from time to time. If you would like to, you can also support this book by [playing Tapir's games](https://www.tapirgames.com) (for both Android and iPhone/iPad):
+Tapir started writing the Go 101 books and maintaining the [go101.org](https://go101.org) website since 2016. New contents will continue being added to the books and the website from time to time. If you would like to, you can also support **Go 101** by [playing Tapir's games](https://www.tapirgames.com) (for both Android and iPhone/iPad):
 * [Color Infection](https://www.tapirgames.com/App/Color-Infection) (★★★★★) - a physics based casual puzzle original game. 140+ levels.
 * [Rectangle Pushers](https://www.tapirgames.com/App/Rectangle-Pushers) (★★★★★) - a casual puzzle original game. 104+ levels.
 * [Let's Play With Particles](https://www.tapirgames.com/App/Let-Us-Play-With-Particles) - a casual action original game. Three game modes are included.
