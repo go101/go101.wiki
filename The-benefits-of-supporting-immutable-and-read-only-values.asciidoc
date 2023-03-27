@@ -1,7 +1,7 @@
 
 ### Better security and more serious
 
-Changing most exported package-level variables as immutable values [makes Go programs more secure](Lacking support for immutable values is a potential security threat for Go programs) and makes Go code look more serious. (Variables means modification, they are not suitable to represent immutable values. Using variables to represent values which should not be modified is non-serious.)
+Changing most exported package-level variables as immutable values [makes Go programs more secure](https://github.com/go101/go101/wiki/Lacking-support-for-immutable-values-is-a-potential-security-threat-for-Go-programs/) and makes Go code look more serious. (Variables means modification, they are not suitable to represent immutable values. Using variables to represent values which should not be modified is non-serious.)
 
 ```golang
 const ErrNotFound = errors.New("not found")
