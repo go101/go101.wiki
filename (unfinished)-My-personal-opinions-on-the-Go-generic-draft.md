@@ -7,7 +7,8 @@ Alternative title: Go custom generic: an opportunity to solve some problems and 
 * some functions are evaluated at compile time some times
 * problem: no overall immutable value support
 * problem: no simple way to construct simple implementors https://github.com/golang/go/issues/21670 https://github.com/golang/go/issues/25860
-* problem: no way to implement https://github.com/golang/go/issues/47487
+* problem: no way to implement https://github.com/golang/go/issues/47487 (function to one-method interface)
+* 
 
 We should make the complexity in Go convergent, instead of divergent, by remove old (and avoid adding new) specialties and inconsistencies
 
