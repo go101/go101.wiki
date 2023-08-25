@@ -79,7 +79,7 @@ sClone = slices.Clone(s)
 
 Drawback: need to import a package.
 
-And the generic `Clone` function has used the `One-line append implementation B` introduced above [since Go 1.22](https://github.com/golang/go/commit/b581e447394b4ba7a08ea64b214781cae0f4ef6c).
+And the generic `Clone` function has used the `One-line append implementation B` introduced above [since Go 1.22](https://github.com/golang/go/commit/b581e447394b4ba7a08ea64b214781cae0f4ef6c). So it shares the same drawbacks as the `One-line append implementation B`.
 
 ## But
 
