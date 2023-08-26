@@ -31,12 +31,14 @@ sClone = append(make([]T, 0, len(s)), s...)
 ### 3. One-line `append` implementation A
 
 ```Go
-sClone = append([]T(nil), s...)
+sClone = append([]T(nil), s...) // manner 1
 // or
-sClone = append([]T{}, s...)
+sClone = append([]T{}, s...) // manner 2
 ```
 
-* Drawback 1: if `s` is a non-nil blank slice, the result `sClone` is nil.
+* Drawback 1: 
+  * for manner 1, if `s` is a non-nil blank slice, the result `sClone` is nil.
+  * for manner 2, if `s` is a nil blank slice, the result `sClone` is non-nil.
 * Drawback 2: several extra element slots might be allocated to fit [a memory block class size](https://golang.org/src/runtime/sizeclasses.go), which might hurt performance a bit.
 * Drawback 3: need to import the containing package of type `T` if `T` is declared in another package.
 
