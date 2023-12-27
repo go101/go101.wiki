@@ -20,5 +20,6 @@ _(**Bold lines are syntax changes**, others are semantic changes.)_
     1. **started to allow the imaginary suffix `i` be prefixed with any number literals.**
     1. right operands in bit-shift operations can be signed integers.
 * Go 1.14: started to [allow embedding overlapping interface types](https://github.com/golang/go/issues/6977).
+* _(For 1.14+ changes, please read [the specification](https://tip.golang.org/ref/spec#Appendix))_
 
      
