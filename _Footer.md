@@ -1,4 +1,4 @@
-Please follow the official Twitter account of **Go 101**, [@go100and1](https://twitter.com/go100and1), to learn some Go details, facts, tips, etc, and read some Go articles from time to time.
+Please follow the official Twitter account of **Go 101**, [@zigo_101](https://x.com/zigo_101), to learn some Go details, facts, tips, etc, and read some Go articles from time to time.
 
 <b>[Go 101](https://go101.org)</b> is a series of books about Go programming.
 
