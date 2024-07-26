@@ -27,7 +27,7 @@ Specifically, Go's flexibility is mainly reflected from the following aspects:
 
 * great type deduction support.
 * supporting a fun and flexible built-in concurrency programming model.
-* supporting function values (as first-class citizen) perfectly.
+* supporting function values (as first-class citizen) perfectly. Every function can be viewed as a closure.
 
 Let's view some examples of the last aspect.
 
