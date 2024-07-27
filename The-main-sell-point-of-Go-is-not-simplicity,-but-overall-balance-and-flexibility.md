@@ -17,7 +17,7 @@ Surely, other factors also matter:
 * good reflection support
 * good static analysis support (tools)
 * good cross-platform support
-* great backward compatibility
+* ~~great backward compatibility~~ (not the good since Go 1.22)
 * supported by Google and embraced by the industry
 
 However, the fact that Go is very flexible despite it is a static language interests me most.
