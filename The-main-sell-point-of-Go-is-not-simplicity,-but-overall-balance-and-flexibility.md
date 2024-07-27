@@ -21,7 +21,7 @@ Surely, other factors also matter:
 * supported by Google and embraced by the industry
 
 However, the fact that Go is very flexible despite it is a static language interests me most.
-I mean, Go fills the market blank of programming languages which are both static and flexible in the world.
+I mean, Go fills the market blank of programming languages which are both static and flexible as the same time in the world.
 
 Specifically, Go's flexibility is mainly reflected from the following aspects:
 
