@@ -9,14 +9,18 @@ Some refs:
 * https://andrewkelley.me/post/zig-cc-powerful-drop-in-replacement-gcc-clang.html
 * https://blog.afoolishmanifesto.com/posts/golang-zig-cross-compilation/
 
-## Use Xcode (for Mac only) or GCC
+## Use GCC
 
 On Linux, it is easy, just install `gcc`, or `build-essential`.
+
+---
 
 For Mac, the [official document](https://golang.org/doc/install#requirements) says
 > You only need to install the command line tools for Xcode. If you have already installed Xcode 4.3+, you can install it from the Components tab of the Downloads preferences panel. 
 
 I also heard that some gophers have successes by using homebrew: `brew install gcc`.
+
+---
 
 For Windows, the [official document](https://golang.org/doc/install#requirements) says
 > ... [on Windows], use MinGW (386) or MinGW-W64 (amd64) gcc. No need for cygwin or msys.
