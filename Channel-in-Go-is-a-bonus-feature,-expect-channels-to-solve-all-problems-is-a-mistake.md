@@ -11,7 +11,12 @@ Don't overuse channels just because it is fun.
 
 To make good use of channels, you should
 1. learn how to use them.
+   * https://go101.org/article/channel.html
+   * https://go101.org/article/channel-use-cases.html
+   * https://go101.org/article/channel-closing.html
 1. know when not to use them.
+   * https://go101.org/article/concurrent-synchronization-more.html
+   * https://go101.org/article/concurrent-atomic-operation.html
 
 If you don't want to understand channels in deep, then just remember two principles:
 1. never close a channel which is probably closed already.
